@@ -1,0 +1,186 @@
+[
+ {
+  "name_en": "Salimullah Muslim Hall",
+  "name_bn": "সলিমুল্লাহ মুসলিম হল",
+  "established": 1921,
+  "type": "male",
+  "provost": "Dr. Md. Abdus Salam",
+  "url": "https://www.du.ac.bd/hall/HSM"
+ },
+ {
+  "name_en": "Dr. Muhammad Shahidullah Hall",
+  "name_bn": "ড. মুহম্মদ শহীদুল্লাহ হল",
+  "established": 1921,
+  "type": "male",
+  "provost": "Dr. Md. Aminul Islam Bhuiyan",
+  "url": "https://www.du.ac.bd/hall/HSH"
+ },
+ {
+  "name_en": "Jagannath Hall",
+  "name_bn": "জগন্নাথ হল",
+  "established": 1921,
+  "type": "male",
+  "provost": "Dr. Debashis Pal",
+  "url": "https://www.du.ac.bd/hall/HJH"
+ },
+ {
+  "name_en": "Fazlul Huq Muslim Hall",
+  "name_bn": "ফজলুল হক মুসলিম হল",
+  "established": 1940,
+  "type": "male",
+  "provost": "Dr. Md. Elias Al-Mamun",
+  "url": "https://www.du.ac.bd/hall/HFH"
+ },
+ {
+  "name_en": "Shahid Sergeant Zahurul Huq Hall",
+  "name_bn": "শহীদ সার্জেন্ট জহুরুল হক হল",
+  "established": 1957,
+  "type": "male",
+  "provost": "Dr. Md. Nurul Amin",
+  "url": "https://www.du.ac.bd/hall/HZH"
+ },
+ {
+  "name_en": "Ruqayyah Hall",
+  "name_bn": "রোকেয়া হল",
+  "established": 1963,
+  "type": "female",
+  "provost": "Dr. Hosne Ara Begum",
+  "url": "https://www.du.ac.bd/hall/HRH"
+ },
+ {
+  "name_en": "Surja Sen Hall",
+  "name_bn": "সূর্যসেন হল",
+  "established": 1966,
+  "type": "male",
+  "provost": "Professor Dr. Md. Rafiqul Islam",
+  "url": "https://www.du.ac.bd/hall/HSS"
+ },
+ {
+  "name_en": "Haji Muhammad Mohsin Hall",
+  "name_bn": "হাজী মুহম্মদ মুহসীন হল",
+  "established": 1967,
+  "type": "male",
+  "provost": "Shah Shamim Ahmed",
+  "url": "https://www.du.ac.bd/hall/HMM"
+ },
+ {
+  "name_en": "Shamsun Nahar Hall",
+  "name_bn": "শামসুন্নাহার হল",
+  "established": 1971,
+  "type": "female",
+  "provost": "Dr. Mrs. Nusrat Fatema",
+  "url": "https://www.du.ac.bd/hall/HSN"
+ },
+ {
+  "name_en": "Kabi Jasimuddin Hall",
+  "name_bn": "কবি জসীমউদ্দীন হল",
+  "established": 1976,
+  "type": "male",
+  "provost": "Dr. S. M. Arif Mahmud",
+  "url": "https://www.du.ac.bd/hall/HKJ"
+ },
+ {
+  "name_en": "A.F. Rahman Hall",
+  "name_bn": "এ. এফ. রহমান হল",
+  "established": 1976,
+  "type": "male",
+  "provost": "Quazi Mahfujul Hoque Supan",
+  "url": "https://www.du.ac.bd/hall/HFR"
+ },
+ {
+  "name_en": "Muktijoddha Ziaur Rahman Hall",
+  "name_bn": "মুক্তিযোদ্ধা জিয়াউর রহমান হল",
+  "established": 1988,
+  "type": "male",
+  "provost": "Dr. Md. Saiful Alam",
+  "url": "https://www.du.ac.bd/hall/HZR"
+ },
+ {
+  "name_en": "Sheikh Mujibur Rahman Hall",
+  "name_bn": "শেখ মুজিবুর রহমান হল",
+  "established": 1988,
+  "type": "male",
+  "provost": "Dr. Md. Akhteruzzaman",
+  "url": "https://www.du.ac.bd/hall/HBB"
+ },
+ {
+  "name_en": "Bangladesh-Kuwait Maitree Hall",
+  "name_bn": "বাংলাদেশ-কুয়েত মৈত্রী হল",
+  "established": 1989,
+  "type": "female",
+  "provost": "Dr. Mahbuba Sultana",
+  "url": "https://www.du.ac.bd/hall/HKM"
+ },
+ {
+  "name_en": "Sir P.J. Hartog International Hall",
+  "name_bn": "স্যার পি. জে. হার্টগ আন্তর্জাতিক হল",
+  "established": 1966,
+  "type": "international",
+  "provost": null,
+  "url": "https://www.du.ac.bd/hall/HIH"
+ },
+ {
+  "name_en": "Bangamata Sheikh Fazilatunnesa Mujib Hall",
+  "name_bn": "বঙ্গমাতা শেখ ফজিলাতুন্নেছা মুজিব হল",
+  "established": 2001,
+  "type": "female",
+  "provost": "Dr. Aleya Begum",
+  "url": "https://www.du.ac.bd/hall/HFM"
+ },
+ {
+  "name_en": "Amar Ekushey Hall",
+  "name_bn": "অমর একুশে হল",
+  "established": 2001,
+  "type": "male",
+  "provost": "Dr. Mohammad Zashim Uddin",
+  "url": "https://www.du.ac.bd/hall/HEK"
+ },
+ {
+  "name_en": "Kabi Sufia Kamal Hall",
+  "name_bn": "কবি সুফিয়া কামাল হল",
+  "established": 2011,
+  "type": "female",
+  "provost": "Dr. Salma Nasrin",
+  "url": "https://www.du.ac.bd/hall/HKSK"
+ },
+ {
+  "name_en": "Bijoy Ekattor Hall",
+  "name_bn": "বিজয় একাত্তর হল",
+  "established": 2013,
+  "type": "male",
+  "provost": "Dr. S. M. Ali Reza",
+  "url": "https://www.du.ac.bd/hall/HBEK"
+ },
+ {
+  "name_en": "Nabab Foyzunnessa Chowdhurani Chhatrinibash",
+  "name_bn": "নবাব ফয়জুন্নেসা চৌধুরানী ছাত্রীনিবাস",
+  "established": 1994,
+  "type": "female",
+  "provost": "Dr. Salma Begum",
+  "url": "https://www.du.ac.bd/hall/HFN"
+ },
+ {
+  "name_en": "IBA Hostel",
+  "name_bn": "আইবিএ হোস্টেল",
+  "established": 1987,
+  "type": null,
+  "provost": "Dr. Md. Iftekharul Amin",
+  "url": "https://www.du.ac.bd/hall/HIBA"
+ },
+ {
+  "name_en": "Dr. Qudrat-E-Khuda Hostel",
+  "name_bn": "ড. কুদরত-ই-খুদা হোস্টেল",
+  "established": null,
+  "type": null,
+  "provost": "Dr. Md. Farhad Ali",
+  "url": "https://www.du.ac.bd/hall/QEKH"
+ },
+ {
+  "name_en": "Shahid Athlet Sultana Kamal Hostel",
+  "name_bn": "শহীদ অ্যাথলেট সুলতানা কামাল হোস্টেল",
+  "established": 2014,
+  "type": "female",
+  "provost": "Dr. Fatema-Tuj-Zohra",
+  "url": "https://www.du.ac.bd/hall/SASKH"
+ }
+]

@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="bn"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ক্যাম্পাস ম্যাপ | DU AI — ঢাকা বিশ্ববিদ্যালয় সহকারী</title>
+<meta name="description" content="ঢাকা বিশ্ববিদ্যালয়ের AI সহকারী: হল, বিভাগ, শিক্ষক, বাস, নোটিশ, ম্যাপ ও রুট।">
+<link rel="icon" href="assets/favicon.svg"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0b4f3a"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"></head><body>
+<header class="topbar"><div class="logo">DU</div><div class="brand"><b>DU AI</b><small>ঢাকা বিশ্ববিদ্যালয় সহকারী</small></div>
+<nav class="nav"><a href="index.html">🏠 হোম</a><a href="#" onclick="history.back();return false">⬅️ পেছনে</a><a href="index.html" class=" ">🤖 AI চ্যাট</a><a href="notices.html" class=" ">📢 নোটিশ</a><a href="news.html">📰 খবর</a><a href="tools.html">🧰 টুলস</a><a href="scanner.html">📷 স্ক্যানার</a><a href="map.html" class="active ">🗺️ ম্যাপ</a><a href="halls.html" class=" ">🏛️ হল</a><a href="departments.html" class=" ">🎓 বিভাগ</a><a href="teachers.html" class=" hideS">👨‍🏫 শিক্ষক</a><a href="buses.html" class=" hideS">🚌 বাস</a><a href="guides.html" class="hideS">🧭 গাইড</a><a href="links.html" class=" hideS">🔗 সেবা</a>
+<button class="iconbtn" id="themeBtn" title="ডে/নাইট">🌙</button></nav></header>
+<main class="wrap">
+<section class="hero"><h1>🗺️ ক্যাম্পাস ম্যাপ ও রুট</h1>
+<p>ভবন/হল/জায়গার নাম লিখতে শুরু করলেই সাজেশন আসবে। বেছে নিলে ম্যাপে দেখাবে, আর আপনার অবস্থান থেকে হাঁটার রুটও বের করে দেবে।</p></section>
+<div class="searchbar" style="position:relative"><input id="q" placeholder="🔎 জায়গার নাম লিখুন… যেমন: কার্জন হল" autocomplete="off">
+<select id="cat"><option value="">সব ধরন</option><option value="hall">হল</option><option value="building">ভবন/বিভাগ</option>
+<option value="library">লাইব্রেরি</option><option value="admin">প্রশাসন</option><option value="food">খাবার</option>
+<option value="transport">পরিবহন</option><option value="landmark">দর্শনীয়</option><option value="service">সেবা</option></select>
+<button class="btn" id="locBtn">📍 আমার অবস্থান</button>
+<div class="suggest" id="suggest" style="bottom:auto;top:56px"></div></div>
+<div class="map-layout"><div class="place-list" id="placeList"></div>
+<div><div id="map"></div><div class="card" id="routeInfo" style="margin-top:12px;display:none"></div></div></div>
+</main>
+<footer>DU AI — তথ্য অফিসিয়াল DU ওয়েবসাইট থেকে সংগৃহীত, যাচাইয়ের জন্য প্রতিটি কার্ডে অফিসিয়াল লিংক দেওয়া আছে।<br><b>Created by GM Naimur Rahman</b></footer>
+<script src="js/common.js"></script><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="js/nav.js"></script><script src="js/map.js"></script><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script></body></html>

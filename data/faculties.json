@@ -1,0 +1,609 @@
+{
+ "faculties": [
+  {
+   "name_en": "Faculty of Arts",
+   "name_bn": "কলা অনুষদ",
+   "dean": "Dr. Md. Abul Kalam Sarker",
+   "url": "https://www.du.ac.bd/faculty/FACARTS",
+   "departments": [
+    {
+     "name_en": "Department of Arabic",
+     "name_bn": "আরবি",
+     "url": "https://www.du.ac.bd/body/ARB",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/ARB"
+    },
+    {
+     "name_en": "Department of Bangla",
+     "name_bn": "বাংলা",
+     "url": "https://www.du.ac.bd/body/BNG",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/BNG"
+    },
+    {
+     "name_en": "Department of Dance",
+     "name_bn": "নৃত্য",
+     "url": "https://www.du.ac.bd/body/DDANCE",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of English",
+     "name_bn": "ইংরেজি",
+     "url": "https://www.du.ac.bd/body/ENG",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/ENG"
+    },
+    {
+     "name_en": "Department of History",
+     "name_bn": "ইতিহাস",
+     "url": "https://www.du.ac.bd/body/HIS",
+     "teacher_url": "https://www.du.ac.bd/body/FacultyMembers/HIS"
+    },
+    {
+     "name_en": "Department of Information Science and Library Management",
+     "name_bn": "তথ্যবিজ্ঞান ও গ্রন্থাগার ব্যবস্থাপনা",
+     "url": "https://www.du.ac.bd/body/LIS",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Islamic History & Culture",
+     "name_bn": null,
+     "url": "https://www.du.ac.bd/body/IHC",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Islamic Studies",
+     "name_bn": "ইসলামিক স্টাডিজ",
+     "url": "https://www.du.ac.bd/body/IST",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/IST"
+    },
+    {
+     "name_en": "Department of Linguistics",
+     "name_bn": "ভাষাবিজ্ঞান",
+     "url": "https://www.du.ac.bd/body/LIN",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Music",
+     "name_bn": "সংগীত",
+     "url": "https://www.du.ac.bd/body/DMUSIC",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Pali and Buddhist Studies",
+     "name_bn": "পালি ও বৌদ্ধ স্টাডিজ",
+     "url": "https://www.du.ac.bd/body/PBS",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Persian Language and Literature",
+     "name_bn": "ফারসি ভাষা ও সাহিত্য",
+     "url": "https://www.du.ac.bd/body/PERS",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Philosophy",
+     "name_bn": "দর্শন",
+     "url": "https://www.du.ac.bd/body/PHI",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/PHI"
+    },
+    {
+     "name_en": "Department of Sanskrit",
+     "name_bn": "সংস্কৃত",
+     "url": "https://www.du.ac.bd/body/SPL",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Theatre and Performance Studies",
+     "name_bn": "থিয়েটার ও পারফরম্যান্স স্টাডিজ",
+     "url": "https://www.du.ac.bd/body/TMU",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Urdu",
+     "name_bn": "উর্দু",
+     "url": "https://www.du.ac.bd/body/UPS",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of World Religions and Culture",
+     "name_bn": "বিশ্বধর্ম ও সংস্কৃতি",
+     "url": "https://www.du.ac.bd/body/WRC",
+     "teacher_url": null
+    }
+   ]
+  },
+  {
+   "name_en": "Faculty of Science",
+   "name_bn": "বিজ্ঞান অনুষদ",
+   "dean": "Dr. Md. Mufazzal Hossain",
+   "url": "https://www.du.ac.bd/faculty/FACSCI",
+   "departments": [
+    {
+     "name_en": "Department of Applied Mathematics",
+     "name_bn": "ফলিত গণিত",
+     "url": "https://www.du.ac.bd/body/APMAT",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Biomedical Physics & Technology",
+     "name_bn": null,
+     "url": "https://www.du.ac.bd/body/BIOPHY",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Chemistry",
+     "name_bn": "রসায়ন",
+     "url": "https://www.du.ac.bd/body/CHM",
+     "teacher_url": "https://du.ac.bd/index.php/body/FacultyMembers/CHM"
+    },
+    {
+     "name_en": "Department of Mathematics",
+     "name_bn": "গণিত",
+     "url": "https://www.du.ac.bd/body/MAT",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/MAT"
+    },
+    {
+     "name_en": "Department of Physics",
+     "name_bn": "পদার্থবিজ্ঞান",
+     "url": "https://www.du.ac.bd/body/PHY",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/PHY"
+    },
+    {
+     "name_en": "Department of Statistics",
+     "name_bn": "পরিসংখ্যান",
+     "url": "https://www.du.ac.bd/body/STA",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Theoretical and Computational Chemistry",
+     "name_bn": null,
+     "url": "https://www.du.ac.bd/body/TCC",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Theoretical Physics",
+     "name_bn": "তাত্ত্বিক পদার্থবিজ্ঞান",
+     "url": "https://www.du.ac.bd/body/TPHY",
+     "teacher_url": null
+    }
+   ]
+  },
+  {
+   "name_en": "Faculty of Law",
+   "name_bn": "আইন অনুষদ",
+   "dean": "Dr. Muhammad Ekramul Haque",
+   "url": "https://www.du.ac.bd/faculty/FACLAW",
+   "departments": [
+    {
+     "name_en": "Department of Law",
+     "name_bn": "আইন",
+     "url": "https://www.du.ac.bd/body/LAW",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/law"
+    }
+   ]
+  },
+  {
+   "name_en": "Faculty of Business Studies",
+   "name_bn": "ব্যবসায় শিক্ষা অনুষদ",
+   "dean": "Abu Naser Ahmed Ishtiaque",
+   "url": "https://www.du.ac.bd/faculty/FACBUSNS",
+   "departments": [
+    {
+     "name_en": "Department of Accounting",
+     "name_bn": null,
+     "url": "https://www.du.ac.bd/body/ACC",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/acc"
+    },
+    {
+     "name_en": "Department of Banking and Insurance",
+     "name_bn": "ব্যাংকিং ও বীমা",
+     "url": "https://www.du.ac.bd/body/BIN",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/bin"
+    },
+    {
+     "name_en": "Department of Finance",
+     "name_bn": "ফাইন্যান্স",
+     "url": "https://www.du.ac.bd/body/FIB",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/fib"
+    },
+    {
+     "name_en": "Department of International Business",
+     "name_bn": "আন্তর্জাতিক ব্যবসায়",
+     "url": "https://www.du.ac.bd/body/INTBS",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Management",
+     "name_bn": "ব্যবস্থাপনা",
+     "url": "https://www.du.ac.bd/body/MAN",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/MAN"
+    },
+    {
+     "name_en": "Department of Management Information Systems (MIS)",
+     "name_bn": null,
+     "url": "https://www.du.ac.bd/body/MIS",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Marketing",
+     "name_bn": "মার্কেটিং",
+     "url": "https://www.du.ac.bd/body/MRK",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/MRK"
+    },
+    {
+     "name_en": "Department of Organization Strategy and Leadership",
+     "name_bn": "অর্গানাইজেশন স্ট্র্যাটেজি ও লিডারশিপ",
+     "url": "https://www.du.ac.bd/body/OSL",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Tourism and Hospitality Management",
+     "name_bn": "পর্যটন ও হসপিটালিটি ব্যবস্থাপনা",
+     "url": "https://www.du.ac.bd/body/THM",
+     "teacher_url": null
+    }
+   ]
+  },
+  {
+   "name_en": "Faculty of Social Sciences",
+   "name_bn": "সামাজিক বিজ্ঞান অনুষদ",
+   "dean": "Kazi Mohammad Mahbobor Rahman",
+   "url": "https://www.du.ac.bd/faculty/FACSOCSCI",
+   "departments": [
+    {
+     "name_en": "Department of Anthropology",
+     "name_bn": "নৃবিজ্ঞান",
+     "url": "https://www.du.ac.bd/body/ANT",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Communication Disorders",
+     "name_bn": "যোগাযোগ বৈকল্য",
+     "url": "https://www.du.ac.bd/body/COMD",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Criminology",
+     "name_bn": "অপরাধবিজ্ঞান",
+     "url": "https://www.du.ac.bd/body/CLG",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Development Studies",
+     "name_bn": "উন্নয়ন অধ্যয়ন",
+     "url": "https://www.du.ac.bd/body/DVS",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Economics",
+     "name_bn": "অর্থনীতি",
+     "url": "https://www.du.ac.bd/body/ECO",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/ECO"
+    },
+    {
+     "name_en": "Department of International Relations",
+     "name_bn": "আন্তর্জাতিক সম্পর্ক",
+     "url": "https://www.du.ac.bd/body/IR",
+     "teacher_url": "https://www.du.ac.bd/body/FacultyMembers/IR"
+    },
+    {
+     "name_en": "Department of Japanese Studies",
+     "name_bn": "জাপানিজ স্টাডিজ",
+     "url": "https://www.du.ac.bd/body/DJS",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Mass Communication & Journalism",
+     "name_bn": null,
+     "url": "https://www.du.ac.bd/body/MCJ",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/MCJ"
+    },
+    {
+     "name_en": "Department of Peace and Conflict Studies",
+     "name_bn": "শান্তি ও সংঘর্ষ অধ্যয়ন",
+     "url": "https://www.du.ac.bd/body/PCE",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Political Science",
+     "name_bn": "রাষ্ট্রবিজ্ঞান",
+     "url": "https://www.du.ac.bd/body/PSC",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/PSC"
+    },
+    {
+     "name_en": "Department of Population Sciences",
+     "name_bn": "জনসংখ্যা বিজ্ঞান",
+     "url": "https://www.du.ac.bd/body/POPS",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Printing and Publication Studies",
+     "name_bn": "মুদ্রণ ও প্রকাশনা অধ্যয়ন",
+     "url": "https://www.du.ac.bd/body/DPUB",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Public Administration",
+     "name_bn": "লোক প্রশাসন",
+     "url": "https://www.du.ac.bd/body/PUB",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/PUB"
+    },
+    {
+     "name_en": "Department of Sociology",
+     "name_bn": "সমাজবিজ্ঞান",
+     "url": "https://www.du.ac.bd/body/SOC",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/SOC"
+    },
+    {
+     "name_en": "Department of Television, Film and Photography",
+     "name_bn": "টেলিভিশন, চলচ্চিত্র ও আলোকচিত্র",
+     "url": "https://www.du.ac.bd/body/TFS",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Women and Gender Studies",
+     "name_bn": "উইমেন অ্যান্ড জেন্ডার স্টাডিজ",
+     "url": "https://www.du.ac.bd/body/WOS",
+     "teacher_url": null
+    }
+   ]
+  },
+  {
+   "name_en": "Faculty of Biological Sciences",
+   "name_bn": "জীববিজ্ঞান অনুষদ",
+   "dean": "Dr. Md. Abdul Karim",
+   "url": "https://www.du.ac.bd/faculty/FACBIO",
+   "departments": [
+    {
+     "name_en": "Department of Biochemistry and Molecular Biology",
+     "name_bn": "প্রাণরসায়ন ও অনুপ্রাণ বিজ্ঞান",
+     "url": "https://www.du.ac.bd/body/BCH",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Botany",
+     "name_bn": "উদ্ভিদবিজ্ঞান",
+     "url": "https://www.du.ac.bd/body/BOT",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/BOT"
+    },
+    {
+     "name_en": "Department of Clinical Psychology",
+     "name_bn": "ক্লিনিক্যাল মনোবিজ্ঞান",
+     "url": "https://www.du.ac.bd/body/CPS",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Educational and Counselling Psychology",
+     "name_bn": "শিক্ষা ও কাউন্সেলিং মনোবিজ্ঞান",
+     "url": "https://www.du.ac.bd/body/DECP",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Fisheries",
+     "name_bn": "মৎস্যবিজ্ঞান",
+     "url": "https://www.du.ac.bd/body/AQF",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Genetic Engineering and Biotechnology",
+     "name_bn": "জেনেটিক ইঞ্জিনিয়ারিং ও বায়োটেকনোলজি",
+     "url": "https://www.du.ac.bd/body/GET",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Microbiology",
+     "name_bn": "অণুজীববিজ্ঞান",
+     "url": "https://www.du.ac.bd/body/MBI",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Psychology",
+     "name_bn": "মনোবিজ্ঞান",
+     "url": "https://www.du.ac.bd/body/PSY",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/PSY"
+    },
+    {
+     "name_en": "Department of Public Health",
+     "name_bn": null,
+     "url": "https://www.du.ac.bd/body/DPH",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Soil, Water & Environment",
+     "name_bn": null,
+     "url": "https://www.du.ac.bd/body/SSC",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Zoology",
+     "name_bn": "প্রাণিবিদ্যা",
+     "url": "https://www.du.ac.bd/body/ZOO",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/zoo"
+    }
+   ]
+  },
+  {
+   "name_en": "Faculty of Pharmacy",
+   "name_bn": "ফার্মেসী অনুষদ",
+   "dean": "Dr. Md. Selim Reza",
+   "url": "https://www.du.ac.bd/faculty/FACPHAR",
+   "departments": [
+    {
+     "name_en": "Department of Clinical Pharmacy and Pharmacology",
+     "name_bn": "ক্লিনিক্যাল ফার্মেসী ও ফার্মাকোলজি",
+     "url": "https://www.du.ac.bd/body/CPP",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Pharmaceutical Chemistry",
+     "name_bn": "ফার্মাসিউটিক্যাল রসায়ন",
+     "url": "https://www.du.ac.bd/body/PCHM",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Pharmaceutical Technology",
+     "name_bn": "ফার্মাসিউটিক্যাল প্রযুক্তি",
+     "url": "https://www.du.ac.bd/body/PTCH",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Pharmacy",
+     "name_bn": "ফার্মেসী",
+     "url": "https://www.du.ac.bd/body/PHAR",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/PHAR"
+    }
+   ]
+  },
+  {
+   "name_en": "Faculty of Earth and Environmental Sciences",
+   "name_bn": "ভূ ও পরিবেশ বিজ্ঞান অনুষদ",
+   "dean": "Dr. Md. Humayun Kabir",
+   "url": "https://www.du.ac.bd/faculty/FACEESC",
+   "departments": [
+    {
+     "name_en": "Department of Disaster Science and Climate Resilience",
+     "name_bn": "দুর্যোগ বিজ্ঞান ও জলবায়ু সহনশীলতা",
+     "url": "https://www.du.ac.bd/body/DSM",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Geography & Environment",
+     "name_bn": null,
+     "url": "https://www.du.ac.bd/body/GEN",
+     "teacher_url": "https://www.du.ac.bd/body/FacultyMembers/GEN"
+    },
+    {
+     "name_en": "Department of Geology",
+     "name_bn": "ভূতত্ত্ব",
+     "url": "https://www.du.ac.bd/body/GLG",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Meteorology",
+     "name_bn": "আবহাওয়াবিজ্ঞান",
+     "url": "https://www.du.ac.bd/body/DEMET",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Oceanography",
+     "name_bn": "সমুদ্রবিজ্ঞান",
+     "url": "https://www.du.ac.bd/body/OCN",
+     "teacher_url": null
+    }
+   ]
+  },
+  {
+   "name_en": "Faculty of Engineering and Technology",
+   "name_bn": "প্রকৌশল ও প্রযুক্তি অনুষদ",
+   "dean": "Dr. Md. Nurul Amin",
+   "url": "https://www.du.ac.bd/faculty/FACENGG",
+   "departments": [
+    {
+     "name_en": "Department of Applied Chemistry & Chemical Engineering",
+     "name_bn": "ফলিত রসায়ন ও রাসায়নিক প্রকৌশল",
+     "url": "https://www.du.ac.bd/body/ACT",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Computer Science and Engineering",
+     "name_bn": "কম্পিউটার বিজ্ঞান ও প্রকৌশল",
+     "url": "https://www.du.ac.bd/body/CSE",
+     "teacher_url": "https://du.ac.bd/body/FacultyMembers/CSE"
+    },
+    {
+     "name_en": "Department of Electrical and Electronic Engineering",
+     "name_bn": "তড়িৎ ও ইলেকট্রনিক প্রকৌশল",
+     "url": "https://www.du.ac.bd/body/EEE",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Nuclear Engineering",
+     "name_bn": "নিউক্লিয়ার প্রকৌশল",
+     "url": "https://www.du.ac.bd/body/NED",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Robotics and Mechatronics Engineering",
+     "name_bn": "রোবোটিক্স ও মেকাট্রনিক্স প্রকৌশল",
+     "url": "https://www.du.ac.bd/body/RME",
+     "teacher_url": null
+    }
+   ]
+  },
+  {
+   "name_en": "Faculty of Fine Art",
+   "name_bn": "চারুকলা অনুষদ",
+   "dean": "Dr. Md. Azharul Islam Sheikh",
+   "url": "https://www.du.ac.bd/faculty/FACFART",
+   "departments": [
+    {
+     "name_en": "Department of Art History",
+     "name_bn": null,
+     "url": "https://www.du.ac.bd/body/HIART",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Ceramic",
+     "name_bn": null,
+     "url": "https://www.du.ac.bd/body/DCER",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Craft",
+     "name_bn": null,
+     "url": "https://www.du.ac.bd/body/DCRAFT",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Drawing and Painting",
+     "name_bn": "অঙ্কন ও চিত্রণ",
+     "url": "https://www.du.ac.bd/body/DDP",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Graphic Design",
+     "name_bn": "গ্রাফিক ডিজাইন",
+     "url": "https://www.du.ac.bd/body/GDESIGN",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Oriental Art",
+     "name_bn": "প্রাচ্যকলা",
+     "url": "https://www.du.ac.bd/body/OARTS",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Printmaking",
+     "name_bn": "ছাপচিত্র",
+     "url": "https://www.du.ac.bd/body/DPMK",
+     "teacher_url": null
+    },
+    {
+     "name_en": "Department of Sculpture",
+     "name_bn": "ভাস্কর্য",
+     "url": "https://www.du.ac.bd/body/DSCULP",
+     "teacher_url": null
+    }
+   ]
+  },
+  {
+   "name_en": "Faculty of Education",
+   "name_bn": "শিক্ষা অনুষদ",
+   "dean": "Abdul Hannan Khan",
+   "url": "https://www.du.ac.bd/faculty/FACED",
+   "departments": []
+  },
+  {
+   "name_en": "Faculty of Medicine",
+   "name_bn": "মেডিসিন অনুষদ",
+   "dean": "Prof. Dr. Nadim Ahmed",
+   "url": "https://www.du.ac.bd/faculty/FACMED",
+   "departments": []
+  },
+  {
+   "name_en": "Faculty of Postgraduate Medical Sciences and Research",
+   "name_bn": "স্নাতকোত্তর চিকিৎসা বিজ্ঞান ও গবেষণা অনুষদ",
+   "dean": "Professor Ahmed Sami-Al-Hasan",
+   "url": "https://www.du.ac.bd/faculty/FACPGMR",
+   "departments": []
+  }
+ ]
+}

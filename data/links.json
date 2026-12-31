@@ -1,0 +1,177 @@
+[
+ {
+  "title": "University of Dhaka (main website)",
+  "title_bn": null,
+  "url": "https://www.du.ac.bd/",
+  "desc": "Home link in official site header.",
+  "category": "সেবা"
+ },
+ {
+  "title": "Departments",
+  "title_bn": null,
+  "url": "https://www.du.ac.bd/departments",
+  "desc": "",
+  "category": "সেবা"
+ },
+ {
+  "title": "Institutes",
+  "title_bn": null,
+  "url": "https://www.du.ac.bd/institutes",
+  "desc": "Also https://www.du.ac.bd/allDepartments/INST",
+  "category": "সেবা"
+ },
+ {
+  "title": "Halls of Residence",
+  "title_bn": null,
+  "url": "https://www.du.ac.bd/students/HallsResidence",
+  "desc": "",
+  "category": "সেবা"
+ },
+ {
+  "title": "Offices of Deans / Faculties",
+  "title_bn": null,
+  "url": "https://www.du.ac.bd/officesOfDeans",
+  "desc": "",
+  "category": "সেবা"
+ },
+ {
+  "title": "Undergraduate Admission",
+  "title_bn": null,
+  "url": "https://admission.eis.du.ac.bd/",
+  "desc": "Official admission portal (application, admit card, admission result, subject choice). Root URL is the portal domain returned in search results.",
+  "category": "সেবা"
+ },
+ {
+  "title": "Student Login",
+  "title_bn": null,
+  "url": "https://ssl.du.ac.bd/studentlogin",
+  "desc": "Student Login link in official site header. This is the verified student login; see unverified student.eis.du.ac.bd entry below.",
+  "category": "সেবা"
+ },
+ {
+  "title": "DU Login",
+  "title_bn": null,
+  "url": "https://ssl.du.ac.bd/login",
+  "desc": "",
+  "category": "সেবা"
+ },
+ {
+  "title": "Online Services (incl. Examination Results, certificate/marksheet/transcript application, exam form fill-up)",
+  "title_bn": null,
+  "url": "https://www.du.ac.bd/onlineServices",
+  "desc": "Search snippet of official page lists: Apply for Certificate/Marksheet, Apply for Govt. Scholarships, Examination Results, Apply for Transcript, Exam Form Fill-up.",
+  "category": "সেবা"
+ },
+ {
+  "title": "Libraries",
+  "title_bn": null,
+  "url": "https://www.du.ac.bd/libraries",
+  "desc": "Central Library + E-Library.",
+  "category": "সেবা"
+ },
+ {
+  "title": "Dhaka University Library - account / facilities",
+  "title_bn": null,
+  "url": "https://www.du.ac.bd/library/content/account",
+  "desc": "Also https://www.du.ac.bd/library/content/facilities and https://www.du.ac.bd/library/content/policies_and_rules",
+  "category": "সেবা"
+ },
+ {
+  "title": "Dhaka University Library Online Catalog (OPAC)",
+  "title_bn": null,
+  "url": "http://catalog.library.du.ac.bd/",
+  "desc": "Catalog host verified from official catalog record URLs; root path not separately fetched.",
+  "category": "সেবা"
+ },
+ {
+  "title": "Library remote access gateway",
+  "title_bn": null,
+  "url": "http://gateway.library.du.ac.bd:2048/login",
+  "desc": "As printed on official library e-journal/e-book pages.",
+  "category": "সেবা"
+ },
+ {
+  "title": "AIS Dashboard",
+  "title_bn": null,
+  "url": "https://aisdashboard.its.du.ac.bd/",
+  "desc": "",
+  "category": "সেবা"
+ },
+ {
+  "title": "Citizen's Charter (APA)",
+  "title_bn": null,
+  "url": "https://apa.du.ac.bd/get_content/6/21",
+  "desc": "",
+  "category": "সেবা"
+ },
+ {
+  "title": "Registered Graduate",
+  "title_bn": null,
+  "url": "https://reggrad.du.ac.bd/",
+  "desc": "",
+  "category": "সেবা"
+ },
+ {
+  "title": "Convocation",
+  "title_bn": null,
+  "url": "https://convocation.du.ac.bd/",
+  "desc": "",
+  "category": "সেবা"
+ },
+ {
+  "title": "DU Journal",
+  "title_bn": null,
+  "url": "https://www.du.ac.bd/du_journal",
+  "desc": "",
+  "category": "সেবা"
+ },
+ {
+  "title": "Controller of Examinations - Academic Services Portal",
+  "title_bn": null,
+  "url": "https://eco.du.ac.bd/",
+  "desc": "eco.du.ac.bd; page says thirteen faculties served by Office of the Controller of Examinations.",
+  "category": "সেবা"
+ },
+ {
+  "title": "Faculty of Medicine website",
+  "title_bn": null,
+  "url": "https://fm.du.ac.bd/",
+  "desc": "",
+  "category": "সেবা"
+ },
+ {
+  "title": "Official Facebook",
+  "title_bn": null,
+  "url": "https://www.facebook.com/duadministration",
+  "desc": "",
+  "category": "সেবা"
+ },
+ {
+  "title": "Official YouTube",
+  "title_bn": null,
+  "url": "https://www.youtube.com/@DhakaUniversityDU",
+  "desc": "",
+  "category": "সেবা"
+ },
+ {
+  "title": "Result — result.du.ac.bd",
+  "title_bn": "রেজাল্ট (result.du.ac.bd)",
+  "url": "https://result.du.ac.bd",
+  "desc": "শিক্ষার্থীদের ফলাফল দেখার সাইট (ব্যবহারকারীর দেওয়া ঠিকানা; অফিসিয়াল পেজে যাচাই হয়নি, না খুললে du.ac.bd-এর Online Services দেখুন)",
+  "category": "রেজাল্ট"
+ },
+ {
+  "title": "Student EIS — student.eis.du.ac.bd",
+  "title_bn": "শিক্ষার্থী EIS (student.eis.du.ac.bd)",
+  "url": "https://student.eis.du.ac.bd",
+  "desc": "শিক্ষার্থীদের EIS সাইট (ব্যবহারকারীর দেওয়া ঠিকানা; অফিসিয়াল পেজে যাচাই হয়নি)",
+  "category": "শিক্ষার্থী সেবা"
+ },
+ {
+  "title": "Admission EIS",
+  "title_bn": "ভর্তি (admission.eis.du.ac.bd)",
+  "url": "https://admission.eis.du.ac.bd/",
+  "desc": "ভর্তি সংক্রান্ত অফিসিয়াল পোর্টাল",
+  "category": "ভর্তি"
+ }
+]

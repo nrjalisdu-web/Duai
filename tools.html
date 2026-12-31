@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="bn"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>টুলস | DU AI — ঢাকা বিশ্ববিদ্যালয় সহকারী</title>
+<meta name="description" content="DU AI টুলস: ডকুমেন্ট স্ক্যানার, ঢাবি এলাকার আবহাওয়া, ঘড়ি ও বাংলা তারিখ, ম্যাপ, নোটিশ, বাস ও অন্যান্য সেবা।">
+<link rel="icon" href="assets/favicon.svg"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0b4f3a"><link rel="stylesheet" href="css/style.css">
+<style>
+.tl-wrap{max-width:980px;margin:0 auto}
+.tl-card{display:block;color:var(--text)}
+.tl-card .tl-ico{font-size:38px;line-height:1.15}
+.tl-card .go{font-weight:700;color:var(--green2);font-size:14px}
+[data-theme=dark] .tl-card .go{color:#7fd6ae}
+.tl-feature{border:2px solid var(--gold)}
+</style></head><body>
+<header class="topbar"><div class="logo">DU</div><div class="brand"><b>DU AI</b><small>ঢাকা বিশ্ববিদ্যালয় সহকারী</small></div>
+<nav class="nav"><a href="index.html">🏠 হোম</a><a href="#" onclick="history.back();return false">⬅️ পেছনে</a><a href="index.html">🤖 AI চ্যাট</a><a href="tools.html" class="active">🧰 টুলস</a><a href="scanner.html">📷 স্ক্যানার</a><a href="notices.html">📢 নোটিশ</a><a href="map.html">🗺️ ম্যাপ</a><a href="halls.html" class="hideS">🏛️ হল</a><a href="departments.html" class="hideS">🎓 বিভাগ</a><a href="teachers.html" class="hideS">👨‍🏫 শিক্ষক</a><a href="buses.html" class="hideS">🚌 বাস</a><a href="guides.html" class="hideS">🧭 গাইড</a><a href="links.html" class="hideS">🔗 সেবা</a>
+<button class="iconbtn" id="themeBtn" title="ডে/নাইট">🌙</button></nav></header>
+<main class="wrap">
+<section class="hero"><h1>🧰 DU AI টুলস</h1>
+<p>প্রতিদিনের কাজের ছোট ছোট টুল এক জায়গায় — নোট স্ক্যান, আবহাওয়া, সময় আর ক্যাম্পাসের দরকারি সেবা।</p></section>
+
+<div class="tl-wrap">
+  <h2 class="section-title">🌦️ আবহাওয়া ও সময় — ঢাকা বিশ্ববিদ্যালয়</h2>
+  <div id="duaiWeather" data-duai-weather></div>
+
+  <h2 class="section-title">🛠️ টুলসমূহ</h2>
+  <div class="grid">
+    <a class="card tl-card tl-feature" href="scanner.html">
+      <div class="tl-ico">📷</div><h3>ডকুমেন্ট স্ক্যানার</h3>
+      <p>নোট, খাতা বা কাগজ স্ক্যান করে কোণা মিলিয়ে পরিষ্কার JPG, PNG ও একসঙ্গে PDF বানান। ছবি ফোনেই থাকে।</p>
+      <span class="go">স্ক্যান শুরু করুন ➤</span></a>
+    <a class="card tl-card" href="index.html">
+      <div class="tl-ico">🤖</div><h3>AI চ্যাট</h3>
+      <p>হল, বিভাগ, শিক্ষক, বাস বা কোনো ভবনের পথ — বাংলায় জিজ্ঞেস করুন, উত্তর পেয়ে যান।</p>
+      <span class="go">চ্যাটে যান ➤</span></a>
+    <a class="card tl-card" href="map.html">
+      <div class="tl-ico">🗺️</div><h3>ক্যাম্পাস ম্যাপ ও রুট</h3>
+      <p>কোন ভবন কোথায়, কীভাবে যাবেন — ম্যাপে দেখে নিন।</p>
+      <span class="go">ম্যাপ খুলুন ➤</span></a>
+    <a class="card tl-card" href="notices.html">
+      <div class="tl-ico">📢</div><h3>নোটিশ বোর্ড</h3>
+      <p>ভর্তি, পরীক্ষা, হল ও বৃত্তির সর্বশেষ নোটিশ এক জায়গায়।</p>
+      <span class="go">নোটিশ দেখুন ➤</span></a>
+    <a class="card tl-card" href="buses.html">
+      <div class="tl-ico">🚌</div><h3>বিশ্ববিদ্যালয়ের বাস</h3>
+      <p>বাসের রুট ও সময়সূচি দেখে নিন যাত্রার আগেই।</p>
+      <span class="go">বাসের তথ্য ➤</span></a>
+    <a class="card tl-card" href="departments.html">
+      <div class="tl-ico">🎓</div><h3>বিভাগ ও ইনস্টিটিউট</h3>
+      <p>সব অনুষদ, বিভাগ ও ইনস্টিটিউটের তথ্য খুঁজুন।</p>
+      <span class="go">বিভাগ দেখুন ➤</span></a>
+    <a class="card tl-card" href="halls.html">
+      <div class="tl-ico">🏛️</div><h3>হলসমূহ</h3>
+      <p>ছাত্র-ছাত্রীদের হলের তথ্য ও অবস্থান।</p>
+      <span class="go">হল দেখুন ➤</span></a>
+    <a class="card tl-card" href="teachers.html">
+      <div class="tl-ico">👨‍🏫</div><h3>শিক্ষক খুঁজুন</h3>
+      <p>বিভাগ অনুযায়ী শিক্ষকদের তথ্য খুঁজে নিন।</p>
+      <span class="go">শিক্ষক দেখুন ➤</span></a>
+    <a class="card tl-card" href="guides.html">
+      <div class="tl-ico">🧭</div><h3>গাইড</h3>
+      <p>ভর্তি, হল, লাইব্রেরিসহ নানা কাজের ধাপে ধাপে নির্দেশনা।</p>
+      <span class="go">গাইড পড়ুন ➤</span></a>
+    <a class="card tl-card" href="links.html">
+      <div class="tl-ico">🔗</div><h3>অনলাইন সেবা</h3>
+      <p>রেজাল্ট, ফি, লাইব্রেরিসহ দরকারি অফিসিয়াল লিংক।</p>
+      <span class="go">সেবা দেখুন ➤</span></a>
+  </div>
+</div>
+</main>
+<footer>DU AI — আবহাওয়ার তথ্য Open-Meteo থেকে, ঢাবি এলাকার জন্য।<br><b>Created by GM Naimur Rahman</b></footer>
+<script src="js/common.js"></script><script src="js/weather.js"></script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script></body></html>

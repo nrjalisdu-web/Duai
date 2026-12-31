@@ -1,0 +1,1687 @@
+{
+ "note_bn": "এগুলো সাধারণ তথ্যভিত্তিক পরিচিতি—কোনো শিক্ষার্থীর মন্তব্য বা রেটিং নয়। ভর্তি, পাঠ্যক্রম ও নিয়মের হালনাগাদ তথ্যের জন্য বিভাগের অফিসিয়াল পেজ দেখুন।",
+ "established_note_bn": "প্রতিষ্ঠার সাল শুধু সেখানেই দেওয়া হয়েছে যেখানে বিভাগের অফিসিয়াল du.ac.bd পেজে তা স্পষ্টভাবে পাওয়া গেছে (যাচাই: ৩১ ডিসেম্বর ২০২৬); বাকিগুলোতে null রাখা হয়েছে।",
+ "count": 84,
+ "departments": [
+  {
+   "id": "ARB",
+   "name_en": "Department of Arabic",
+   "name_bn": "আরবি",
+   "faculty_en": "Faculty of Arts",
+   "faculty_bn": "কলা অনুষদ",
+   "established": 1921,
+   "established_note_bn": "আরবি ও ইসলামিক স্টাডিজ নামে শুরু; ১৯৮০ সালে আলাদা আরবি বিভাগ হয়।",
+   "official_url": "https://www.du.ac.bd/body/ARB",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/ARB",
+   "overview_bn": "আরবি ভাষার ব্যাকরণ, সাহিত্য, কবিতা-গদ্য ও অনুবাদের পাশাপাশি আরব বিশ্বের ইতিহাস-সংস্কৃতি পড়ানো হয়। ধ্রুপদি ও আধুনিক আরবি—দুটোই এখানে গুরুত্ব পায়।",
+   "career_bn": "শিক্ষকতা, অনুবাদ ও দোভাষীর কাজ, মধ্যপ্রাচ্যভিত্তিক প্রতিষ্ঠান, গণমাধ্যম, সরকারি চাকরি ও গবেষণায় সুযোগ রয়েছে।",
+   "skills_bn": [
+    "আরবি ভাষায় দক্ষতা",
+    "অনুবাদ",
+    "সাহিত্য বিশ্লেষণ",
+    "গবেষণা ও লেখালেখি"
+   ],
+   "guidance_bn": "ভাষা শেখায় নিয়মিত অনুশীলনই মূল; ব্যাকরণের পাশাপাশি শোনা ও বলার চর্চা শুরু থেকেই রাখুন।"
+  },
+  {
+   "id": "BNG",
+   "name_en": "Department of Bangla",
+   "name_bn": "বাংলা",
+   "faculty_en": "Faculty of Arts",
+   "faculty_bn": "কলা অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/BNG",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/BNG",
+   "overview_bn": "বাংলা ভাষা ও সাহিত্যের ইতিহাস, প্রাচীন-মধ্যযুগ থেকে আধুনিক কবিতা, উপন্যাস, নাটক, প্রবন্ধ ও লোকসাহিত্য পড়ানো হয়। ভাষাবিজ্ঞান ও সাহিত্যতত্ত্বও পাঠ্যের অংশ।",
+   "career_bn": "শিক্ষকতা, প্রকাশনা ও সম্পাদনা, গণমাধ্যম, সাংস্কৃতিক প্রতিষ্ঠান, সরকারি চাকরি ও গবেষণায় কাজের সুযোগ আছে।",
+   "skills_bn": [
+    "সাহিত্য বিশ্লেষণ",
+    "শুদ্ধ বাংলা লেখা",
+    "সম্পাদনা",
+    "গবেষণা"
+   ],
+   "guidance_bn": "মূল বই পড়ার অভ্যাস গড়ুন; শুধু নোটনির্ভর পড়ায় সাহিত্যের রস ও গভীরতা ধরা পড়ে না।"
+  },
+  {
+   "id": "DDANCE",
+   "name_en": "Department of Dance",
+   "name_bn": "নৃত্য",
+   "faculty_en": "Faculty of Arts",
+   "faculty_bn": "কলা অনুষদ",
+   "established": 2014,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/DDANCE",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/DDANCE",
+   "overview_bn": "শাস্ত্রীয় ও লোকনৃত্যের তত্ত্ব ও ব্যবহারিক প্রশিক্ষণ, নৃত্যের ইতিহাস, ছন্দ-তাল ও মঞ্চ পরিবেশনার কৌশল শেখানো হয়।",
+   "career_bn": "নৃত্যশিল্পী ও প্রশিক্ষক, সাংস্কৃতিক প্রতিষ্ঠান, মঞ্চ ও গণমাধ্যম, শিক্ষকতা এবং কোরিওগ্রাফিতে ক্যারিয়ার গড়া যায়।",
+   "skills_bn": [
+    "নৃত্য পরিবেশনা",
+    "ছন্দ ও তালের জ্ঞান",
+    "কোরিওগ্রাফি",
+    "মঞ্চ উপস্থাপনা"
+   ],
+   "guidance_bn": "শারীরিক অনুশীলন ও নিয়মিত রেওয়াজ ছাড়া এ বিষয়ে এগোনো কঠিন; শরীরের যত্নও পড়ার অংশ।"
+  },
+  {
+   "id": "ENG",
+   "name_en": "Department of English",
+   "name_bn": "ইংরেজি",
+   "faculty_en": "Faculty of Arts",
+   "faculty_bn": "কলা অনুষদ",
+   "established": 1921,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/ENG",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/ENG",
+   "overview_bn": "ইংরেজি সাহিত্যের ইতিহাস, কবিতা-নাটক-উপন্যাস, সাহিত্যতত্ত্ব ও সমালোচনার পাশাপাশি ভাষা দক্ষতা গড়ে তোলা হয়।",
+   "career_bn": "শিক্ষকতা, গণমাধ্যম ও প্রকাশনা, অনুবাদ, করপোরেট যোগাযোগ, সরকারি চাকরি ও আন্তর্জাতিক প্রতিষ্ঠানে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "ইংরেজি ভাষায় সাবলীলতা",
+    "সাহিত্য বিশ্লেষণ",
+    "একাডেমিক লেখা",
+    "উপস্থাপনা"
+   ],
+   "guidance_bn": "পাঠ্যবইয়ের বাইরে ইংরেজি বই, প্রবন্ধ ও চলচ্চিত্রে সময় দিলে ভাষা ও সাহিত্য দুটোই শক্ত হয়।"
+  },
+  {
+   "id": "HIS",
+   "name_en": "Department of History",
+   "name_bn": "ইতিহাস",
+   "faculty_en": "Faculty of Arts",
+   "faculty_bn": "কলা অনুষদ",
+   "established": 1921,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/HIS",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/HIS",
+   "overview_bn": "বাংলাদেশ, দক্ষিণ এশিয়া ও বিশ্বের রাজনৈতিক, সামাজিক ও অর্থনৈতিক ইতিহাস, ঐতিহাসিক সূত্র বিশ্লেষণ ও ইতিহাস রচনার পদ্ধতি পড়ানো হয়।",
+   "career_bn": "শিক্ষকতা ও গবেষণা, আর্কাইভ ও জাদুঘর, গণমাধ্যম, সরকারি চাকরি ও উন্নয়ন সংস্থায় সুযোগ আছে।",
+   "skills_bn": [
+    "সূত্র বিশ্লেষণ",
+    "গবেষণা পদ্ধতি",
+    "যুক্তিনির্ভর লেখা",
+    "তথ্য যাচাই"
+   ],
+   "guidance_bn": "তারিখ মুখস্থের চেয়ে ঘটনার কারণ-ফল বোঝায় মন দিন; সেটাই ইতিহাস পড়ার আসল শক্তি।"
+  },
+  {
+   "id": "LIS",
+   "name_en": "Department of Information Science and Library Management",
+   "name_bn": "তথ্যবিজ্ঞান ও গ্রন্থাগার ব্যবস্থাপনা",
+   "faculty_en": "Faculty of Arts",
+   "faculty_bn": "কলা অনুষদ",
+   "established": 1959,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/LIS",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/LIS",
+   "overview_bn": "তথ্য সংগঠন, গ্রন্থাগার ও আর্কাইভ ব্যবস্থাপনা, ডিজিটাল লাইব্রেরি, তথ্য প্রযুক্তি ও গবেষণা পদ্ধতি শেখানো হয়।",
+   "career_bn": "বিশ্ববিদ্যালয় ও প্রতিষ্ঠানের গ্রন্থাগার, আর্কাইভ, তথ্যকেন্দ্র, প্রকাশনা ও ডিজিটাল তথ্য ব্যবস্থাপনায় কাজ পাওয়া যায়।",
+   "skills_bn": [
+    "তথ্য সংগঠন",
+    "ক্যাটালগিং ও মেটাডেটা",
+    "ডিজিটাল টুল ব্যবহার",
+    "সেবা ব্যবস্থাপনা"
+   ],
+   "guidance_bn": "প্রযুক্তির সঙ্গে তাল মিলিয়ে চলুন; আধুনিক গ্রন্থাগার এখন অনেকটাই ডিজিটাল।"
+  },
+  {
+   "id": "IHC",
+   "name_en": "Department of Islamic History & Culture",
+   "name_bn": "ইসলামিক ইতিহাস ও সংস্কৃতি",
+   "faculty_en": "Faculty of Arts",
+   "faculty_bn": "কলা অনুষদ",
+   "established": 1948,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/IHC",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/IHC",
+   "overview_bn": "ইসলামের আবির্ভাব থেকে মুসলিম শাসন, সভ্যতা, শিল্প-স্থাপত্য ও বাংলার মুসলিম ইতিহাস পড়ানো হয়।",
+   "career_bn": "শিক্ষকতা ও গবেষণা, জাদুঘর ও আর্কাইভ, গণমাধ্যম, সরকারি চাকরি ও সাংস্কৃতিক প্রতিষ্ঠানে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "ঐতিহাসিক বিশ্লেষণ",
+    "সূত্র পাঠ",
+    "গবেষণা",
+    "লেখালেখি"
+   ],
+   "guidance_bn": "ইতিহাসের ধারাবাহিকতা ও মানচিত্রের সঙ্গে মিলিয়ে পড়লে বিষয়টি অনেক সহজ হয়ে ওঠে।"
+  },
+  {
+   "id": "IST",
+   "name_en": "Department of Islamic Studies",
+   "name_bn": "ইসলামিক স্টাডিজ",
+   "faculty_en": "Faculty of Arts",
+   "faculty_bn": "কলা অনুষদ",
+   "established": 1921,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/IST",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/IST",
+   "overview_bn": "কুরআন-হাদিস, ফিকহ, ইসলামি ইতিহাস, দর্শন, অর্থনীতি ও সমাজব্যবস্থাসহ ইসলামি জ্ঞানের নানা শাখা পড়ানো হয়।",
+   "career_bn": "শিক্ষকতা, গবেষণা, ইসলামি ব্যাংকিং ও আর্থিক প্রতিষ্ঠান, ধর্মীয় ও সামাজিক প্রতিষ্ঠান এবং সরকারি চাকরিতে সুযোগ আছে।",
+   "skills_bn": [
+    "আরবি পাঠ দক্ষতা",
+    "ধর্মীয় জ্ঞান বিশ্লেষণ",
+    "গবেষণা",
+    "উপস্থাপনা"
+   ],
+   "guidance_bn": "মূল আরবি পাঠের সঙ্গে পরিচিত হতে আরবি ভাষায় ভিত শক্ত করা কাজে দেয়।"
+  },
+  {
+   "id": "LIN",
+   "name_en": "Department of Linguistics",
+   "name_bn": "ভাষাবিজ্ঞান",
+   "faculty_en": "Faculty of Arts",
+   "faculty_bn": "কলা অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/LIN",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/LIN",
+   "overview_bn": "ভাষার ধ্বনি, শব্দ, বাক্য ও অর্থের বৈজ্ঞানিক বিশ্লেষণ, ভাষার ইতিহাস, সমাজভাষাবিজ্ঞান ও ভাষা প্রযুক্তির ভিত্তি শেখানো হয়।",
+   "career_bn": "ভাষা প্রযুক্তি ও এনএলপি, অভিধান ও প্রকাশনা, শিক্ষকতা, অনুবাদ এবং গবেষণায় সুযোগ বাড়ছে।",
+   "skills_bn": [
+    "ভাষা বিশ্লেষণ",
+    "ধ্বনিতত্ত্ব ও ব্যাকরণ",
+    "তথ্য বিশ্লেষণ",
+    "প্রোগ্রামিংয়ের ভিত্তি"
+   ],
+   "guidance_bn": "ভাষা নিয়ে কৌতূহল আর যুক্তি—দুটোই লাগে; প্রযুক্তিগত দক্ষতা যোগ করলে সুযোগ আরও বাড়ে।"
+  },
+  {
+   "id": "DMUSIC",
+   "name_en": "Department of Music",
+   "name_bn": "সংগীত",
+   "faculty_en": "Faculty of Arts",
+   "faculty_bn": "কলা অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/DMUSIC",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/DMUSIC",
+   "overview_bn": "শাস্ত্রীয়, লোক ও আধুনিক সংগীতের তত্ত্ব ও ব্যবহারিক শিক্ষা, সংগীতের ইতিহাস এবং পরিবেশনার প্রশিক্ষণ দেওয়া হয়।",
+   "career_bn": "সংগীতশিল্পী ও প্রশিক্ষক, শিক্ষকতা, গণমাধ্যম ও মঞ্চ, সংগীত পরিচালনা এবং সাংস্কৃতিক প্রতিষ্ঠানে ক্যারিয়ার সম্ভব।",
+   "skills_bn": [
+    "কণ্ঠ/বাদ্য পরিবেশনা",
+    "সুর-তালের জ্ঞান",
+    "সংগীত তত্ত্ব",
+    "মঞ্চ উপস্থাপনা"
+   ],
+   "guidance_bn": "প্রতিদিনের রেওয়াজই এখানে সবচেয়ে বড় পুঁজি; তত্ত্বের পাশাপাশি শোনার অভ্যাস গড়ুন।"
+  },
+  {
+   "id": "PBS",
+   "name_en": "Department of Pali and Buddhist Studies",
+   "name_bn": "পালি ও বৌদ্ধ স্টাডিজ",
+   "faculty_en": "Faculty of Arts",
+   "faculty_bn": "কলা অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/PBS",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/PBS",
+   "overview_bn": "পালি ভাষা ও সাহিত্য, বৌদ্ধ ধর্ম-দর্শন, বৌদ্ধ সভ্যতার ইতিহাস ও ধ্যান-চর্চার তাত্ত্বিক দিক পড়ানো হয়।",
+   "career_bn": "শিক্ষকতা ও গবেষণা, সাংস্কৃতিক ও ধর্মীয় প্রতিষ্ঠান, অনুবাদ, পর্যটন ও সরকারি চাকরিতে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "পালি ভাষা পাঠ",
+    "দর্শন বিশ্লেষণ",
+    "অনুবাদ",
+    "গবেষণা"
+   ],
+   "guidance_bn": "ভাষা ও দর্শন দুটোতেই ধৈর্য দরকার; মূল পাঠ ধীরে ধীরে পড়ার অভ্যাস করুন।"
+  },
+  {
+   "id": "PERS",
+   "name_en": "Department of Persian Language and Literature",
+   "name_bn": "ফারসি ভাষা ও সাহিত্য",
+   "faculty_en": "Faculty of Arts",
+   "faculty_bn": "কলা অনুষদ",
+   "established": 1921,
+   "established_note_bn": "ফারসি ও উর্দু বিভাগ হিসেবে শুরু।",
+   "official_url": "https://www.du.ac.bd/body/PERS",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/PERS",
+   "overview_bn": "ফারসি ভাষা ও সাহিত্য, ইরানের ইতিহাস-সংস্কৃতি এবং বাংলা-ফারসি সাহিত্যিক সম্পর্ক পড়ানো হয়।",
+   "career_bn": "শিক্ষকতা, অনুবাদ, কূটনৈতিক ও সাংস্কৃতিক প্রতিষ্ঠান, গণমাধ্যম ও গবেষণায় সুযোগ আছে।",
+   "skills_bn": [
+    "ফারসি ভাষা দক্ষতা",
+    "অনুবাদ",
+    "সাহিত্য বিশ্লেষণ",
+    "গবেষণা"
+   ],
+   "guidance_bn": "ভাষা অনুশীলনের পাশাপাশি ফারসি কবিতা-সাহিত্য পড়লে বিষয়ের প্রতি আগ্রহ বাড়ে।"
+  },
+  {
+   "id": "PHI",
+   "name_en": "Department of Philosophy",
+   "name_bn": "দর্শন",
+   "faculty_en": "Faculty of Arts",
+   "faculty_bn": "কলা অনুষদ",
+   "established": 1921,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/PHI",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/PHI",
+   "overview_bn": "যুক্তিবিদ্যা, নীতিশাস্ত্র, অধিবিদ্যা, জ্ঞানতত্ত্ব, পাশ্চাত্য ও ভারতীয় দর্শন এবং দার্শনিকদের চিন্তা বিশ্লেষণ পড়ানো হয়।",
+   "career_bn": "শিক্ষকতা ও গবেষণা, সরকারি চাকরি, গণমাধ্যম, প্রকাশনা এবং নীতি-গবেষণা প্রতিষ্ঠানে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "যুক্তি ও বিশ্লেষণ",
+    "সমালোচনামূলক চিন্তা",
+    "যুক্তিনির্ভর লেখা",
+    "বিতর্ক ও উপস্থাপনা"
+   ],
+   "guidance_bn": "প্রশ্ন করতে শেখাই দর্শনের প্রাণ; প্রতিটি মতের পক্ষে-বিপক্ষে যুক্তি সাজানোর অভ্যাস করুন।"
+  },
+  {
+   "id": "SPL",
+   "name_en": "Department of Sanskrit",
+   "name_bn": "সংস্কৃত",
+   "faculty_en": "Faculty of Arts",
+   "faculty_bn": "কলা অনুষদ",
+   "established": 1921,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/SPL",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/SPL",
+   "overview_bn": "সংস্কৃত ভাষা ও সাহিত্য, ব্যাকরণ, প্রাচীন ভারতীয় দর্শন, নাটক-কাব্য ও পাণ্ডুলিপি পাঠ শেখানো হয়।",
+   "career_bn": "শিক্ষকতা ও গবেষণা, অনুবাদ, আর্কাইভ ও পাণ্ডুলিপি সংরক্ষণ, সাংস্কৃতিক প্রতিষ্ঠানে সুযোগ আছে।",
+   "skills_bn": [
+    "সংস্কৃত পাঠ",
+    "ব্যাকরণ বিশ্লেষণ",
+    "অনুবাদ",
+    "পাণ্ডুলিপি পাঠ"
+   ],
+   "guidance_bn": "ব্যাকরণে ভিত শক্ত হলে মূল পাঠ পড়া সহজ হয়; নিয়মিত অনুশীলন জরুরি।"
+  },
+  {
+   "id": "TMU",
+   "name_en": "Department of Theatre and Performance Studies",
+   "name_bn": "থিয়েটার ও পারফরম্যান্স স্টাডিজ",
+   "faculty_en": "Faculty of Arts",
+   "faculty_bn": "কলা অনুষদ",
+   "established": 1994,
+   "established_note_bn": "থিয়েটার ও সংগীত বিভাগ হিসেবে যাত্রা শুরু।",
+   "official_url": "https://www.du.ac.bd/body/TMU",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/TMU",
+   "overview_bn": "নাটক ও পারফরম্যান্সের তত্ত্ব, অভিনয়, নির্দেশনা, মঞ্চ-পরিকল্পনা এবং নাটকের ইতিহাস ও সমালোচনা শেখানো হয়।",
+   "career_bn": "অভিনয় ও নির্দেশনা, মঞ্চ ও গণমাধ্যম, সাংস্কৃতিক প্রতিষ্ঠান, শিক্ষকতা এবং ইভেন্ট ব্যবস্থাপনায় সুযোগ রয়েছে।",
+   "skills_bn": [
+    "অভিনয়",
+    "নির্দেশনা",
+    "মঞ্চ পরিকল্পনা",
+    "দলগত কাজ"
+   ],
+   "guidance_bn": "মঞ্চের কাজ দলগত; অনুশীলন ও প্রযোজনায় অংশ নেওয়াই শেখার সেরা উপায়।"
+  },
+  {
+   "id": "UPS",
+   "name_en": "Department of Urdu",
+   "name_bn": "উর্দু",
+   "faculty_en": "Faculty of Arts",
+   "faculty_bn": "কলা অনুষদ",
+   "established": 1921,
+   "established_note_bn": "ফারসি ও উর্দু নামে শুরু; ২০০৭ সালে আলাদা উর্দু বিভাগ হয়।",
+   "official_url": "https://www.du.ac.bd/body/UPS",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/UPS",
+   "overview_bn": "উর্দু ভাষা ও সাহিত্য, কবিতা-গজল, গদ্য এবং উপমহাদেশের উর্দু সাহিত্যিক ঐতিহ্য পড়ানো হয়।",
+   "career_bn": "শিক্ষকতা, অনুবাদ, গণমাধ্যম, সাংস্কৃতিক প্রতিষ্ঠান ও গবেষণায় সুযোগ আছে।",
+   "skills_bn": [
+    "উর্দু ভাষা দক্ষতা",
+    "সাহিত্য বিশ্লেষণ",
+    "অনুবাদ",
+    "লেখালেখি"
+   ],
+   "guidance_bn": "উর্দু কবিতা ও গদ্য নিয়মিত পড়লে ভাষা ও সাহিত্য দুটোই আয়ত্তে আসে।"
+  },
+  {
+   "id": "WRC",
+   "name_en": "Department of World Religions and Culture",
+   "name_bn": "বিশ্বধর্ম ও সংস্কৃতি",
+   "faculty_en": "Faculty of Arts",
+   "faculty_bn": "কলা অনুষদ",
+   "established": 1999,
+   "established_note_bn": "তুলনামূলক ধর্ম বিভাগ নামে প্রতিষ্ঠিত।",
+   "official_url": "https://www.du.ac.bd/body/WRC",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/WRC",
+   "overview_bn": "বিশ্বের প্রধান ধর্মসমূহের ইতিহাস, দর্শন ও আচার, ধর্মীয় সহাবস্থান এবং সংস্কৃতির সঙ্গে ধর্মের সম্পর্ক তুলনামূলকভাবে পড়ানো হয়।",
+   "career_bn": "শিক্ষকতা ও গবেষণা, আন্তঃধর্মীয় ও সামাজিক সংস্থা, গণমাধ্যম এবং সরকারি চাকরিতে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "তুলনামূলক বিশ্লেষণ",
+    "সাংস্কৃতিক সংবেদনশীলতা",
+    "গবেষণা",
+    "লেখালেখি"
+   ],
+   "guidance_bn": "নিরপেক্ষ ও শ্রদ্ধাশীল দৃষ্টিভঙ্গি নিয়ে পড়ুন; তুলনামূলক পড়াই এ বিষয়ের শক্তি।"
+  },
+  {
+   "id": "APMAT",
+   "name_en": "Department of Applied Mathematics",
+   "name_bn": "ফলিত গণিত",
+   "faculty_en": "Faculty of Science",
+   "faculty_bn": "বিজ্ঞান অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/APMAT",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/APMAT",
+   "overview_bn": "গণিতের প্রয়োগভিত্তিক শাখা—ডিফারেনশিয়াল সমীকরণ, সংখ্যাগত পদ্ধতি, তরল বলবিদ্যা ও গাণিতিক মডেলিং শেখানো হয়।",
+   "career_bn": "শিক্ষকতা ও গবেষণা, তথ্য বিশ্লেষণ, প্রকৌশল ও প্রযুক্তি প্রতিষ্ঠান, ব্যাংক-বীমা ও সরকারি চাকরিতে সুযোগ আছে।",
+   "skills_bn": [
+    "গাণিতিক মডেলিং",
+    "সমস্যা সমাধান",
+    "প্রোগ্রামিং",
+    "তথ্য বিশ্লেষণ"
+   ],
+   "guidance_bn": "তত্ত্বের পাশাপাশি কম্পিউটারভিত্তিক হিসাব ও প্রোগ্রামিং শিখলে প্রয়োগের সুযোগ বাড়ে।"
+  },
+  {
+   "id": "BIOPHY",
+   "name_en": "Department of Biomedical Physics & Technology",
+   "name_bn": "বায়োমেডিক্যাল পদার্থবিজ্ঞান ও প্রযুক্তি",
+   "faculty_en": "Faculty of Science",
+   "faculty_bn": "বিজ্ঞান অনুষদ",
+   "established": 2008,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/BIOPHY",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/BIOPHY",
+   "overview_bn": "পদার্থবিজ্ঞান ও প্রযুক্তির জ্ঞান চিকিৎসা ও জীববিজ্ঞানে প্রয়োগ—মেডিকেল ইমেজিং, রেডিয়েশন পদার্থবিজ্ঞান ও বায়োমেডিক্যাল যন্ত্রপাতি নিয়ে পড়ানো হয়।",
+   "career_bn": "হাসপাতালের মেডিকেল ফিজিক্স বিভাগ, চিকিৎসা প্রযুক্তি প্রতিষ্ঠান, গবেষণা ও শিক্ষকতায় সুযোগ রয়েছে।",
+   "skills_bn": [
+    "মেডিকেল ইমেজিং জ্ঞান",
+    "রেডিয়েশন নিরাপত্তা",
+    "যন্ত্রপাতি পরিচালনা",
+    "গবেষণা"
+   ],
+   "guidance_bn": "পদার্থবিজ্ঞান ও জীববিজ্ঞান দুটোতেই আগ্রহ থাকলে বিষয়টি মানানসই; ল্যাব কাজে মন দিন।"
+  },
+  {
+   "id": "CHM",
+   "name_en": "Department of Chemistry",
+   "name_bn": "রসায়ন",
+   "faculty_en": "Faculty of Science",
+   "faculty_bn": "বিজ্ঞান অনুষদ",
+   "established": 1921,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/CHM",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/CHM",
+   "overview_bn": "জৈব, অজৈব, ভৌত ও বিশ্লেষণী রসায়ন, ল্যাবরেটরি কাজ এবং রাসায়নিক বিক্রিয়া ও পদার্থের গঠন নিয়ে গভীর পড়াশোনা হয়।",
+   "career_bn": "ওষুধ, রাসায়নিক ও খাদ্য শিল্প, মান নিয়ন্ত্রণ ল্যাব, গবেষণা প্রতিষ্ঠান, শিক্ষকতা ও সরকারি চাকরিতে সুযোগ আছে।",
+   "skills_bn": [
+    "ল্যাব দক্ষতা",
+    "রাসায়নিক বিশ্লেষণ",
+    "নিরাপত্তা সচেতনতা",
+    "গবেষণা পদ্ধতি"
+   ],
+   "guidance_bn": "ল্যাবের কাজে নির্ভুলতা ও নিরাপত্তা—দুটোই অপরিহার্য; ধারণা পরিষ্কার করে পড়ুন।"
+  },
+  {
+   "id": "MAT",
+   "name_en": "Department of Mathematics",
+   "name_bn": "গণিত",
+   "faculty_en": "Faculty of Science",
+   "faculty_bn": "বিজ্ঞান অনুষদ",
+   "established": 1921,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/MAT",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/MAT",
+   "overview_bn": "বিশুদ্ধ গণিতের শাখা—বীজগণিত, বিশ্লেষণ, জ্যামিতি, টপোলজি ও সংখ্যাতত্ত্বসহ প্রমাণভিত্তিক গণিত শেখানো হয়।",
+   "career_bn": "শিক্ষকতা ও গবেষণা, তথ্য বিজ্ঞান, ব্যাংক-বীমা, প্রযুক্তি প্রতিষ্ঠান ও সরকারি চাকরিতে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "যুক্তি ও প্রমাণ",
+    "বিমূর্ত চিন্তা",
+    "সমস্যা সমাধান",
+    "প্রোগ্রামিংয়ের ভিত্তি"
+   ],
+   "guidance_bn": "প্রমাণ নিজে লেখার অভ্যাস করুন; গণিতে বোঝা আর লিখতে পারা একসঙ্গে এগোয়।"
+  },
+  {
+   "id": "PHY",
+   "name_en": "Department of Physics",
+   "name_bn": "পদার্থবিজ্ঞান",
+   "faculty_en": "Faculty of Science",
+   "faculty_bn": "বিজ্ঞান অনুষদ",
+   "established": 1921,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/PHY",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/PHY",
+   "overview_bn": "ধ্রুপদি ও আধুনিক পদার্থবিজ্ঞান—বলবিদ্যা, তড়িৎচুম্বক, কোয়ান্টাম তত্ত্ব, কঠিন অবস্থা ও পরীক্ষণভিত্তিক ল্যাব কাজ পড়ানো হয়।",
+   "career_bn": "গবেষণা ও শিক্ষকতা, প্রযুক্তি ও জ্বালানি খাত, তথ্য বিশ্লেষণ এবং সরকারি চাকরিতে সুযোগ আছে।",
+   "skills_bn": [
+    "গাণিতিক বিশ্লেষণ",
+    "ল্যাব ও পরীক্ষণ",
+    "প্রোগ্রামিং",
+    "সমস্যা সমাধান"
+   ],
+   "guidance_bn": "গণিতে ভিত শক্ত রাখুন; ধারণা ও সমীকরণের ভৌত অর্থ বোঝার চেষ্টা করুন।"
+  },
+  {
+   "id": "STA",
+   "name_en": "Department of Statistics",
+   "name_bn": "পরিসংখ্যান",
+   "faculty_en": "Faculty of Science",
+   "faculty_bn": "বিজ্ঞান অনুষদ",
+   "established": 1950,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/STA",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/STA",
+   "overview_bn": "তথ্য সংগ্রহ ও বিশ্লেষণ, সম্ভাবনা তত্ত্ব, অনুমান পরীক্ষা, রিগ্রেশন এবং পরিসংখ্যান সফটওয়্যার ব্যবহার শেখানো হয়।",
+   "career_bn": "তথ্য বিশ্লেষক হিসেবে ব্যাংক, গবেষণা সংস্থা, সরকারি পরিসংখ্যান দপ্তর, স্বাস্থ্য ও উন্নয়ন খাতে ব্যাপক সুযোগ রয়েছে।",
+   "skills_bn": [
+    "তথ্য বিশ্লেষণ",
+    "পরিসংখ্যান সফটওয়্যার (R/Python)",
+    "সম্ভাবনা ও মডেলিং",
+    "প্রতিবেদন লেখা"
+   ],
+   "guidance_bn": "সফটওয়্যার দক্ষতা ও বাস্তব তথ্য নিয়ে কাজের অভিজ্ঞতা ক্যারিয়ারে বড় সুবিধা দেয়।"
+  },
+  {
+   "id": "TCC",
+   "name_en": "Department of Theoretical and Computational Chemistry",
+   "name_bn": "তাত্ত্বিক ও কম্পিউটেশনাল রসায়ন",
+   "faculty_en": "Faculty of Science",
+   "faculty_bn": "বিজ্ঞান অনুষদ",
+   "established": 2016,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/TCC",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/TCC",
+   "overview_bn": "রসায়নের তাত্ত্বিক ও কম্পিউটারভিত্তিক মডেলিং—কোয়ান্টাম রসায়ন ও আণবিক সিমুলেশন দিয়ে পদার্থের আচরণ বোঝা শেখানো হয়।",
+   "career_bn": "গবেষণা প্রতিষ্ঠান, ওষুধ ও রাসায়নিক শিল্পের গবেষণা বিভাগ এবং উচ্চশিক্ষা-গবেষণায় সুযোগ আছে।",
+   "skills_bn": [
+    "কম্পিউটেশনাল মডেলিং",
+    "প্রোগ্রামিং",
+    "কোয়ান্টাম রসায়ন",
+    "তথ্য বিশ্লেষণ"
+   ],
+   "guidance_bn": "রসায়নের পাশাপাশি গণিত ও প্রোগ্রামিংয়ে দক্ষতা এ বিষয়ে এগিয়ে রাখে।"
+  },
+  {
+   "id": "TPHY",
+   "name_en": "Department of Theoretical Physics",
+   "name_bn": "তাত্ত্বিক পদার্থবিজ্ঞান",
+   "faculty_en": "Faculty of Science",
+   "faculty_bn": "বিজ্ঞান অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/TPHY",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/TPHY",
+   "overview_bn": "পদার্থবিজ্ঞানের মৌলিক তত্ত্ব—কোয়ান্টাম ক্ষেত্র তত্ত্ব, কণা পদার্থবিজ্ঞান, মহাবিশ্বতত্ত্ব ও গাণিতিক পদার্থবিজ্ঞান নিয়ে গবেষণামুখী পড়াশোনা হয়।",
+   "career_bn": "বিশ্ববিদ্যালয় ও গবেষণা প্রতিষ্ঠানে গবেষণা-শিক্ষকতা এবং উচ্চশিক্ষায় সুযোগ প্রধান; বিশ্লেষণী দক্ষতা অন্য খাতেও কাজে লাগে।",
+   "skills_bn": [
+    "উচ্চতর গণিত",
+    "তাত্ত্বিক বিশ্লেষণ",
+    "গবেষণা",
+    "প্রোগ্রামিং"
+   ],
+   "guidance_bn": "গভীর গণিত ও ধৈর্য দরকার; গবেষণায় আগ্রহ থাকলে বিষয়টি বিশেষভাবে মানানসই।"
+  },
+  {
+   "id": "LAW",
+   "name_en": "Department of Law",
+   "name_bn": "আইন",
+   "faculty_en": "Faculty of Law",
+   "faculty_bn": "আইন অনুষদ",
+   "established": 1921,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/LAW",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/LAW",
+   "overview_bn": "সাংবিধানিক, ফৌজদারি, দেওয়ানি, আন্তর্জাতিক ও বাণিজ্যিক আইন, আইনি যুক্তি ও মামলা বিশ্লেষণ পড়ানো হয়।",
+   "career_bn": "আইনজীবী হিসেবে প্র্যাকটিস, বিচার বিভাগ, করপোরেট আইনি বিভাগ, সরকারি চাকরি ও মানবাধিকার সংস্থায় সুযোগ রয়েছে।",
+   "skills_bn": [
+    "আইনি যুক্তি",
+    "মামলা বিশ্লেষণ",
+    "খসড়া লেখা",
+    "বিতর্ক ও উপস্থাপনা"
+   ],
+   "guidance_bn": "আইনের ধারা মুখস্থের পাশাপাশি রায় পড়া ও যুক্তি সাজানোর অভ্যাস গড়ুন।"
+  },
+  {
+   "id": "ACC",
+   "name_en": "Department of Accounting",
+   "name_bn": "হিসাববিজ্ঞান",
+   "faculty_en": "Faculty of Business Studies",
+   "faculty_bn": "ব্যবসায় শিক্ষা অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/ACC",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/ACC",
+   "overview_bn": "হিসাবরক্ষণ, আর্থিক প্রতিবেদন, অডিট, কর ও ব্যয় হিসাবসহ ব্যবসায়ের আর্থিক তথ্য তৈরি ও বিশ্লেষণ শেখানো হয়।",
+   "career_bn": "হিসাবরক্ষক ও অডিটর, ব্যাংক ও আর্থিক প্রতিষ্ঠান, করপোরেট অর্থ বিভাগ এবং পেশাদার হিসাববিজ্ঞান (CA/CMA) পথে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "আর্থিক হিসাব",
+    "অডিট ও কর জ্ঞান",
+    "এক্সেল ও হিসাব সফটওয়্যার",
+    "বিশ্লেষণী চিন্তা"
+   ],
+   "guidance_bn": "সংখ্যার নির্ভুলতা ও নিয়মিত অনুশীলন জরুরি; পেশাদার ডিগ্রির পরিকল্পনা আগে থেকে রাখুন।"
+  },
+  {
+   "id": "BIN",
+   "name_en": "Department of Banking and Insurance",
+   "name_bn": "ব্যাংকিং ও বীমা",
+   "faculty_en": "Faculty of Business Studies",
+   "faculty_bn": "ব্যবসায় শিক্ষা অনুষদ",
+   "established": 2004,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/BIN",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/BIN",
+   "overview_bn": "ব্যাংক ব্যবস্থাপনা, ঋণ ও ঝুঁকি, বীমা, আর্থিক বাজার এবং ব্যাংকিং আইন-বিধি পড়ানো হয়।",
+   "career_bn": "ব্যাংক ও আর্থিক প্রতিষ্ঠান, বীমা কোম্পানি, কেন্দ্রীয় ব্যাংকসহ সরকারি চাকরিতে সুযোগ আছে।",
+   "skills_bn": [
+    "ব্যাংকিং কার্যক্রম",
+    "ঝুঁকি বিশ্লেষণ",
+    "আর্থিক হিসাব",
+    "গ্রাহক সেবা"
+   ],
+   "guidance_bn": "অর্থনীতি ও হিসাবের ভিত শক্ত রাখুন; ইন্টার্নশিপে বাস্তব ব্যাংকিং দেখে নিন।"
+  },
+  {
+   "id": "FIB",
+   "name_en": "Department of Finance",
+   "name_bn": "ফাইন্যান্স",
+   "faculty_en": "Faculty of Business Studies",
+   "faculty_bn": "ব্যবসায় শিক্ষা অনুষদ",
+   "established": 1974,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/FIB",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/FIB",
+   "overview_bn": "করপোরেট ফাইন্যান্স, বিনিয়োগ বিশ্লেষণ, পুঁজিবাজার, ঝুঁকি ব্যবস্থাপনা ও আর্থিক পরিকল্পনা শেখানো হয়।",
+   "career_bn": "ব্যাংক, বিনিয়োগ ও ব্রোকারেজ প্রতিষ্ঠান, করপোরেট অর্থ বিভাগ এবং আর্থিক বিশ্লেষক হিসেবে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "আর্থিক মডেলিং",
+    "বিনিয়োগ বিশ্লেষণ",
+    "এক্সেল দক্ষতা",
+    "বাজার বিশ্লেষণ"
+   ],
+   "guidance_bn": "সংখ্যা ও বাজার—দুটোই বুঝতে হয়; এক্সেল ও আর্থিক মডেলিংয়ে দক্ষতা গড়ুন।"
+  },
+  {
+   "id": "INTBS",
+   "name_en": "Department of International Business",
+   "name_bn": "আন্তর্জাতিক ব্যবসায়",
+   "faculty_en": "Faculty of Business Studies",
+   "faculty_bn": "ব্যবসায় শিক্ষা অনুষদ",
+   "established": 2007,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/INTBS",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/INTBS",
+   "overview_bn": "আন্তর্জাতিক বাণিজ্য, রপ্তানি-আমদানি, বৈশ্বিক বিপণন, সরবরাহ শৃঙ্খল ও বহুজাতিক ব্যবসা ব্যবস্থাপনা পড়ানো হয়।",
+   "career_bn": "রপ্তানিমুখী শিল্প, বহুজাতিক কোম্পানি, লজিস্টিকস ও আন্তর্জাতিক বাণিজ্য প্রতিষ্ঠানে সুযোগ আছে।",
+   "skills_bn": [
+    "আন্তর্জাতিক বাণিজ্য জ্ঞান",
+    "ইংরেজি যোগাযোগ",
+    "বাজার বিশ্লেষণ",
+    "আলোচনা দক্ষতা"
+   ],
+   "guidance_bn": "ইংরেজি ও বৈশ্বিক বাজার সম্পর্কে ধারণা এ বিষয়ে বড় সম্পদ।"
+  },
+  {
+   "id": "MAN",
+   "name_en": "Department of Management",
+   "name_bn": "ব্যবস্থাপনা",
+   "faculty_en": "Faculty of Business Studies",
+   "faculty_bn": "ব্যবসায় শিক্ষা অনুষদ",
+   "established": 1970,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/MAN",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/MAN",
+   "overview_bn": "ব্যবস্থাপনার নীতি, মানবসম্পদ, সাংগঠনিক আচরণ, উদ্যোক্তা ও কৌশলগত ব্যবস্থাপনা শেখানো হয়।",
+   "career_bn": "করপোরেট ব্যবস্থাপনা, মানবসম্পদ বিভাগ, উদ্যোক্তা হিসেবে নিজের ব্যবসা এবং সরকারি চাকরিতে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "নেতৃত্ব",
+    "দল ব্যবস্থাপনা",
+    "যোগাযোগ",
+    "সিদ্ধান্ত গ্রহণ"
+   ],
+   "guidance_bn": "নেতৃত্ব ও যোগাযোগের দক্ষতা বইয়ের বাইরেও চর্চা করুন—ক্লাব ও দলগত কাজে অংশ নিন।"
+  },
+  {
+   "id": "MIS",
+   "name_en": "Department of Management Information Systems (MIS)",
+   "name_bn": "ম্যানেজমেন্ট ইনফরমেশন সিস্টেমস",
+   "faculty_en": "Faculty of Business Studies",
+   "faculty_bn": "ব্যবসায় শিক্ষা অনুষদ",
+   "established": 2004,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/MIS",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/MIS",
+   "overview_bn": "ব্যবসায় তথ্য ব্যবস্থা, ডেটাবেজ, সিস্টেম বিশ্লেষণ ও প্রযুক্তি ব্যবস্থাপনার সমন্বয়ে পড়ানো হয়।",
+   "career_bn": "আইটি ও ব্যবসায় বিশ্লেষক, সিস্টেম অ্যানালিস্ট, ব্যাংক ও করপোরেট প্রযুক্তি বিভাগে সুযোগ আছে।",
+   "skills_bn": [
+    "ডেটাবেজ ও SQL",
+    "সিস্টেম বিশ্লেষণ",
+    "প্রোগ্রামিংয়ের ভিত্তি",
+    "ব্যবসায় প্রক্রিয়া বোঝা"
+   ],
+   "guidance_bn": "ব্যবসা ও প্রযুক্তি—দুটোর ভাষাই শিখুন; প্রোগ্রামিংয়ে হাতে-কলমে দক্ষতা বাড়ান।"
+  },
+  {
+   "id": "MRK",
+   "name_en": "Department of Marketing",
+   "name_bn": "মার্কেটিং",
+   "faculty_en": "Faculty of Business Studies",
+   "faculty_bn": "ব্যবসায় শিক্ষা অনুষদ",
+   "established": 1974,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/MRK",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/MRK",
+   "overview_bn": "ভোক্তা আচরণ, ব্র্যান্ড ব্যবস্থাপনা, বিজ্ঞাপন, ডিজিটাল মার্কেটিং ও বাজার গবেষণা শেখানো হয়।",
+   "career_bn": "ব্র্যান্ড ও বিপণন বিভাগ, বিজ্ঞাপন সংস্থা, ডিজিটাল মার্কেটিং এবং বিক্রয় ব্যবস্থাপনায় সুযোগ রয়েছে।",
+   "skills_bn": [
+    "বাজার গবেষণা",
+    "ডিজিটাল মার্কেটিং",
+    "যোগাযোগ ও সৃজনশীলতা",
+    "তথ্য বিশ্লেষণ"
+   ],
+   "guidance_bn": "বাজার ও ভোক্তাকে কাছ থেকে দেখুন; ডিজিটাল টুলে দক্ষতা এখন অপরিহার্য।"
+  },
+  {
+   "id": "OSL",
+   "name_en": "Department of Organization Strategy and Leadership",
+   "name_bn": "অর্গানাইজেশন স্ট্র্যাটেজি ও লিডারশিপ",
+   "faculty_en": "Faculty of Business Studies",
+   "faculty_bn": "ব্যবসায় শিক্ষা অনুষদ",
+   "established": 2016,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/OSL",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/OSL",
+   "overview_bn": "প্রতিষ্ঠানের কৌশল, নেতৃত্ব, পরিবর্তন ব্যবস্থাপনা ও সাংগঠনিক উন্নয়ন নিয়ে পড়ানো হয়।",
+   "career_bn": "করপোরেট কৌশল ও মানবসম্পদ বিভাগ, পরামর্শক প্রতিষ্ঠান এবং ব্যবস্থাপনা পদে সুযোগ আছে।",
+   "skills_bn": [
+    "কৌশলগত চিন্তা",
+    "নেতৃত্ব",
+    "পরিবর্তন ব্যবস্থাপনা",
+    "উপস্থাপনা"
+   ],
+   "guidance_bn": "বাস্তব প্রতিষ্ঠানের কেস স্টাডি পড়ুন; নেতৃত্বের দক্ষতা অনুশীলনে বাড়ে।"
+  },
+  {
+   "id": "THM",
+   "name_en": "Department of Tourism and Hospitality Management",
+   "name_bn": "পর্যটন ও হসপিটালিটি ব্যবস্থাপনা",
+   "faculty_en": "Faculty of Business Studies",
+   "faculty_bn": "ব্যবসায় শিক্ষা অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/THM",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/THM",
+   "overview_bn": "পর্যটন ব্যবস্থাপনা, হোটেল ও আতিথেয়তা, ভ্রমণ শিল্পের বিপণন ও সেবা ব্যবস্থাপনা শেখানো হয়।",
+   "career_bn": "হোটেল ও রিসোর্ট, ট্রাভেল এজেন্সি, এয়ারলাইনস, পর্যটন সংস্থা ও ইভেন্ট ব্যবস্থাপনায় সুযোগ রয়েছে।",
+   "skills_bn": [
+    "সেবা ব্যবস্থাপনা",
+    "ইংরেজি যোগাযোগ",
+    "বিপণন",
+    "আতিথেয়তা দক্ষতা"
+   ],
+   "guidance_bn": "মানুষের সঙ্গে কাজ করতে ভালো লাগলে বিষয়টি মানানসই; ভাষা দক্ষতা বাড়ান।"
+  },
+  {
+   "id": "ANT",
+   "name_en": "Department of Anthropology",
+   "name_bn": "নৃবিজ্ঞান",
+   "faculty_en": "Faculty of Social Sciences",
+   "faculty_bn": "সামাজিক বিজ্ঞান অনুষদ",
+   "established": 1992,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/ANT",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/ANT",
+   "overview_bn": "মানুষ ও তার সংস্কৃতি, সমাজ, আত্মীয়তা, ধর্ম-আচার এবং মাঠপর্যায়ের গবেষণা (এথনোগ্রাফি) পদ্ধতি পড়ানো হয়।",
+   "career_bn": "গবেষণা ও উন্নয়ন সংস্থা, এনজিও, সরকারি চাকরি, গণমাধ্যম এবং শিক্ষকতায় সুযোগ আছে।",
+   "skills_bn": [
+    "মাঠ গবেষণা",
+    "সাক্ষাৎকার ও পর্যবেক্ষণ",
+    "সাংস্কৃতিক বিশ্লেষণ",
+    "প্রতিবেদন লেখা"
+   ],
+   "guidance_bn": "মানুষের কথা শোনা ও মাঠে যাওয়ার আগ্রহ এ বিষয়ের প্রাণ।"
+  },
+  {
+   "id": "COMD",
+   "name_en": "Department of Communication Disorders",
+   "name_bn": "যোগাযোগ বৈকল্য",
+   "faculty_en": "Faculty of Social Sciences",
+   "faculty_bn": "সামাজিক বিজ্ঞান অনুষদ",
+   "established": 2013,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/COMD",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/COMD",
+   "overview_bn": "বাক্, ভাষা ও শ্রবণজনিত সমস্যার মূল্যায়ন ও থেরাপি, যোগাযোগ বৈকল্যের কারণ ও পুনর্বাসন শেখানো হয়।",
+   "career_bn": "হাসপাতাল ও পুনর্বাসন কেন্দ্র, বিশেষ শিক্ষা প্রতিষ্ঠান এবং স্পিচ-ল্যাঙ্গুয়েজ থেরাপিস্ট হিসেবে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "থেরাপি কৌশল",
+    "মূল্যায়ন পদ্ধতি",
+    "ধৈর্য ও সহমর্মিতা",
+    "কেস নথিভুক্তি"
+   ],
+   "guidance_bn": "সেবামূলক মনোভাব ও ধৈর্য জরুরি; ব্যবহারিক প্রশিক্ষণে মনোযোগ দিন।"
+  },
+  {
+   "id": "CLG",
+   "name_en": "Department of Criminology",
+   "name_bn": "অপরাধবিজ্ঞান",
+   "faculty_en": "Faculty of Social Sciences",
+   "faculty_bn": "সামাজিক বিজ্ঞান অনুষদ",
+   "established": 2012,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/CLG",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/CLG",
+   "overview_bn": "অপরাধের কারণ ও ধরন, অপরাধ বিচার ব্যবস্থা, পুলিশিং, কারাগার ও অপরাধ প্রতিরোধ নীতি পড়ানো হয়।",
+   "career_bn": "আইনশৃঙ্খলা ও বিচার-সংশ্লিষ্ট প্রতিষ্ঠান, গবেষণা সংস্থা, এনজিও এবং সরকারি চাকরিতে সুযোগ আছে।",
+   "skills_bn": [
+    "অপরাধ বিশ্লেষণ",
+    "গবেষণা পদ্ধতি",
+    "নীতি বিশ্লেষণ",
+    "তথ্য বিশ্লেষণ"
+   ],
+   "guidance_bn": "সমাজ ও আইন দুটো দিকই বুঝতে হয়; তথ্যভিত্তিক বিশ্লেষণে অভ্যস্ত হোন।"
+  },
+  {
+   "id": "DVS",
+   "name_en": "Department of Development Studies",
+   "name_bn": "উন্নয়ন অধ্যয়ন",
+   "faculty_en": "Faculty of Social Sciences",
+   "faculty_bn": "সামাজিক বিজ্ঞান অনুষদ",
+   "established": 2000,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/DVS",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/DVS",
+   "overview_bn": "দারিদ্র্য, অর্থনৈতিক ও সামাজিক উন্নয়ন, উন্নয়ন নীতি, প্রকল্প ব্যবস্থাপনা ও টেকসই উন্নয়ন পড়ানো হয়।",
+   "career_bn": "এনজিও ও আন্তর্জাতিক উন্নয়ন সংস্থা, সরকারি প্রকল্প, গবেষণা প্রতিষ্ঠান ও সরকারি চাকরিতে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "প্রকল্প ব্যবস্থাপনা",
+    "নীতি বিশ্লেষণ",
+    "মাঠ গবেষণা",
+    "প্রতিবেদন লেখা"
+   ],
+   "guidance_bn": "মাঠের বাস্তবতা ও নীতির সম্পর্ক বোঝা জরুরি; ইংরেজি ও তথ্য বিশ্লেষণে দক্ষতা বাড়ান।"
+  },
+  {
+   "id": "ECO",
+   "name_en": "Department of Economics",
+   "name_bn": "অর্থনীতি",
+   "faculty_en": "Faculty of Social Sciences",
+   "faculty_bn": "সামাজিক বিজ্ঞান অনুষদ",
+   "established": 1921,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/ECO",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/ECO",
+   "overview_bn": "ব্যষ্টি ও সমষ্টি অর্থনীতি, অর্থনৈতিক তত্ত্ব, অর্থনীতিমিতি (ইকোনোমেট্রিকস) এবং বাংলাদেশ ও বিশ্ব অর্থনীতি বিশ্লেষণ পড়ানো হয়।",
+   "career_bn": "ব্যাংক ও আর্থিক প্রতিষ্ঠান, গবেষণা সংস্থা, সরকারি চাকরি, আন্তর্জাতিক সংস্থা ও শিক্ষকতায় সুযোগ আছে।",
+   "skills_bn": [
+    "অর্থনৈতিক বিশ্লেষণ",
+    "পরিসংখ্যান ও ইকোনোমেট্রিকস",
+    "তথ্য বিশ্লেষণ",
+    "নীতি মূল্যায়ন"
+   ],
+   "guidance_bn": "গণিত ও পরিসংখ্যানে ভিত শক্ত রাখুন; অর্থনীতির খবর নিয়মিত পড়ুন।"
+  },
+  {
+   "id": "IR",
+   "name_en": "Department of International Relations",
+   "name_bn": "আন্তর্জাতিক সম্পর্ক",
+   "faculty_en": "Faculty of Social Sciences",
+   "faculty_bn": "সামাজিক বিজ্ঞান অনুষদ",
+   "established": 1947,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/IR",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/IR",
+   "overview_bn": "আন্তর্জাতিক রাজনীতি, কূটনীতি, পররাষ্ট্রনীতি, আন্তর্জাতিক সংস্থা ও বৈশ্বিক নিরাপত্তা পড়ানো হয়।",
+   "career_bn": "পররাষ্ট্র সেবাসহ সরকারি চাকরি, আন্তর্জাতিক সংস্থা, গবেষণা প্রতিষ্ঠান ও গণমাধ্যমে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "কূটনৈতিক বিশ্লেষণ",
+    "ইংরেজি দক্ষতা",
+    "নীতি বিশ্লেষণ",
+    "উপস্থাপনা"
+   ],
+   "guidance_bn": "বিশ্ব রাজনীতির খবর ও ইতিহাস—দুটোই নিয়মিত অনুসরণ করুন।"
+  },
+  {
+   "id": "DJS",
+   "name_en": "Department of Japanese Studies",
+   "name_bn": "জাপানিজ স্টাডিজ",
+   "faculty_en": "Faculty of Social Sciences",
+   "faculty_bn": "সামাজিক বিজ্ঞান অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/DJS",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/DJS",
+   "overview_bn": "জাপানি ভাষা, জাপানের ইতিহাস, অর্থনীতি, সমাজ ও সংস্কৃতি এবং বাংলাদেশ-জাপান সম্পর্ক পড়ানো হয়।",
+   "career_bn": "জাপানি কোম্পানি ও যৌথ উদ্যোগ, অনুবাদ ও দোভাষী, আন্তর্জাতিক সংস্থা এবং উচ্চশিক্ষায় সুযোগ আছে।",
+   "skills_bn": [
+    "জাপানি ভাষা দক্ষতা",
+    "আন্তঃসাংস্কৃতিক যোগাযোগ",
+    "অনুবাদ",
+    "গবেষণা"
+   ],
+   "guidance_bn": "ভাষা শেখায় ধারাবাহিকতা জরুরি; জাপানি ভাষার সনদ (JLPT) লক্ষ্য রাখতে পারেন।"
+  },
+  {
+   "id": "MCJ",
+   "name_en": "Department of Mass Communication & Journalism",
+   "name_bn": "গণযোগাযোগ ও সাংবাদিকতা",
+   "faculty_en": "Faculty of Social Sciences",
+   "faculty_bn": "সামাজিক বিজ্ঞান অনুষদ",
+   "established": 1962,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/MCJ",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/MCJ",
+   "overview_bn": "সংবাদ সংগ্রহ ও লেখা, সম্প্রচার, গণমাধ্যম তত্ত্ব, জনসংযোগ ও ডিজিটাল মিডিয়া শেখানো হয়।",
+   "career_bn": "সংবাদপত্র, টেলিভিশন ও অনলাইন মিডিয়া, জনসংযোগ, বিজ্ঞাপন এবং কনটেন্ট তৈরিতে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "সংবাদ লেখা",
+    "ভিডিও ও অডিও সম্পাদনা",
+    "সাক্ষাৎকার",
+    "ডিজিটাল মিডিয়া দক্ষতা"
+   ],
+   "guidance_bn": "লেখা ও মাঠের কাজ দুটোতেই অভ্যাস গড়ুন; নিজের কাজের পোর্টফোলিও তৈরি রাখুন।"
+  },
+  {
+   "id": "PCE",
+   "name_en": "Department of Peace and Conflict Studies",
+   "name_bn": "শান্তি ও সংঘর্ষ অধ্যয়ন",
+   "faculty_en": "Faculty of Social Sciences",
+   "faculty_bn": "সামাজিক বিজ্ঞান অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/PCE",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/PCE",
+   "overview_bn": "সংঘাতের কারণ, শান্তি প্রতিষ্ঠা, মধ্যস্থতা, মানবাধিকার ও শান্তি শিক্ষা নিয়ে পড়ানো হয়।",
+   "career_bn": "এনজিও ও আন্তর্জাতিক সংস্থা, শান্তি ও মানবাধিকার কর্মসূচি, গবেষণা এবং সরকারি চাকরিতে সুযোগ আছে।",
+   "skills_bn": [
+    "সংঘাত বিশ্লেষণ",
+    "মধ্যস্থতা",
+    "গবেষণা",
+    "যোগাযোগ"
+   ],
+   "guidance_bn": "সমাজের নানা পক্ষের কথা শোনার মানসিকতা ও বিশ্লেষণী দৃষ্টি গড়ুন।"
+  },
+  {
+   "id": "PSC",
+   "name_en": "Department of Political Science",
+   "name_bn": "রাষ্ট্রবিজ্ঞান",
+   "faculty_en": "Faculty of Social Sciences",
+   "faculty_bn": "সামাজিক বিজ্ঞান অনুষদ",
+   "established": 1938,
+   "established_note_bn": "১৯২১ সালে অর্থনীতি ও রাজনীতি বিভাগের অংশ ছিল; ১৯৩৮ সালে স্বতন্ত্র যাত্রা।",
+   "official_url": "https://www.du.ac.bd/body/PSC",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/PSC",
+   "overview_bn": "রাজনৈতিক তত্ত্ব, বাংলাদেশের রাজনীতি ও শাসনব্যবস্থা, তুলনামূলক রাজনীতি এবং রাজনৈতিক অর্থনীতি পড়ানো হয়।",
+   "career_bn": "সরকারি চাকরি, গবেষণা প্রতিষ্ঠান, গণমাধ্যম, এনজিও ও শিক্ষকতায় সুযোগ রয়েছে।",
+   "skills_bn": [
+    "রাজনৈতিক বিশ্লেষণ",
+    "নীতি বিশ্লেষণ",
+    "গবেষণা",
+    "লেখালেখি"
+   ],
+   "guidance_bn": "দেশ-বিদেশের রাজনৈতিক ঘটনা বিশ্লেষণী চোখে দেখার অভ্যাস করুন।"
+  },
+  {
+   "id": "POPS",
+   "name_en": "Department of Population Sciences",
+   "name_bn": "জনসংখ্যা বিজ্ঞান",
+   "faculty_en": "Faculty of Social Sciences",
+   "faculty_bn": "সামাজিক বিজ্ঞান অনুষদ",
+   "established": 1997,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/POPS",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/POPS",
+   "overview_bn": "জনসংখ্যার আকার, জন্ম-মৃত্যু-অভিবাসন, জনস্বাস্থ্য ও পরিবার পরিকল্পনা এবং জনসংখ্যা তথ্য বিশ্লেষণ শেখানো হয়।",
+   "career_bn": "সরকারি পরিসংখ্যান ও স্বাস্থ্য খাত, এনজিও, আন্তর্জাতিক সংস্থা ও গবেষণায় সুযোগ আছে।",
+   "skills_bn": [
+    "জনসংখ্যা তথ্য বিশ্লেষণ",
+    "পরিসংখ্যান সফটওয়্যার",
+    "জরিপ পদ্ধতি",
+    "প্রতিবেদন লেখা"
+   ],
+   "guidance_bn": "পরিসংখ্যান ও সফটওয়্যার দক্ষতা এ বিষয়ে ক্যারিয়ারের বড় ভিত্তি।"
+  },
+  {
+   "id": "DPUB",
+   "name_en": "Department of Printing and Publication Studies",
+   "name_bn": "মুদ্রণ ও প্রকাশনা অধ্যয়ন",
+   "faculty_en": "Faculty of Social Sciences",
+   "faculty_bn": "সামাজিক বিজ্ঞান অনুষদ",
+   "established": 2015,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/DPUB",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/DPUB",
+   "overview_bn": "বই প্রকাশনা, সম্পাদনা, মুদ্রণ প্রযুক্তি, প্রকাশনা ব্যবসা ও ডিজিটাল প্রকাশনা শেখানো হয়।",
+   "career_bn": "প্রকাশনা সংস্থা, মুদ্রণ শিল্প, সম্পাদনা ও ডিজিটাল কনটেন্ট প্রতিষ্ঠানে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "সম্পাদনা",
+    "প্রকাশনা ব্যবস্থাপনা",
+    "ডিজাইন সফটওয়্যার",
+    "বিপণন"
+   ],
+   "guidance_bn": "বই ও প্রকাশনা জগতের প্রতি আগ্রহের পাশাপাশি ডিজিটাল দক্ষতা বাড়ান।"
+  },
+  {
+   "id": "PUB",
+   "name_en": "Department of Public Administration",
+   "name_bn": "লোক প্রশাসন",
+   "faculty_en": "Faculty of Social Sciences",
+   "faculty_bn": "সামাজিক বিজ্ঞান অনুষদ",
+   "established": 1972,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/PUB",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/PUB",
+   "overview_bn": "জনপ্রশাসনের তত্ত্ব, সরকারি নীতি, প্রশাসনিক ব্যবস্থাপনা ও বাংলাদেশের প্রশাসন কাঠামো পড়ানো হয়।",
+   "career_bn": "সরকারি চাকরি (প্রশাসনসহ বিভিন্ন ক্যাডার), এনজিও, গবেষণা ও উন্নয়ন সংস্থায় সুযোগ আছে।",
+   "skills_bn": [
+    "নীতি বিশ্লেষণ",
+    "প্রশাসনিক ব্যবস্থাপনা",
+    "গবেষণা",
+    "লেখালেখি"
+   ],
+   "guidance_bn": "সরকারি নীতি ও প্রশাসনিক কাঠামো বাস্তব উদাহরণসহ বোঝার চেষ্টা করুন।"
+  },
+  {
+   "id": "SOC",
+   "name_en": "Department of Sociology",
+   "name_bn": "সমাজবিজ্ঞান",
+   "faculty_en": "Faculty of Social Sciences",
+   "faculty_bn": "সামাজিক বিজ্ঞান অনুষদ",
+   "established": 1957,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/SOC",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/SOC",
+   "overview_bn": "সমাজের গঠন, সামাজিক প্রতিষ্ঠান, অসমতা, নগরায়ণ ও সামাজিক গবেষণা পদ্ধতি পড়ানো হয়।",
+   "career_bn": "এনজিও ও উন্নয়ন সংস্থা, গবেষণা, সরকারি চাকরি, গণমাধ্যম ও শিক্ষকতায় সুযোগ রয়েছে।",
+   "skills_bn": [
+    "সামাজিক গবেষণা",
+    "জরিপ ও তথ্য বিশ্লেষণ",
+    "সমালোচনামূলক চিন্তা",
+    "প্রতিবেদন লেখা"
+   ],
+   "guidance_bn": "সমাজকে প্রশ্ন করার চোখ গড়ুন; গবেষণা পদ্ধতিতে দক্ষতা কাজে লাগে সবখানে।"
+  },
+  {
+   "id": "TFS",
+   "name_en": "Department of Television, Film and Photography",
+   "name_bn": "টেলিভিশন, চলচ্চিত্র ও আলোকচিত্র",
+   "faculty_en": "Faculty of Social Sciences",
+   "faculty_bn": "সামাজিক বিজ্ঞান অনুষদ",
+   "established": 2012,
+   "established_note_bn": "টেলিভিশন ও চলচ্চিত্র অধ্যয়ন বিভাগ নামে যাত্রা শুরু।",
+   "official_url": "https://www.du.ac.bd/body/TFS",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/TFS",
+   "overview_bn": "টেলিভিশন, চলচ্চিত্র ও আলোকচিত্রের তত্ত্ব ও নির্মাণ, চিত্রনাট্য, ক্যামেরা ও সম্পাদনা শেখানো হয়।",
+   "career_bn": "টেলিভিশন ও চলচ্চিত্র নির্মাণ, প্রযোজনা সংস্থা, আলোকচিত্র, বিজ্ঞাপন ও ডিজিটাল কনটেন্টে সুযোগ আছে।",
+   "skills_bn": [
+    "ভিডিও নির্মাণ",
+    "চিত্রনাট্য লেখা",
+    "সম্পাদনা",
+    "আলোকচিত্র"
+   ],
+   "guidance_bn": "নিজে ছোট ছোট কাজ বানিয়ে পোর্টফোলিও গড়ুন; দেখে শেখা এখানে খুব কার্যকর।"
+  },
+  {
+   "id": "WOS",
+   "name_en": "Department of Women and Gender Studies",
+   "name_bn": "উইমেন অ্যান্ড জেন্ডার স্টাডিজ",
+   "faculty_en": "Faculty of Social Sciences",
+   "faculty_bn": "সামাজিক বিজ্ঞান অনুষদ",
+   "established": 2000,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/WOS",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/WOS",
+   "overview_bn": "নারী ও জেন্ডার বিষয়ক তত্ত্ব, নারীর অধিকার, জেন্ডার ও উন্নয়ন এবং সামাজিক অসমতা বিশ্লেষণ পড়ানো হয়।",
+   "career_bn": "এনজিও ও আন্তর্জাতিক সংস্থা, নারী উন্নয়ন কর্মসূচি, গবেষণা ও সরকারি চাকরিতে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "জেন্ডার বিশ্লেষণ",
+    "গবেষণা",
+    "প্রকল্প ব্যবস্থাপনা",
+    "যোগাযোগ"
+   ],
+   "guidance_bn": "সমাজের অসমতা নিয়ে সংবেদনশীল ও তথ্যভিত্তিক দৃষ্টিভঙ্গি গড়ুন।"
+  },
+  {
+   "id": "BCH",
+   "name_en": "Department of Biochemistry and Molecular Biology",
+   "name_bn": "প্রাণরসায়ন ও অনুপ্রাণ বিজ্ঞান",
+   "faculty_en": "Faculty of Biological Sciences",
+   "faculty_bn": "জীববিজ্ঞান অনুষদ",
+   "established": 1957,
+   "established_note_bn": "প্রাণরসায়ন বিভাগ নামে প্রতিষ্ঠিত; ২০০১ সালে বর্তমান নাম।",
+   "official_url": "https://www.du.ac.bd/body/BCH",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/BCH",
+   "overview_bn": "জীবদেহের রাসায়নিক প্রক্রিয়া, প্রোটিন-এনজাইম, আণবিক জীববিজ্ঞান ও জিনের কার্যপ্রণালি ল্যাবভিত্তিক পড়ানো হয়।",
+   "career_bn": "গবেষণা প্রতিষ্ঠান, ওষুধ ও জৈবপ্রযুক্তি শিল্প, হাসপাতালের ল্যাব এবং উচ্চশিক্ষা-গবেষণায় সুযোগ রয়েছে।",
+   "skills_bn": [
+    "ল্যাব দক্ষতা",
+    "আণবিক জীববিজ্ঞান কৌশল",
+    "তথ্য বিশ্লেষণ",
+    "গবেষণা পদ্ধতি"
+   ],
+   "guidance_bn": "রসায়ন ও জীববিজ্ঞান দুটোতেই ভিত লাগে; ল্যাবের কাজে নির্ভুলতা অভ্যাস করুন।"
+  },
+  {
+   "id": "BOT",
+   "name_en": "Department of Botany",
+   "name_bn": "উদ্ভিদবিজ্ঞান",
+   "faculty_en": "Faculty of Biological Sciences",
+   "faculty_bn": "জীববিজ্ঞান অনুষদ",
+   "established": 1939,
+   "established_note_bn": "জীববিজ্ঞান বিভাগ হিসেবে প্রতিষ্ঠিত।",
+   "official_url": "https://www.du.ac.bd/body/BOT",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/BOT",
+   "overview_bn": "উদ্ভিদের গঠন, শারীরস্থান, শ্রেণিবিন্যাস, পরিবেশ ও উদ্ভিদ সম্পদ সংরক্ষণ নিয়ে পড়ানো হয়।",
+   "career_bn": "কৃষি ও বন বিভাগ, গবেষণা প্রতিষ্ঠান, পরিবেশ সংস্থা, শিক্ষকতা ও সরকারি চাকরিতে সুযোগ আছে।",
+   "skills_bn": [
+    "উদ্ভিদ শনাক্তকরণ",
+    "ল্যাব ও মাঠকাজ",
+    "পরিবেশ বিশ্লেষণ",
+    "গবেষণা"
+   ],
+   "guidance_bn": "মাঠে গিয়ে উদ্ভিদ চেনার অভ্যাস বইয়ের পড়াকে জীবন্ত করে তোলে।"
+  },
+  {
+   "id": "CPS",
+   "name_en": "Department of Clinical Psychology",
+   "name_bn": "ক্লিনিক্যাল মনোবিজ্ঞান",
+   "faculty_en": "Faculty of Biological Sciences",
+   "faculty_bn": "জীববিজ্ঞান অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/CPS",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/CPS",
+   "overview_bn": "মানসিক স্বাস্থ্য সমস্যার মূল্যায়ন, মনোচিকিৎসা ও থেরাপি কৌশল স্নাতকোত্তর পর্যায়ে প্রশিক্ষণভিত্তিক শেখানো হয়।",
+   "career_bn": "হাসপাতাল ও মানসিক স্বাস্থ্য কেন্দ্র, ক্লিনিক্যাল সাইকোলজিস্ট হিসেবে প্র্যাকটিস এবং গবেষণায় সুযোগ রয়েছে।",
+   "skills_bn": [
+    "মনোবৈজ্ঞানিক মূল্যায়ন",
+    "থেরাপি কৌশল",
+    "সহমর্মিতা",
+    "কেস ব্যবস্থাপনা"
+   ],
+   "guidance_bn": "মানুষের কথা মন দিয়ে শোনা ও গোপনীয়তা রক্ষা এ পেশার মূল ভিত্তি।"
+  },
+  {
+   "id": "DECP",
+   "name_en": "Department of Educational and Counselling Psychology",
+   "name_bn": "শিক্ষা ও কাউন্সেলিং মনোবিজ্ঞান",
+   "faculty_en": "Faculty of Biological Sciences",
+   "faculty_bn": "জীববিজ্ঞান অনুষদ",
+   "established": 2011,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/DECP",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/DECP",
+   "overview_bn": "শিক্ষা মনোবিজ্ঞান, কাউন্সেলিং কৌশল, শিশু-কিশোর বিকাশ ও শিক্ষাপ্রতিষ্ঠানে মনোবৈজ্ঞানিক সেবা শেখানো হয়।",
+   "career_bn": "স্কুল-কলেজে কাউন্সেলর, শিক্ষা ও মানসিক স্বাস্থ্য প্রতিষ্ঠান এবং গবেষণায় সুযোগ আছে।",
+   "skills_bn": [
+    "কাউন্সেলিং",
+    "মূল্যায়ন পদ্ধতি",
+    "শিশু বিকাশ জ্ঞান",
+    "যোগাযোগ"
+   ],
+   "guidance_bn": "শিক্ষার্থীদের সঙ্গে কাজের আগ্রহ ও ধৈর্য এ বিষয়ে সাফল্যের চাবিকাঠি।"
+  },
+  {
+   "id": "AQF",
+   "name_en": "Department of Fisheries",
+   "name_bn": "মৎস্যবিজ্ঞান",
+   "faculty_en": "Faculty of Biological Sciences",
+   "faculty_bn": "জীববিজ্ঞান অনুষদ",
+   "established": 1997,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/AQF",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/AQF",
+   "overview_bn": "মাছ ও জলজ সম্পদের জীববিজ্ঞান, মৎস্য চাষ, মৎস্য ব্যবস্থাপনা ও জলজ পরিবেশ নিয়ে পড়ানো হয়।",
+   "career_bn": "মৎস্য বিভাগ ও গবেষণা প্রতিষ্ঠান, মৎস্য খামার ও প্রক্রিয়াজাত শিল্প, এনজিও এবং সরকারি চাকরিতে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "মৎস্য চাষ ব্যবস্থাপনা",
+    "পানির গুণমান পরীক্ষা",
+    "মাঠকাজ",
+    "গবেষণা"
+   ],
+   "guidance_bn": "মাঠ ও খামারের বাস্তব অভিজ্ঞতা এ বিষয়ে বইয়ের পড়ার সমান গুরুত্বপূর্ণ।"
+  },
+  {
+   "id": "GET",
+   "name_en": "Department of Genetic Engineering and Biotechnology",
+   "name_bn": "জেনেটিক ইঞ্জিনিয়ারিং ও বায়োটেকনোলজি",
+   "faculty_en": "Faculty of Biological Sciences",
+   "faculty_bn": "জীববিজ্ঞান অনুষদ",
+   "established": 2001,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/GET",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/GET",
+   "overview_bn": "জিন প্রকৌশল, ডিএনএ প্রযুক্তি, জৈবপ্রযুক্তির প্রয়োগ ও আণবিক গবেষণা কৌশল ল্যাবভিত্তিক শেখানো হয়।",
+   "career_bn": "গবেষণা প্রতিষ্ঠান, ওষুধ ও কৃষি জৈবপ্রযুক্তি শিল্প এবং উচ্চশিক্ষা-গবেষণায় সুযোগ আছে।",
+   "skills_bn": [
+    "জিন প্রযুক্তি কৌশল",
+    "ল্যাব দক্ষতা",
+    "বায়োইনফরমেটিকসের ভিত্তি",
+    "গবেষণা পদ্ধতি"
+   ],
+   "guidance_bn": "ল্যাব দক্ষতার পাশাপাশি বায়োইনফরমেটিকস শিখলে সুযোগ আরও বাড়ে।"
+  },
+  {
+   "id": "MBI",
+   "name_en": "Department of Microbiology",
+   "name_bn": "অণুজীববিজ্ঞান",
+   "faculty_en": "Faculty of Biological Sciences",
+   "faculty_bn": "জীববিজ্ঞান অনুষদ",
+   "established": 1979,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/MBI",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/MBI",
+   "overview_bn": "ব্যাকটেরিয়া, ভাইরাসসহ অণুজীবের গঠন ও কার্য, রোগ সৃষ্টি, খাদ্য ও শিল্পে অণুজীবের ভূমিকা পড়ানো হয়।",
+   "career_bn": "হাসপাতাল ও ডায়াগনস্টিক ল্যাব, ওষুধ ও খাদ্য শিল্প, গবেষণা প্রতিষ্ঠান ও শিক্ষকতায় সুযোগ রয়েছে।",
+   "skills_bn": [
+    "অণুজীব কালচার কৌশল",
+    "ল্যাব নিরাপত্তা",
+    "রোগ নির্ণয় পদ্ধতি",
+    "গবেষণা"
+   ],
+   "guidance_bn": "ল্যাবে জীবাণুমুক্ত কাজের অভ্যাস (অ্যাসেপটিক কৌশল) শুরু থেকেই রপ্ত করুন।"
+  },
+  {
+   "id": "PSY",
+   "name_en": "Department of Psychology",
+   "name_bn": "মনোবিজ্ঞান",
+   "faculty_en": "Faculty of Biological Sciences",
+   "faculty_bn": "জীববিজ্ঞান অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/PSY",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/PSY",
+   "overview_bn": "মানুষের আচরণ ও মনের প্রক্রিয়া—শিখন, স্মৃতি, ব্যক্তিত্ব, মানসিক স্বাস্থ্য ও মনোবৈজ্ঞানিক গবেষণা পদ্ধতি পড়ানো হয়।",
+   "career_bn": "কাউন্সেলিং ও মানবসম্পদ বিভাগ, শিক্ষা প্রতিষ্ঠান, গবেষণা, এনজিও এবং সরকারি চাকরিতে সুযোগ আছে।",
+   "skills_bn": [
+    "আচরণ বিশ্লেষণ",
+    "গবেষণা ও পরিসংখ্যান",
+    "সাক্ষাৎকার",
+    "সহমর্মিতা"
+   ],
+   "guidance_bn": "পরিসংখ্যান ও গবেষণা পদ্ধতিতে দক্ষতা মনোবিজ্ঞানের সব শাখায় কাজে লাগে।"
+  },
+  {
+   "id": "DPH",
+   "name_en": "Department of Public Health",
+   "name_bn": "জনস্বাস্থ্য",
+   "faculty_en": "Faculty of Biological Sciences",
+   "faculty_bn": "জীববিজ্ঞান অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/DPH",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/DPH",
+   "overview_bn": "জনগোষ্ঠীর স্বাস্থ্য, রোগ প্রতিরোধ, মহামারিবিদ্যা, স্বাস্থ্য নীতি ও স্বাস্থ্য কর্মসূচি ব্যবস্থাপনা পড়ানো হয়।",
+   "career_bn": "স্বাস্থ্য খাতের সরকারি ও বেসরকারি প্রতিষ্ঠান, এনজিও, আন্তর্জাতিক সংস্থা ও গবেষণায় সুযোগ রয়েছে।",
+   "skills_bn": [
+    "মহামারিবিদ্যা বিশ্লেষণ",
+    "স্বাস্থ্য তথ্য বিশ্লেষণ",
+    "কর্মসূচি ব্যবস্থাপনা",
+    "মাঠ গবেষণা"
+   ],
+   "guidance_bn": "তথ্য বিশ্লেষণ ও মাঠের অভিজ্ঞতা দুটোই গড়ুন; স্বাস্থ্য নীতি বোঝা জরুরি।"
+  },
+  {
+   "id": "SSC",
+   "name_en": "Department of Soil, Water & Environment",
+   "name_bn": "মৃত্তিকা, পানি ও পরিবেশ",
+   "faculty_en": "Faculty of Biological Sciences",
+   "faculty_bn": "জীববিজ্ঞান অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/SSC",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/SSC",
+   "overview_bn": "মৃত্তিকা, পানি ও পরিবেশের বিজ্ঞান—মাটির গুণাগুণ, পানি সম্পদ, পরিবেশ দূষণ ও টেকসই ব্যবস্থাপনা পড়ানো হয়।",
+   "career_bn": "পরিবেশ ও কৃষি খাত, গবেষণা প্রতিষ্ঠান, এনজিও এবং সরকারি চাকরিতে সুযোগ আছে।",
+   "skills_bn": [
+    "মাটি ও পানি পরীক্ষা",
+    "পরিবেশ বিশ্লেষণ",
+    "ল্যাব ও মাঠকাজ",
+    "GIS-এর ভিত্তি"
+   ],
+   "guidance_bn": "ল্যাব ও মাঠ—দুই জায়গাতেই কাজের অভ্যাস এ বিষয়ে শক্তি জোগায়।"
+  },
+  {
+   "id": "ZOO",
+   "name_en": "Department of Zoology",
+   "name_bn": "প্রাণিবিদ্যা",
+   "faculty_en": "Faculty of Biological Sciences",
+   "faculty_bn": "জীববিজ্ঞান অনুষদ",
+   "established": 1954,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/ZOO",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/ZOO",
+   "overview_bn": "প্রাণীর গঠন, শারীরস্থান, শ্রেণিবিন্যাস, আচরণ, বন্যপ্রাণী ও জীববৈচিত্র্য সংরক্ষণ নিয়ে পড়ানো হয়।",
+   "career_bn": "বন ও পরিবেশ বিভাগ, গবেষণা প্রতিষ্ঠান, চিড়িয়াখানা ও বন্যপ্রাণী সংরক্ষণ, শিক্ষকতা ও সরকারি চাকরিতে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "প্রাণী শনাক্তকরণ",
+    "মাঠ জরিপ",
+    "ল্যাব দক্ষতা",
+    "সংরক্ষণ জ্ঞান"
+   ],
+   "guidance_bn": "প্রকৃতি ও প্রাণী পর্যবেক্ষণের আগ্রহ এ বিষয়ের প্রাণ; মাঠকাজে অংশ নিন।"
+  },
+  {
+   "id": "CPP",
+   "name_en": "Department of Clinical Pharmacy and Pharmacology",
+   "name_bn": "ক্লিনিক্যাল ফার্মেসী ও ফার্মাকোলজি",
+   "faculty_en": "Faculty of Pharmacy",
+   "faculty_bn": "ফার্মেসী অনুষদ",
+   "established": 2003,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/CPP",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/CPP",
+   "overview_bn": "ওষুধের ক্লিনিক্যাল ব্যবহার, রোগীর চিকিৎসায় ফার্মাসিস্টের ভূমিকা এবং ওষুধের ক্রিয়া-প্রতিক্রিয়া (ফার্মাকোলজি) পড়ানো হয়।",
+   "career_bn": "হাসপাতাল ফার্মেসি, ওষুধ কোম্পানির ক্লিনিক্যাল ও গবেষণা বিভাগ এবং শিক্ষকতায় সুযোগ আছে।",
+   "skills_bn": [
+    "ফার্মাকোলজি জ্ঞান",
+    "রোগীসেবা ও পরামর্শ",
+    "ওষুধ নিরাপত্তা",
+    "গবেষণা"
+   ],
+   "guidance_bn": "রোগীকেন্দ্রিক চিন্তা ও ওষুধের সঠিক ব্যবহারের জ্ঞান এখানে মুখ্য।"
+  },
+  {
+   "id": "PCHM",
+   "name_en": "Department of Pharmaceutical Chemistry",
+   "name_bn": "ফার্মাসিউটিক্যাল রসায়ন",
+   "faculty_en": "Faculty of Pharmacy",
+   "faculty_bn": "ফার্মেসী অনুষদ",
+   "established": 2003,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/PCHM",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/PCHM",
+   "overview_bn": "ওষুধের রাসায়নিক গঠন, সংশ্লেষণ, বিশ্লেষণ ও নতুন ওষুধ আবিষ্কারের রসায়ন শেখানো হয়।",
+   "career_bn": "ওষুধ শিল্পের গবেষণা ও মান নিয়ন্ত্রণ বিভাগ, গবেষণা প্রতিষ্ঠান ও শিক্ষকতায় সুযোগ রয়েছে।",
+   "skills_bn": [
+    "ওষুধ রসায়ন",
+    "বিশ্লেষণী ল্যাব দক্ষতা",
+    "যন্ত্রপাতি পরিচালনা",
+    "গবেষণা"
+   ],
+   "guidance_bn": "জৈব রসায়নে ভিত শক্ত রাখুন; ল্যাবের যন্ত্রপাতি ব্যবহারে দক্ষ হোন।"
+  },
+  {
+   "id": "PTCH",
+   "name_en": "Department of Pharmaceutical Technology",
+   "name_bn": "ফার্মাসিউটিক্যাল প্রযুক্তি",
+   "faculty_en": "Faculty of Pharmacy",
+   "faculty_bn": "ফার্মেসী অনুষদ",
+   "established": 2003,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/PTCH",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/PTCH",
+   "overview_bn": "ওষুধের ফর্মুলেশন, উৎপাদন প্রযুক্তি, মান নিয়ন্ত্রণ ও ওষুধ সরবরাহ ব্যবস্থা শেখানো হয়।",
+   "career_bn": "ওষুধ শিল্পের উৎপাদন ও মান বিভাগ, নিয়ন্ত্রক সংস্থা এবং গবেষণায় সুযোগ আছে।",
+   "skills_bn": [
+    "ফর্মুলেশন জ্ঞান",
+    "উৎপাদন প্রক্রিয়া",
+    "মান নিয়ন্ত্রণ",
+    "নথিভুক্তি (ডকুমেন্টেশন)"
+   ],
+   "guidance_bn": "শিল্পের মান ও নিয়মকানুন (GMP) সম্পর্কে ধারণা ক্যারিয়ারে বড় সুবিধা দেয়।"
+  },
+  {
+   "id": "PHAR",
+   "name_en": "Department of Pharmacy",
+   "name_bn": "ফার্মেসী",
+   "faculty_en": "Faculty of Pharmacy",
+   "faculty_bn": "ফার্মেসী অনুষদ",
+   "established": 1964,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/PHAR",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/PHAR",
+   "overview_bn": "ওষুধ বিজ্ঞানের সামগ্রিক শিক্ষা—ওষুধের তৈরি, ক্রিয়া, ব্যবহার ও ফার্মেসি পেশার ভিত্তি পড়ানো হয়।",
+   "career_bn": "ওষুধ শিল্প, হাসপাতাল ও কমিউনিটি ফার্মেসি, নিয়ন্ত্রক সংস্থা, গবেষণা ও শিক্ষকতায় সুযোগ রয়েছে।",
+   "skills_bn": [
+    "ওষুধ বিজ্ঞান জ্ঞান",
+    "ল্যাব দক্ষতা",
+    "রোগী পরামর্শ",
+    "মান নিয়ন্ত্রণ"
+   ],
+   "guidance_bn": "বিজ্ঞান ও সেবা—দুই দিকই আছে এ পেশায়; ল্যাব ও তত্ত্ব দুটোতেই মন দিন।"
+  },
+  {
+   "id": "DSM",
+   "name_en": "Department of Disaster Science and Climate Resilience",
+   "name_bn": "দুর্যোগ বিজ্ঞান ও জলবায়ু সহনশীলতা",
+   "faculty_en": "Faculty of Earth and Environmental Sciences",
+   "faculty_bn": "ভূ ও পরিবেশ বিজ্ঞান অনুষদ",
+   "established": 2012,
+   "established_note_bn": "দুর্যোগ বিজ্ঞান ও ব্যবস্থাপনা নামে শুরু; ২০২১ সালে বর্তমান নাম।",
+   "official_url": "https://www.du.ac.bd/body/DSM",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/DSM",
+   "overview_bn": "দুর্যোগের বিজ্ঞান, ঝুঁকি মূল্যায়ন, জলবায়ু পরিবর্তন ও অভিযোজন, দুর্যোগ ব্যবস্থাপনা নীতি পড়ানো হয়।",
+   "career_bn": "দুর্যোগ ব্যবস্থাপনা বিভাগ, এনজিও ও আন্তর্জাতিক সংস্থা, জলবায়ু প্রকল্প ও গবেষণায় সুযোগ আছে।",
+   "skills_bn": [
+    "ঝুঁকি মূল্যায়ন",
+    "GIS ও রিমোট সেন্সিং",
+    "মাঠ জরিপ",
+    "প্রকল্প ব্যবস্থাপনা"
+   ],
+   "guidance_bn": "বাংলাদেশের দুর্যোগ বাস্তবতা মাঠে দেখুন; GIS দক্ষতা সুযোগ বাড়ায়।"
+  },
+  {
+   "id": "GEN",
+   "name_en": "Department of Geography & Environment",
+   "name_bn": "ভূগোল ও পরিবেশ",
+   "faculty_en": "Faculty of Earth and Environmental Sciences",
+   "faculty_bn": "ভূ ও পরিবেশ বিজ্ঞান অনুষদ",
+   "established": 1948,
+   "established_note_bn": "ভূগোল বিভাগ নামে প্রতিষ্ঠিত; ১৯৯৬ সালে বর্তমান নাম।",
+   "official_url": "https://www.du.ac.bd/body/GEN",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/GEN",
+   "overview_bn": "ভূমিরূপ, জলবায়ু, জনবসতি, নগর ও পরিবেশের ভৌগোলিক বিশ্লেষণ, মানচিত্র ও GIS শেখানো হয়।",
+   "career_bn": "পরিকল্পনা ও পরিবেশ খাত, GIS-ভিত্তিক প্রতিষ্ঠান, গবেষণা, শিক্ষকতা ও সরকারি চাকরিতে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "GIS ও মানচিত্র তৈরি",
+    "মাঠ জরিপ",
+    "পরিবেশ বিশ্লেষণ",
+    "তথ্য উপস্থাপনা"
+   ],
+   "guidance_bn": "GIS ও রিমোট সেন্সিংয়ে হাতে-কলমে দক্ষতা এ বিষয়ের বড় সম্পদ।"
+  },
+  {
+   "id": "GLG",
+   "name_en": "Department of Geology",
+   "name_bn": "ভূতত্ত্ব",
+   "faculty_en": "Faculty of Earth and Environmental Sciences",
+   "faculty_bn": "ভূ ও পরিবেশ বিজ্ঞান অনুষদ",
+   "established": 1949,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/GLG",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/GLG",
+   "overview_bn": "পৃথিবীর গঠন, শিলা ও খনিজ, ভূমিকম্প, ভূগর্ভস্থ পানি এবং খনিজ ও জ্বালানি সম্পদ অনুসন্ধান পড়ানো হয়।",
+   "career_bn": "ভূতাত্ত্বিক জরিপ, জ্বালানি ও খনি খাত, পানি সম্পদ প্রতিষ্ঠান ও গবেষণায় সুযোগ আছে।",
+   "skills_bn": [
+    "শিলা ও খনিজ শনাক্তকরণ",
+    "মাঠকাজ ও মানচিত্র",
+    "ভূতাত্ত্বিক বিশ্লেষণ",
+    "GIS-এর ভিত্তি"
+   ],
+   "guidance_bn": "মাঠকাজ এ বিষয়ের অবিচ্ছেদ্য অংশ; পর্যবেক্ষণ ক্ষমতা গড়ুন।"
+  },
+  {
+   "id": "DEMET",
+   "name_en": "Department of Meteorology",
+   "name_bn": "আবহাওয়াবিজ্ঞান",
+   "faculty_en": "Faculty of Earth and Environmental Sciences",
+   "faculty_bn": "ভূ ও পরিবেশ বিজ্ঞান অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/DEMET",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/DEMET",
+   "overview_bn": "আবহাওয়া ও জলবায়ুর বিজ্ঞান, পূর্বাভাস পদ্ধতি, ঘূর্ণিঝড় ও বর্ষা বিশ্লেষণ এবং আবহাওয়া তথ্য প্রক্রিয়াকরণ শেখানো হয়।",
+   "career_bn": "আবহাওয়া অধিদপ্তর, বিমান ও কৃষি খাত, জলবায়ু গবেষণা ও দুর্যোগ সতর্কীকরণে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "আবহাওয়া তথ্য বিশ্লেষণ",
+    "পূর্বাভাস মডেল জ্ঞান",
+    "প্রোগ্রামিং",
+    "গাণিতিক বিশ্লেষণ"
+   ],
+   "guidance_bn": "পদার্থবিজ্ঞান ও গণিতে ভিত এবং প্রোগ্রামিং দক্ষতা এখানে কাজে লাগে।"
+  },
+  {
+   "id": "OCN",
+   "name_en": "Department of Oceanography",
+   "name_bn": "সমুদ্রবিজ্ঞান",
+   "faculty_en": "Faculty of Earth and Environmental Sciences",
+   "faculty_bn": "ভূ ও পরিবেশ বিজ্ঞান অনুষদ",
+   "established": 2012,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/OCN",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/OCN",
+   "overview_bn": "সমুদ্রের ভৌত, রাসায়নিক ও জীববৈজ্ঞানিক প্রক্রিয়া, উপকূলীয় পরিবেশ ও সামুদ্রিক সম্পদ নিয়ে পড়ানো হয়।",
+   "career_bn": "সামুদ্রিক গবেষণা প্রতিষ্ঠান, পরিবেশ ও মৎস্য খাত, উপকূল ব্যবস্থাপনা প্রকল্পে সুযোগ আছে।",
+   "skills_bn": [
+    "সমুদ্র তথ্য বিশ্লেষণ",
+    "মাঠ ও নমুনা সংগ্রহ",
+    "GIS-এর ভিত্তি",
+    "গবেষণা"
+   ],
+   "guidance_bn": "সমুদ্র ও উপকূল নিয়ে আগ্রহ এবং মাঠকাজের মানসিকতা জরুরি।"
+  },
+  {
+   "id": "ACT",
+   "name_en": "Department of Applied Chemistry & Chemical Engineering",
+   "name_bn": "ফলিত রসায়ন ও রাসায়নিক প্রকৌশল",
+   "faculty_en": "Faculty of Engineering and Technology",
+   "faculty_bn": "প্রকৌশল ও প্রযুক্তি অনুষদ",
+   "established": 1972,
+   "established_note_bn": "ফলিত রসায়ন বিভাগ নামে প্রতিষ্ঠিত।",
+   "official_url": "https://www.du.ac.bd/body/ACT",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/ACT",
+   "overview_bn": "রাসায়নিক শিল্পের প্রক্রিয়া, ফলিত রসায়ন ও কেমিক্যাল ইঞ্জিনিয়ারিংয়ের মূলনীতি, শিল্পের মান নিয়ন্ত্রণ শেখানো হয়।",
+   "career_bn": "রাসায়নিক, সার, ওষুধ ও প্রক্রিয়াজাত শিল্প, মান নিয়ন্ত্রণ ল্যাব এবং গবেষণায় সুযোগ রয়েছে।",
+   "skills_bn": [
+    "শিল্প প্রক্রিয়া জ্ঞান",
+    "ল্যাব দক্ষতা",
+    "মান নিয়ন্ত্রণ",
+    "নিরাপত্তা সচেতনতা"
+   ],
+   "guidance_bn": "শিল্প প্রতিষ্ঠানে ইন্টার্নশিপের অভিজ্ঞতা পড়াকে বাস্তবের সঙ্গে মেলায়।"
+  },
+  {
+   "id": "CSE",
+   "name_en": "Department of Computer Science and Engineering",
+   "name_bn": "কম্পিউটার বিজ্ঞান ও প্রকৌশল",
+   "faculty_en": "Faculty of Engineering and Technology",
+   "faculty_bn": "প্রকৌশল ও প্রযুক্তি অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/CSE",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/CSE",
+   "overview_bn": "প্রোগ্রামিং, অ্যালগরিদম, ডেটা স্ট্রাকচার, অপারেটিং সিস্টেম, নেটওয়ার্ক, ডেটাবেজ ও কৃত্রিম বুদ্ধিমত্তার ভিত্তি শেখানো হয়।",
+   "career_bn": "সফটওয়্যার প্রকৌশলী, তথ্য বিজ্ঞানী, সাইবার নিরাপত্তা, প্রযুক্তি প্রতিষ্ঠান ও গবেষণায় ব্যাপক সুযোগ আছে।",
+   "skills_bn": [
+    "প্রোগ্রামিং",
+    "অ্যালগরিদম ও সমস্যা সমাধান",
+    "সফটওয়্যার উন্নয়ন",
+    "দলগত প্রকল্প কাজ"
+   ],
+   "guidance_bn": "নিয়মিত কোড লেখা ও প্রকল্প বানানোই শেখার সেরা উপায়; গণিতের ভিতও রাখুন।"
+  },
+  {
+   "id": "EEE",
+   "name_en": "Department of Electrical and Electronic Engineering",
+   "name_bn": "তড়িৎ ও ইলেকট্রনিক প্রকৌশল",
+   "faculty_en": "Faculty of Engineering and Technology",
+   "faculty_bn": "প্রকৌশল ও প্রযুক্তি অনুষদ",
+   "established": 1965,
+   "established_note_bn": "ফলিত পদার্থবিজ্ঞান বিভাগ হিসেবে যাত্রা শুরু।",
+   "official_url": "https://www.du.ac.bd/body/EEE",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/EEE",
+   "overview_bn": "তড়িৎ বর্তনী, ইলেকট্রনিক্স, সিগন্যাল প্রসেসিং, শক্তি ব্যবস্থা ও যোগাযোগ প্রকৌশল পড়ানো হয়।",
+   "career_bn": "বিদ্যুৎ ও জ্বালানি খাত, টেলিযোগাযোগ, ইলেকট্রনিক্স শিল্প, সরকারি চাকরি ও গবেষণায় সুযোগ রয়েছে।",
+   "skills_bn": [
+    "বর্তনী বিশ্লেষণ",
+    "সিগন্যাল ও সিস্টেম",
+    "ল্যাব ও যন্ত্রপাতি",
+    "প্রোগ্রামিংয়ের ভিত্তি"
+   ],
+   "guidance_bn": "গণিত ও পদার্থবিজ্ঞানের ভিতের ওপর ল্যাবের হাতে-কলমে দক্ষতা গড়ুন।"
+  },
+  {
+   "id": "NED",
+   "name_en": "Department of Nuclear Engineering",
+   "name_bn": "নিউক্লিয়ার প্রকৌশল",
+   "faculty_en": "Faculty of Engineering and Technology",
+   "faculty_bn": "প্রকৌশল ও প্রযুক্তি অনুষদ",
+   "established": 2012,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/NED",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/NED",
+   "overview_bn": "পারমাণবিক পদার্থবিজ্ঞান, রিঅ্যাক্টর প্রযুক্তি, তেজস্ক্রিয়তা ও বিকিরণ নিরাপত্তা নিয়ে পড়ানো হয়।",
+   "career_bn": "পারমাণবিক শক্তি প্রতিষ্ঠান, গবেষণা সংস্থা, চিকিৎসা ও শিল্পে বিকিরণ প্রয়োগ খাতে সুযোগ আছে।",
+   "skills_bn": [
+    "পারমাণবিক বিজ্ঞান জ্ঞান",
+    "বিকিরণ নিরাপত্তা",
+    "গাণিতিক বিশ্লেষণ",
+    "গবেষণা"
+   ],
+   "guidance_bn": "নিরাপত্তা সচেতনতা ও নির্ভুল হিসাব এ ক্ষেত্রে অপরিহার্য।"
+  },
+  {
+   "id": "RME",
+   "name_en": "Department of Robotics and Mechatronics Engineering",
+   "name_bn": "রোবোটিক্স ও মেকাট্রনিক্স প্রকৌশল",
+   "faculty_en": "Faculty of Engineering and Technology",
+   "faculty_bn": "প্রকৌশল ও প্রযুক্তি অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/RME",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/RME",
+   "overview_bn": "রোবটের নকশা ও নিয়ন্ত্রণ, মেকাট্রনিক্স, অটোমেশন, সেন্সর ও এমবেডেড সিস্টেম শেখানো হয়।",
+   "career_bn": "অটোমেশন ও উৎপাদন শিল্প, রোবটিক্স গবেষণা, প্রযুক্তি প্রতিষ্ঠান ও উদ্যোক্তা হিসেবে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "প্রোগ্রামিং ও এমবেডেড সিস্টেম",
+    "ইলেকট্রনিক্স",
+    "যান্ত্রিক নকশা",
+    "প্রকল্প নির্মাণ"
+   ],
+   "guidance_bn": "নিজে ছোট রোবট/ডিভাইস বানানোর অভিজ্ঞতা এ বিষয়ে সবচেয়ে বড় শিক্ষক।"
+  },
+  {
+   "id": "HIART",
+   "name_en": "Department of Art History",
+   "name_bn": "শিল্পের ইতিহাস",
+   "faculty_en": "Faculty of Fine Art",
+   "faculty_bn": "চারুকলা অনুষদ",
+   "established": null,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/HIART",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/HIART",
+   "overview_bn": "শিল্পকলার ইতিহাস, শিল্প আন্দোলন, নন্দনতত্ত্ব ও শিল্প সমালোচনা—দেশি ও বিশ্ব শিল্পের প্রেক্ষাপটে পড়ানো হয়।",
+   "career_bn": "জাদুঘর ও গ্যালারি, শিল্প গবেষণা, কিউরেটর, গণমাধ্যম ও শিক্ষকতায় সুযোগ আছে।",
+   "skills_bn": [
+    "শিল্প বিশ্লেষণ",
+    "শিল্প ইতিহাস জ্ঞান",
+    "সমালোচনামূলক লেখা",
+    "গবেষণা"
+   ],
+   "guidance_bn": "প্রচুর শিল্পকর্ম দেখা ও পড়া—দুটোই চোখ ও মন তৈরি করে।"
+  },
+  {
+   "id": "DCER",
+   "name_en": "Department of Ceramic",
+   "name_bn": "সিরামিক",
+   "faculty_en": "Faculty of Fine Art",
+   "faculty_bn": "চারুকলা অনুষদ",
+   "established": 1961,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/DCER",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/DCER",
+   "overview_bn": "মৃৎশিল্প ও সিরামিকের নকশা, মাটি ও গ্লেজ প্রযুক্তি, চুল্লিতে পোড়ানো এবং ব্যবহারিক সিরামিক শিল্প শেখানো হয়।",
+   "career_bn": "সিরামিক শিল্প ও স্টুডিও, পণ্য নকশা, শিক্ষকতা এবং নিজের উদ্যোগে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "সিরামিক নির্মাণ",
+    "নকশা",
+    "গ্লেজ ও পোড়ানোর কৌশল",
+    "হাতে-কলমে দক্ষতা"
+   ],
+   "guidance_bn": "স্টুডিওতে নিয়মিত কাজ ও পরীক্ষা-নিরীক্ষাই এখানে শেখার পথ।"
+  },
+  {
+   "id": "DCRAFT",
+   "name_en": "Department of Craft",
+   "name_bn": "কারুশিল্প",
+   "faculty_en": "Faculty of Fine Art",
+   "faculty_bn": "চারুকলা অনুষদ",
+   "established": 1967,
+   "established_note_bn": "কারুশিল্প বিষয়টি ১৯৬৭ সালে পাঠ্যক্রমে অন্তর্ভুক্ত হয়।",
+   "official_url": "https://www.du.ac.bd/body/DCRAFT",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/DCRAFT",
+   "overview_bn": "কারুশিল্পের নকশা ও নির্মাণ—বাঁশ, বেত, কাঠ, ধাতু ও তন্তুসহ নানা উপকরণে ঐতিহ্যবাহী ও আধুনিক কারুপণ্য শেখানো হয়।",
+   "career_bn": "কারুশিল্প প্রতিষ্ঠান ও রপ্তানি খাত, পণ্য নকশা, শিক্ষকতা এবং নিজের উদ্যোগে সুযোগ আছে।",
+   "skills_bn": [
+    "কারুপণ্য নির্মাণ",
+    "নকশা",
+    "উপকরণ জ্ঞান",
+    "উদ্যোক্তা দক্ষতা"
+   ],
+   "guidance_bn": "ঐতিহ্যবাহী কারিগরদের কাজ কাছ থেকে দেখুন; নিজের নকশা ভাষা গড়ুন।"
+  },
+  {
+   "id": "DDP",
+   "name_en": "Department of Drawing and Painting",
+   "name_bn": "অঙ্কন ও চিত্রণ",
+   "faculty_en": "Faculty of Fine Art",
+   "faculty_bn": "চারুকলা অনুষদ",
+   "established": 1948,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/DDP",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/DDP",
+   "overview_bn": "অঙ্কন ও চিত্রকলার কৌশল, রঙ ও কম্পোজিশন, শিল্পের ইতিহাস এবং স্টুডিওভিত্তিক সৃজনশীল কাজ শেখানো হয়।",
+   "career_bn": "শিল্পী হিসেবে প্রদর্শনী ও কমিশন কাজ, শিক্ষকতা, গ্যালারি এবং সৃজনশীল শিল্পে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "অঙ্কন ও চিত্রণ",
+    "রঙের ব্যবহার",
+    "কম্পোজিশন",
+    "নিজস্ব শৈলী গড়া"
+   ],
+   "guidance_bn": "প্রতিদিন আঁকার অভ্যাস ও নিজের কাজের সংগ্রহ (পোর্টফোলিও) গড়ুন।"
+  },
+  {
+   "id": "GDESIGN",
+   "name_en": "Department of Graphic Design",
+   "name_bn": "গ্রাফিক ডিজাইন",
+   "faculty_en": "Faculty of Fine Art",
+   "faculty_bn": "চারুকলা অনুষদ",
+   "established": 1948,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/GDESIGN",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/GDESIGN",
+   "overview_bn": "গ্রাফিক ডিজাইন, টাইপোগ্রাফি, ব্র্যান্ড পরিচিতি, বিজ্ঞাপন ও ডিজিটাল ডিজাইন সফটওয়্যার শেখানো হয়।",
+   "career_bn": "বিজ্ঞাপন সংস্থা, ব্র্যান্ড ও ডিজিটাল মিডিয়া, প্রকাশনা, ফ্রিল্যান্সিং এবং নিজের স্টুডিওতে সুযোগ আছে।",
+   "skills_bn": [
+    "ডিজাইন সফটওয়্যার",
+    "টাইপোগ্রাফি",
+    "ব্র্যান্ড নকশা",
+    "সৃজনশীল চিন্তা"
+   ],
+   "guidance_bn": "পোর্টফোলিওই এখানে পরিচয়; নিয়মিত কাজ বানিয়ে সংগ্রহে রাখুন।"
+  },
+  {
+   "id": "OARTS",
+   "name_en": "Department of Oriental Art",
+   "name_bn": "প্রাচ্যকলা",
+   "faculty_en": "Faculty of Fine Art",
+   "faculty_bn": "চারুকলা অনুষদ",
+   "established": 1955,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/OARTS",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/OARTS",
+   "overview_bn": "প্রাচ্যের ঐতিহ্যবাহী শিল্পরীতি—মিনিয়েচার, ওয়াশ ও প্রাচ্য চিত্রকলার কৌশল ও ইতিহাস শেখানো হয়।",
+   "career_bn": "শিল্পী ও শিক্ষকতা, গ্যালারি ও সাংস্কৃতিক প্রতিষ্ঠান এবং শিল্প গবেষণায় সুযোগ রয়েছে।",
+   "skills_bn": [
+    "প্রাচ্য চিত্রকৌশল",
+    "সূক্ষ্ম অঙ্কন",
+    "শিল্প ইতিহাস",
+    "ধৈর্য ও মনোযোগ"
+   ],
+   "guidance_bn": "সূক্ষ্ম কাজে ধৈর্য ও নিয়মিত অনুশীলনই সাফল্যের ভিত্তি।"
+  },
+  {
+   "id": "DPMK",
+   "name_en": "Department of Printmaking",
+   "name_bn": "ছাপচিত্র",
+   "faculty_en": "Faculty of Fine Art",
+   "faculty_bn": "চারুকলা অনুষদ",
+   "established": 1948,
+   "established_note_bn": "গ্রাফিক আর্ট বিভাগ নামে প্রতিষ্ঠিত।",
+   "official_url": "https://www.du.ac.bd/body/DPMK",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/DPMK",
+   "overview_bn": "ছাপচিত্রের নানা মাধ্যম—উডকাট, এচিং, লিথোগ্রাফ ও স্ক্রিন প্রিন্টের কৌশল ও শিল্পচর্চা শেখানো হয়।",
+   "career_bn": "শিল্পী ও শিক্ষকতা, মুদ্রণ ও প্রকাশনা খাত, গ্যালারি এবং নিজের স্টুডিওতে সুযোগ আছে।",
+   "skills_bn": [
+    "ছাপচিত্র কৌশল",
+    "অঙ্কন",
+    "মুদ্রণ প্রক্রিয়া জ্ঞান",
+    "পরীক্ষা-নিরীক্ষা"
+   ],
+   "guidance_bn": "প্রতিটি মাধ্যমের প্রক্রিয়া হাতে-কলমে রপ্ত করুন; ভুল থেকেও শেখা যায়।"
+  },
+  {
+   "id": "DSCULP",
+   "name_en": "Department of Sculpture",
+   "name_bn": "ভাস্কর্য",
+   "faculty_en": "Faculty of Fine Art",
+   "faculty_bn": "চারুকলা অনুষদ",
+   "established": 1963,
+   "established_note_bn": null,
+   "official_url": "https://www.du.ac.bd/body/DSCULP",
+   "teacher_url": "https://du.ac.bd/body/FacultyMembers/DSCULP",
+   "overview_bn": "ভাস্কর্যের নকশা ও নির্মাণ—মাটি, পাথর, ধাতু ও কাঠে ত্রিমাত্রিক শিল্পকর্ম তৈরির কৌশল শেখানো হয়।",
+   "career_bn": "ভাস্কর হিসেবে কমিশন ও প্রদর্শনী, শিক্ষকতা, স্থাপত্য ও সৃজনশীল প্রকল্পে সুযোগ রয়েছে।",
+   "skills_bn": [
+    "ভাস্কর্য নির্মাণ",
+    "ত্রিমাত্রিক নকশা",
+    "উপকরণ জ্ঞান",
+    "শারীরিক দক্ষতা"
+   ],
+   "guidance_bn": "স্টুডিওতে নিয়মিত কাজ ও উপকরণ নিয়ে পরীক্ষাই এখানে মূল শিক্ষা।"
+  }
+ ]
+}

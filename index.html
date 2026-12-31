@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="bn"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AI চ্যাট | DU AI — ঢাকা বিশ্ববিদ্যালয় সহকারী</title>
+<meta name="description" content="ঢাকা বিশ্ববিদ্যালয়ের AI সহকারী: হল, বিভাগ, শিক্ষক, বাস, নোটিশ, ম্যাপ ও রুট।">
+<link rel="icon" href="assets/favicon.svg"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0b4f3a"><link rel="stylesheet" href="css/style.css"></head><body>
+<div id="splash" role="dialog" aria-label="DUAI"><div class="splash-in">
+<div class="splash-logo"><img src="assets/du-logo.png" alt="ঢাকা বিশ্ববিদ্যালয় লোগো"></div>
+<div class="splash-duai"><span>D</span><span>U</span><span>A</span><span>I</span></div>
+<div class="splash-tag">ঢাকা বিশ্ববিদ্যালয়ের স্মার্ট সহকারী</div>
+<div class="splash-bar"><i></i></div><div class="splash-skip">এড়িয়ে যেতে ট্যাপ করুন</div></div></div>
+<div class="scrim" id="scrim"></div>
+<aside class="sidebar" id="sidebar"><h3>💬 আমার চ্যাট</h3>
+<button class="btn gold" id="newChatBtn">＋ নতুন চ্যাট</button>
+<div class="lbl">এক্সপ্লোর</div><div id="exploreBox" style="display:flex;flex-wrap:wrap;gap:6px"></div>
+<div class="lbl">আগের চ্যাট</div><div class="hist" id="histBox"></div>
+<button class="btn ghost" id="installBtn" style="display:none">📲 অ্যাপ ইনস্টল করুন</button>
+<div class="muted">DUAI-1.0 • প্রস্তুত</div></aside>
+<header class="topbar"><button class="iconbtn" id="sideBtn" title="চ্যাট ও টুলস">☰</button><div class="logo">DU</div><div class="brand"><b>DU AI</b><small>ঢাকা বিশ্ববিদ্যালয় সহকারী</small></div>
+<nav class="nav"><a href="index.html">🏠 হোম</a><a href="#" onclick="history.back();return false">⬅️ পেছনে</a><a href="index.html" class="active ">🤖 AI চ্যাট</a><a href="notices.html" class=" ">📢 নোটিশ</a><a href="news.html" class=" ">📰 খবর</a><a href="tools.html" class=" ">🧰 টুলস</a><a href="scanner.html" class=" ">📷 স্ক্যানার</a><a href="map.html" class=" ">🗺️ ম্যাপ</a><a href="halls.html" class=" ">🏛️ হল</a><a href="departments.html" class=" ">🎓 বিভাগ</a><a href="teachers.html" class=" hideS">👨‍🏫 শিক্ষক</a><a href="buses.html" class=" hideS">🚌 বাস</a><a href="guides.html" class="hideS">🧭 গাইড</a><a href="links.html" class=" hideS">🔗 সেবা</a>
+<button class="iconbtn" id="themeBtn" title="ডে/নাইট">🌙</button></nav></header>
+<main class="wrap">
+<section class="hero"><h1>ঢাকা বিশ্ববিদ্যালয় AI সহকারী</h1>
+<p>হল, বিভাগ, শিক্ষক, বাসের রুট, নোটিশ, রেজাল্ট কিংবা কোনো ভবনের পথ — বাংলায় বা ইংরেজিতে জিজ্ঞেস করুন, সঙ্গে সঙ্গে উত্তর পাবেন।</p>
+<div class="modelsel" id="modelSel"></div><div class="stats" id="stats"></div></section>
+<div style="max-width:860px;margin:14px auto"><div id="duaiWeather" data-duai-weather></div></div>
+<div class="chips" id="chips"></div>
+<div class="chat-shell"><div class="messages" id="msgs"></div>
+<div class="composer"><div class="suggest" id="suggest"></div>
+<div class="composer-row"><button class="btn ghost micbtn" id="micBtn" title="ভয়েসে বলুন">🎤</button><button class="btn ghost" id="ttsBtn" title="উত্তর শুনুন (TTS)">🔊</button><button class="btn ghost" id="keyBtn" title="Gemini API key (ঐচ্ছিক)">⚙️</button>
+<input id="inp" placeholder="এখানে লিখুন… যেমন: জহুরুল হক হল কোথায়?" autocomplete="off">
+<button class="btn gold" id="sendBtn">পাঠান ➤</button></div></div></div>
+<h2 class="section-title">📢 সর্বশেষ নোটিশ</h2>
+<div class="notice-strip" id="noticeStrip"></div>
+<p style="text-align:center"><a class="btn" href="notices.html">সব নোটিশ দেখুন</a></p>
+<div class="modal" id="keyModal"><div class="modal-box"><h3>⚙️ Gemini API key (ঐচ্ছিক)</h3>
+<p class="muted">ডিফল্ট চ্যাট আমাদের DU ডেটাবেজ থেকে উত্তর দেয়, key ছাড়াই চলে। নিজের Gemini API key যোগ করলে খোলা প্রশ্নের উত্তর Gemini থেকে আসবে। Key শুধু আপনার ব্রাউজারেই (localStorage) থাকে, কোথাও পাঠানো হয় না — সরাসরি Google-এর API-তে যায়।</p>
+<input id="keyInput" type="password" placeholder="AIza…">
+<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="keySave">সেভ করুন</button>
+<button class="btn ghost" id="keyClear">মুছে ফেলুন</button><button class="btn ghost" id="keyClose">বন্ধ</button></div>
+<p class="muted">Key পেতে: <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a></p></div></div>
+<div class="modal" id="svcModal"><div class="modal-box wide"><h3>🧰 সব সেবা ও টপিক</h3><div class="svc-grid" id="svcGrid"></div><p><button class="btn ghost" data-close>বন্ধ</button></p></div></div>
+<div class="modal" id="deptModal"><div class="modal-box wide"><h3>🎓 বিভাগসমূহ</h3><div class="svc-grid" id="deptGrid"></div><p><button class="btn ghost" data-close>বন্ধ</button></p></div></div>
+</main>
+<footer>DU AI — তথ্য অফিসিয়াল DU ওয়েবসাইট থেকে সংগৃহীত, যাচাইয়ের জন্য প্রতিটি কার্ডে অফিসিয়াল লিংক দেওয়া আছে।<br><b>Created by GM Naimur Rahman</b></footer>
+<script src="js/common.js"></script><script src="js/engine.js"></script><script src="js/nav.js"></script><script src="js/chat.js"></script><script src="js/extra.js"></script><script src="js/weather.js"></script><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script></body></html>

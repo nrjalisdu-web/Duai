@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="bn"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>বাসের রুট | DU AI — ঢাকা বিশ্ববিদ্যালয় সহকারী</title>
+<meta name="description" content="ঢাকা বিশ্ববিদ্যালয়ের AI সহকারী: হল, বিভাগ, শিক্ষক, বাস, নোটিশ, ম্যাপ ও রুট।">
+<link rel="icon" href="assets/favicon.svg"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0b4f3a"><link rel="stylesheet" href="css/style.css"></head><body>
+<header class="topbar"><div class="logo">DU</div><div class="brand"><b>DU AI</b><small>ঢাকা বিশ্ববিদ্যালয় সহকারী</small></div>
+<nav class="nav"><a href="index.html">🏠 হোম</a><a href="#" onclick="history.back();return false">⬅️ পেছনে</a><a href="index.html" class=" ">🤖 AI চ্যাট</a><a href="notices.html" class=" ">📢 নোটিশ</a><a href="news.html">📰 খবর</a><a href="tools.html">🧰 টুলস</a><a href="scanner.html">📷 স্ক্যানার</a><a href="map.html" class=" ">🗺️ ম্যাপ</a><a href="halls.html" class=" ">🏛️ হল</a><a href="departments.html" class=" ">🎓 বিভাগ</a><a href="teachers.html" class=" hideS">👨‍🏫 শিক্ষক</a><a href="buses.html" class="active hideS">🚌 বাস</a><a href="guides.html" class="hideS">🧭 গাইড</a><a href="links.html" class=" hideS">🔗 সেবা</a>
+<button class="iconbtn" id="themeBtn" title="ডে/নাইট">🌙</button></nav></header>
+<main class="wrap">
+<section class="hero"><h1>🚌 বিশ্ববিদ্যালয়ের বাস</h1><p id="sub"></p></section>
+<div class="searchbar"><input id="q" placeholder="🔎 খুঁজুন…"></div>
+<div class="grid" id="grid"></div><p class="muted" id="empty" style="display:none;text-align:center">কিছু পাওয়া যায়নি। অন্য নামে খুঁজুন।</p>
+</main>
+<footer>DU AI — তথ্য অফিসিয়াল DU ওয়েবসাইট থেকে সংগৃহীত, যাচাইয়ের জন্য প্রতিটি কার্ডে অফিসিয়াল লিংক দেওয়া আছে।<br><b>Created by GM Naimur Rahman</b></footer>
+<script src="js/common.js"></script><script src="js/buses.js"></script><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script></body></html>

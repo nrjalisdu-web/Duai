@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="bn"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>খবর ও আর্কাইভ | DU AI — ঢাকা বিশ্ববিদ্যালয় সহকারী</title>
+<meta name="description" content="ঢাকা বিশ্ববিদ্যালয়ের সাম্প্রতিক খবর, ইতিহাস, ঐতিহাসিক স্থান ও আর্কাইভ লিংক।">
+<link rel="icon" href="assets/favicon.svg"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0b4f3a"><link rel="stylesheet" href="css/style.css">
+<style>
+.timeline{position:relative;margin:10px 0 6px;padding-left:26px}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:3px;border-radius:99px;background:linear-gradient(180deg,var(--gold),var(--green2),var(--maroon))}
+.tl-item{position:relative;margin:0 0 16px;animation:rise .5s ease both}
+.tl-item::before{content:"";position:absolute;left:-23px;top:18px;width:13px;height:13px;border-radius:50%;background:var(--gold);border:3px solid var(--card);box-shadow:0 0 0 2px var(--gold)}
+.tl-year{display:inline-block;font-weight:800;color:var(--maroon);background:rgba(212,160,23,.2);padding:2px 12px;border-radius:999px;font-size:14px}
+[data-theme=dark] .tl-year{color:#ffd76a}
+.news-meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:2px}
+.chip.active{background:linear-gradient(135deg,#e8b91f,#b8860b);color:#2c2100;border-color:transparent;font-weight:700}
+</style></head><body>
+<header class="topbar"><div class="logo">DU</div><div class="brand"><b>DU AI</b><small>ঢাকা বিশ্ববিদ্যালয় সহকারী</small></div>
+<nav class="nav"><a href="index.html">🏠 হোম</a><a href="#" onclick="history.back();return false">⬅️ পেছনে</a><a href="index.html">🤖 AI চ্যাট</a><a href="notices.html">📢 নোটিশ</a><a href="news.html" class="active">📰 খবর</a><a href="map.html">🗺️ ম্যাপ</a><a href="halls.html">🏛️ হল</a><a href="departments.html">🎓 বিভাগ</a><a href="teachers.html" class="hideS">👨‍🏫 শিক্ষক</a><a href="buses.html" class="hideS">🚌 বাস</a><a href="guides.html" class="hideS">🧭 গাইড</a><a href="links.html" class="hideS">🔗 সেবা</a>
+<button class="iconbtn" id="themeBtn" title="ডে/নাইট">🌙</button></nav></header>
+<main class="wrap">
+<section class="hero"><h1>📰 ঢাবির খবর ও আর্কাইভ</h1><p id="sub">খবর লোড হচ্ছে…</p></section>
+<div class="stats" id="stats"></div>
+<div class="chips" id="cats"></div>
+<div class="searchbar"><input id="q" placeholder="🔎 খবর খুঁজুন… (শিরোনাম, পত্রিকা বা বিষয়)"></div>
+<div class="grid" id="grid"></div>
+<p class="muted" id="empty" style="display:none;text-align:center">কিছু পাওয়া যায়নি। অন্য শব্দে খুঁজুন বা বিভাগ বদলে দেখুন।</p>
+
+<h2 class="section-title">🏛️ ঢাবির আর্কাইভ — ইতিহাসের টাইমলাইন</h2>
+<p class="muted" id="archiveIntro"></p>
+<div class="timeline" id="timeline"></div>
+
+<h2 class="section-title">📍 ঐতিহাসিক স্থান</h2>
+<div class="grid" id="places"></div>
+
+<h2 class="section-title">🎓 উল্লেখযোগ্য প্রাক্তন শিক্ষার্থী</h2>
+<div class="grid" id="alumni"></div>
+
+<h2 class="section-title">👨‍🏫 স্মরণীয় শিক্ষক</h2>
+<div class="grid" id="teachers"></div>
+
+<h2 class="section-title">🗄️ আর্কাইভ ও গ্রন্থাগারের লিংক</h2>
+<div class="grid" id="archiveLinks"></div>
+<p class="muted" id="archiveNote" style="margin-top:14px"></p>
+</main>
+<footer>DU AI — খবর সংবাদপত্র ও ঢাবির অফিসিয়াল ওয়েবসাইট থেকে সংগৃহীত স্ন্যাপশট, প্রতিটি কার্ডে মূল সূত্রের লিংক দেওয়া আছে।<br><b>Created by GM Naimur Rahman</b></footer>
+<script src="js/common.js"></script><script src="js/news.js"></script><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script></body></html>

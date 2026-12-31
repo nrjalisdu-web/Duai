@@ -1,0 +1,461 @@
+[
+ {
+  "name_en": "Curzon Hall",
+  "name_bn": "কার্জন হল",
+  "category": "building",
+  "lat": 23.727389,
+  "lng": 90.401902,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "TSC (Teacher-Student Centre)",
+  "name_bn": "টিএসসি",
+  "category": "landmark",
+  "lat": 23.73205,
+  "lng": 90.39578,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Central Library",
+  "name_bn": "কেন্দ্রীয় গ্রন্থাগার",
+  "category": "building",
+  "lat": 23.73384,
+  "lng": 90.39477,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Registrar Building / Admin Building",
+  "name_bn": "রেজিস্ট্রার ভবন",
+  "category": "admin",
+  "lat": 23.73502,
+  "lng": 90.39021,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Arts Building (Kala Bhaban)",
+  "name_bn": "কলা ভবন",
+  "category": "building",
+  "lat": 23.73427,
+  "lng": 90.3928,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Social Science Building",
+  "name_bn": "সামাজিক বিজ্ঞান অনুষদ ভবন",
+  "category": "building",
+  "lat": 23.734479,
+  "lng": 90.394259,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Faculty of Business Studies",
+  "name_bn": "ব্যবসায় শিক্ষা অনুষদ",
+  "category": "building",
+  "lat": 23.735292,
+  "lng": 90.39199,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Science Annex / Mokarram Bhaban area",
+  "name_bn": "বিজ্ঞান অ্যানেক্স / মোকাররম ভবন",
+  "category": "building",
+  "lat": 23.728189,
+  "lng": 90.398623,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "Shahid Sergeant Zahurul Haq Hall",
+  "name_bn": "শহীদ সার্জেন্ট জহুরুল হক হল",
+  "category": "hall",
+  "lat": 23.73099,
+  "lng": 90.38863,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Jagannath Hall",
+  "name_bn": "জগন্নাথ হল",
+  "category": "hall",
+  "lat": 23.729088,
+  "lng": 90.394242,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Rokeya (Ruqayyah) Hall",
+  "name_bn": "রোকেয়া হল",
+  "category": "hall",
+  "lat": 23.73225,
+  "lng": 90.39372,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Shamsunnahar Hall",
+  "name_bn": "শামসুন্নাহার হল",
+  "category": "hall",
+  "lat": 23.73124,
+  "lng": 90.39412,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Fazlul Huq Muslim Hall",
+  "name_bn": "ফজলুল হক মুসলিম হল",
+  "category": "hall",
+  "lat": 23.7259,
+  "lng": 90.4034,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Salimullah Muslim Hall (SM Hall)",
+  "name_bn": "সলিমুল্লাহ মুসলিম হল",
+  "category": "hall",
+  "lat": 23.7294,
+  "lng": 90.3907,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Dr Muhammad Shahidullah Hall",
+  "name_bn": "ড. মুহম্মদ শহীদুল্লাহ হল",
+  "category": "hall",
+  "lat": 23.725807,
+  "lng": 90.401591,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Sir A F Rahman Hall",
+  "name_bn": "স্যার এ এফ রহমান হল",
+  "category": "hall",
+  "lat": 23.737,
+  "lng": 90.3938,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "Kabi Jasimuddin Hall",
+  "name_bn": "কবি জসীমউদ্দীন হল",
+  "category": "hall",
+  "lat": 23.736917,
+  "lng": 90.392767,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "Masterda Surja Sen Hall",
+  "name_bn": "মাস্টারদা সূর্য সেন হল",
+  "category": "hall",
+  "lat": 23.736162,
+  "lng": 90.390435,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Haji Muhammad Mohsin Hall",
+  "name_bn": "হাজী মুহাম্মদ মহসীন হল",
+  "category": "hall",
+  "lat": 23.735,
+  "lng": 90.3895,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "Kabi Sufia Kamal Hall",
+  "name_bn": "কবি সুফিয়া কামাল হল",
+  "category": "hall",
+  "lat": 23.726083,
+  "lng": 90.404973,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Bangamata Sheikh Fazilatunnesa Mujib Hall",
+  "name_bn": "বঙ্গমাতা শেখ ফজিলাতুন্নেছা মুজিব হল",
+  "category": "hall",
+  "lat": 23.732176,
+  "lng": 90.381258,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Sir P J Hartog Hall",
+  "name_bn": "স্যার পি জে হার্টগ হল",
+  "category": "hall",
+  "lat": 23.735978,
+  "lng": 90.392192,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "International Hall",
+  "name_bn": "আন্তর্জাতিক হল",
+  "category": "hall",
+  "lat": 23.735978,
+  "lng": 90.392192,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "DUCSU Building",
+  "name_bn": "ডাকসু ভবন",
+  "category": "landmark",
+  "lat": 23.733907,
+  "lng": 90.393791,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "Mall Chattar",
+  "name_bn": "মল চত্বর",
+  "category": "landmark",
+  "lat": 23.7329,
+  "lng": 90.3932,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "Aparajeyo Bangla",
+  "name_bn": "অপরাজেয় বাংলা",
+  "category": "landmark",
+  "lat": 23.733679,
+  "lng": 90.392735,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Anti-Terrorism Raju Memorial Sculpture",
+  "name_bn": "সন্ত্রাসবিরোধী রাজু স্মারক ভাস্কর্য",
+  "category": "landmark",
+  "lat": 23.732528,
+  "lng": 90.395667,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Central Shaheed Minar",
+  "name_bn": "কেন্দ্রীয় শহীদ মিনার",
+  "category": "landmark",
+  "lat": 23.727238,
+  "lng": 90.396625,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Nilkhet (intersection/book market)",
+  "name_bn": "নীলক্ষেত",
+  "category": "landmark",
+  "lat": 23.732789,
+  "lng": 90.385345,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "Shahbagh Intersection",
+  "name_bn": "শাহবাগ মোড়",
+  "category": "landmark",
+  "lat": 23.7383,
+  "lng": 90.39583,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "Dhaka University Metro Station (MRT-6)",
+  "name_bn": "ঢাকা বিশ্ববিদ্যালয় মেট্রো স্টেশন",
+  "category": "transport",
+  "lat": 23.73168,
+  "lng": 90.39682,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Madhur Canteen",
+  "name_bn": "মধুর ক্যান্টিন",
+  "category": "food",
+  "lat": 23.734609,
+  "lng": 90.393661,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "Hakim Chattar",
+  "name_bn": "হাকিম চত্বর",
+  "category": "landmark",
+  "lat": 23.73304,
+  "lng": 90.39499,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Bot Tola (Bottola)",
+  "name_bn": "বটতলা",
+  "category": "landmark",
+  "lat": 23.734,
+  "lng": 90.3925,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "Fuller Road (midpoint)",
+  "name_bn": "ফুলার রোড",
+  "category": "landmark",
+  "lat": 23.7315,
+  "lng": 90.3915,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "Vice-Chancellor Residence area",
+  "name_bn": "উপাচার্যের বাসভবন এলাকা",
+  "category": "admin",
+  "lat": 23.7325,
+  "lng": 90.3908,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "Institute of Education and Research (IER)",
+  "name_bn": "শিক্ষা ও গবেষণা ইনস্টিটিউট",
+  "category": "landmark",
+  "lat": 23.73377,
+  "lng": 90.39042,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "IBA",
+  "name_bn": "আইবিএ",
+  "category": "landmark",
+  "lat": 23.735,
+  "lng": 90.3936,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Faculty of Fine Arts (Charukala)",
+  "name_bn": "চারুকলা অনুষদ",
+  "category": "building",
+  "lat": 23.735744,
+  "lng": 90.395081,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Faculty of Pharmacy",
+  "name_bn": "ফার্মেসি অনুষদ",
+  "category": "building",
+  "lat": 23.727871,
+  "lng": 90.398765,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "CSE Department (New Science Complex)",
+  "name_bn": "কম্পিউটার সায়েন্স ও ইঞ্জিনিয়ারিং বিভাগ",
+  "category": "building",
+  "lat": 23.7283,
+  "lng": 90.3988,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "Department of Physics",
+  "name_bn": "পদার্থবিজ্ঞান বিভাগ",
+  "category": "building",
+  "lat": 23.7276,
+  "lng": 90.4015,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "Department of Chemistry",
+  "name_bn": "রসায়ন বিভাগ",
+  "category": "building",
+  "lat": 23.727218,
+  "lng": 90.402872,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Botany Botanical Garden",
+  "name_bn": "উদ্ভিদবিজ্ঞান বোটানিক্যাল গার্ডেন",
+  "category": "landmark",
+  "lat": 23.7265,
+  "lng": 90.4035,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "DU Central Playground",
+  "name_bn": "ঢাকা বিশ্ববিদ্যালয় কেন্দ্রীয় খেলার মাঠ",
+  "category": "landmark",
+  "lat": 23.72621,
+  "lng": 90.39942,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "DU Gymnasium / Physical Education Centre",
+  "name_bn": "জিমনেসিয়াম",
+  "category": "landmark",
+  "lat": 23.7268,
+  "lng": 90.3988,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "Shahid Buddhijibi Dr Muhammad Mortaza Medical Centre",
+  "name_bn": "মেডিকেল সেন্টার",
+  "category": "service",
+  "lat": 23.7295,
+  "lng": 90.3975,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "DU Central Mosque (Masjidul Jamia)",
+  "name_bn": "কেন্দ্রীয় মসজিদ",
+  "category": "landmark",
+  "lat": 23.734661,
+  "lng": 90.3948,
+  "approx": false,
+  "desc": ""
+ },
+ {
+  "name_en": "Janata Bank DU Campus Corporate Branch",
+  "name_bn": "জনতা ব্যাংক ঢাবি শাখা",
+  "category": "landmark",
+  "lat": 23.73205,
+  "lng": 90.39578,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "Agrani Bank DU Branch",
+  "name_bn": "অগ্রণী ব্যাংক ঢাবি শাখা",
+  "category": "landmark",
+  "lat": 23.727389,
+  "lng": 90.401902,
+  "approx": true,
+  "desc": ""
+ },
+ {
+  "name_en": "Dhaka University Post Office",
+  "name_bn": "ঢাকা বিশ্ববিদ্যালয় পোস্ট অফিস",
+  "category": "service",
+  "lat": 23.73444,
+  "lng": 90.390316,
+  "approx": false,
+  "desc": ""
+ }
+]

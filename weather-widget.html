@@ -1,0 +1,33 @@
+<!-- DU AI আবহাওয়া + তারিখ/সময় উইজেট (fragment — অন্য পেজে বসানোর জন্য)
+     ব্যবহার:
+       ১) নিচের <div id="duaiWeather" ...> অংশটা যেখানে চান বসান
+       ২) পেজের শেষে যোগ করুন:  <script src="js/weather.js"></script>
+     weather.js নিজে CSS বসিয়ে নেয়, ঘড়ি প্রতি সেকেন্ডে চলবে, আবহাওয়া
+     Open-Meteo (ঢাবি এলাকা, key লাগে না) থেকে আসবে, অফলাইনে শেষ
+     সংরক্ষিত তথ্য দেখাবে। শুধু <div id="duaiWeather" data-duai-weather></div>
+     বসালেও চলবে — তখন markup weather.js নিজে তৈরি করে নেয়। -->
+<div id="duaiWeather" data-duai-weather>
+  <div class="duai-wx" role="region" aria-label="ঢাকা বিশ্ববিদ্যালয়ের আবহাওয়া ও সময়">
+    <div class="wx-top">
+      <div class="wx-icon" data-wx="icon">🌡️</div>
+      <div>
+        <div class="wx-temp" data-wx="temp">—°</div>
+        <div class="wx-cond" data-wx="cond">আবহাওয়া লোড হচ্ছে…</div>
+        <div class="wx-sub" data-wx="sub">ঢাকা বিশ্ববিদ্যালয় এলাকা</div>
+      </div>
+      <div class="wx-clock">
+        <div class="wx-time" data-wx="time">--:--:--</div>
+        <div class="wx-date" data-wx="date"></div>
+        <div class="wx-bangla" data-wx="bangla"></div>
+        <div class="wx-sub" data-wx="dateEn"></div>
+      </div>
+    </div>
+    <div class="wx-grid" data-wx="grid"></div>
+    <div class="wx-hours" data-wx="hours" aria-label="পরের কয়েক ঘণ্টা"></div>
+    <div class="wx-foot">
+      <span data-wx="status">Open-Meteo থেকে তথ্য আনা হচ্ছে…</span>
+      <button type="button" class="wx-refresh" data-wx="refresh">↻ হালনাগাদ করুন</button>
+    </div>
+  </div>
+</div>
+<script src="js/weather.js"></script>
