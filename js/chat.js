@@ -15,10 +15,21 @@ async function send(text){
   const t=addMsg("","bot");t.innerHTML='<span class="typing"><i></i><i></i><i></i></span>';
   await new Promise(r=>setTimeout(r,350));
   let ans=engine?engine.answer(q):"ডেটা লোড হচ্ছে…";
-  const key=localStorage.getItem("duai-gemini-key");
-  if(key&&ans.startsWith("দুঃখিত")){
-    try{ans="✨ Gemini থেকে:\n"+await gemini(q,key);}
-    catch(e){ans+="\n\n(Gemini key দিয়ে উত্তর আনা যায়নি: "+e.message+")";}
+  if(ans.startsWith("দুঃখিত")){
+    // 1) owner's server proxy (one click, no key needed for students)
+    let done=false;
+    try{
+      const base=(localStorage.getItem("duai-server-url")||"").replace(/\/$/,"");
+      const r=await fetch(base+"/api/chat",{method:"POST",headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({q})});
+      if(r.ok){const j=await r.json();if(j.answer){ans="✨ DUAI AI থেকে:\n"+j.answer;done=true;}}
+    }catch(e){}
+    // 2) optional own Gemini key
+    const key=localStorage.getItem("duai-gemini-key");
+    if(!done&&key){
+      try{ans="✨ Gemini থেকে:\n"+await gemini(q,key);}
+      catch(e){ans+="\n\n(Gemini key দিয়ে উত্তর আনা যায়নি: "+e.message+")";}
+    }
   }
   t.innerHTML=linkify(ans);msgs.scrollTop=msgs.scrollHeight;speak(ans);
   /* live navigation button when a place is involved */
@@ -57,19 +68,22 @@ inp.addEventListener("input",()=>{
 document.addEventListener("click",e=>{if(!e.target.closest(".composer"))suggest.style.display="none";});
 /* key modal */
 const modal=$("#keyModal");
-$("#keyBtn").onclick=()=>{modal.classList.add("open");$("#keyInput").value=localStorage.getItem("duai-gemini-key")||"";};
+$("#keyBtn").onclick=()=>{modal.classList.add("open");$("#keyInput").value=localStorage.getItem("duai-gemini-key")||"";const su=$("#serverInput");if(su)su.value=localStorage.getItem("duai-server-url")||"";};
 $("#keyClose").onclick=()=>modal.classList.remove("open");
 modal.addEventListener("click",e=>{if(e.target===modal)modal.classList.remove("open");});
 $("#keySave").onclick=()=>{const v=$("#keyInput").value.trim();
-  if(v)localStorage.setItem("duai-gemini-key",v);modal.classList.remove("open");
-  addMsg(v?"✅ Gemini key সেভ হয়েছে (শুধু এই ব্রাউজারে)। ডেটাবেজে না থাকা প্রশ্নের উত্তর এখন Gemini দেবে।":"Key খালি, কিছু সেভ হয়নি।","bot");};
+  if(v)localStorage.setItem("duai-gemini-key",v);
+  const su=$("#serverInput");const sv=su?su.value.trim().replace(/\/$/,""):"";
+  if(sv)localStorage.setItem("duai-server-url",sv);else localStorage.removeItem("duai-server-url");
+  modal.classList.remove("open");
+  addMsg("✅ সেটিংস সেভ হয়েছে।"+(sv?" অ্যাপ এখন "+sv+" সার্ভারের AI ব্যবহার করবে, নিজের key লাগবে না।":v?" ডেটাবেজে না থাকা প্রশ্নের উত্তর Gemini দেবে।":" ওয়েবসাইটে থাকলে সার্ভারের AI নিজে থেকেই চেষ্টা করবে।"),"bot");};
 $("#keyClear").onclick=()=>{localStorage.removeItem("duai-gemini-key");$("#keyInput").value="";modal.classList.remove("open");addMsg("Gemini key মুছে ফেলা হয়েছে।","bot");};
 
 (async()=>{
   const D=await loadAll();DATA=D;engine=DUEngine.createEngine(D);const c=engine.counts;
   if($("#stats"))$("#stats").innerHTML=[[c.halls,"আবাসিক হল"],[c.departments,"বিভাগ"],[c.teachers,"শিক্ষক (ডেটাবেজে)"],[c.places,"ম্যাপের জায়গা"],[c.buses,"বাস রুট"],[c.notices,"নোটিশ"]]
     .map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");
-  const chips=["সর্বশেষ নোটিশ","জহুরুল হক হল","দর্শন বিভাগ","কার্জন হল কোথায়, রুট দেখাও","বৈশাখী বাসের রুট","রেজাল্ট কোথায় দেখব","সব হলের তালিকা","কয়টি বিভাগ আছে"];
+  const chips=["রেজিস্ট্রার ভবন কবে কবে খোলা থাকে?","লাইব্রেরি কখন খোলে?","সর্বশেষ নোটিশ","জহুরুল হক হল","দর্শন বিভাগ","ড. মুহম্মদ ইউনূস কোন বিভাগের প্রাক্তন শিক্ষার্থী?","কার্জন হল কোথায়, রুট দেখাও","বৈশাখী বাসের রুট"];
   $("#chips").innerHTML=chips.map(x=>`<button class="chip">${x}</button>`).join("");
   $$("#chips .chip").forEach(b=>b.onclick=()=>send(b.textContent));
   if($("#noticeStrip"))$("#noticeStrip").innerHTML=D.notices.slice(0,8).map(n=>`

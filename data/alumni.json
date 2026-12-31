@@ -1,0 +1,965 @@
+{
+ "updated": "2026-12-31",
+ "items": [
+  {
+   "name_en": "Muhammad Yunus",
+   "name_bn": "মুহম্মদ ইউনূস",
+   "category": "Economics / Nobel laureate",
+   "department": "Economics",
+   "achievement_bn": "ক্ষুদ্রঋণ ও গ্রামীণ ব্যাংকের জন্য ২০০৬ সালে নোবেল শান্তি পুরস্কার পান।",
+   "source": "https://en.wikipedia.org/wiki/Muhammad_Yunus"
+  },
+  {
+   "name_en": "Sheikh Mujibur Rahman",
+   "name_bn": "শেখ মুজিবুর রহমান",
+   "category": "Politics / State leadership",
+   "department": "Law",
+   "achievement_bn": "বাংলাদেশের জাতির পিতা ও প্রথম রাষ্ট্রপতি; ঢাকা বিশ্ববিদ্যালয়ে আইন পড়লেও স্নাতক সম্পন্ন করেননি।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Syed Nazrul Islam",
+   "name_bn": "সৈয়দ নজরুল ইসলাম",
+   "category": "Politics / State leadership",
+   "department": "History",
+   "achievement_bn": "মুক্তিযুদ্ধকালে মুজিবনগর সরকারের ভারপ্রাপ্ত রাষ্ট্রপতি ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/HIS"
+  },
+  {
+   "name_en": "Tajuddin Ahmad",
+   "name_bn": "তাজউদ্দীন আহমদ",
+   "category": "Politics / State leadership",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের প্রথম প্রধানমন্ত্রী ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Mohammad Mohammadullah",
+   "name_bn": "মোহাম্মদ মোহাম্মদউল্লাহ",
+   "category": "Politics / State leadership",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের তৃতীয় রাষ্ট্রপতি ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Khondaker Mostaq Ahmad",
+   "name_bn": "খন্দকার মোশতাক আহমেদ",
+   "category": "Politics / State leadership",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের পঞ্চম রাষ্ট্রপতি ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "A. F. M. Ahsanuddin Chowdhury",
+   "name_bn": "আ. ফ. ম. আহসানউদ্দিন চৌধুরী",
+   "category": "Politics / State leadership",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের নবম রাষ্ট্রপতি ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Hussain Muhammad Ershad",
+   "name_bn": "হুসেইন মুহম্মদ এরশাদ",
+   "category": "Politics / State leadership",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের দশম রাষ্ট্রপতি ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Abdur Rahman Biswas",
+   "name_bn": "আব্দুর রহমান বিশ্বাস",
+   "category": "Politics / State leadership",
+   "department": "History",
+   "achievement_bn": "বাংলাদেশের একাদশ রাষ্ট্রপতি ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/HIS"
+  },
+  {
+   "name_en": "Shahabuddin Ahmed",
+   "name_bn": "শাহাবুদ্দীন আহমেদ",
+   "category": "Law / State leadership",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের দ্বাদশ রাষ্ট্রপতি ও প্রধান বিচারপতি ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "A. Q. M. Badruddoza Chowdhury",
+   "name_bn": "আ. ক. ম. বদরুদ্দোজা চৌধুরী",
+   "category": "Politics / State leadership",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের ত্রয়োদশ রাষ্ট্রপতি ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Iajuddin Ahmed",
+   "name_bn": "ইয়াজউদ্দিন আহম্মেদ",
+   "category": "Politics / State leadership",
+   "department": "Geology",
+   "achievement_bn": "বাংলাদেশের চতুর্দশ রাষ্ট্রপতি ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/glg"
+  },
+  {
+   "name_en": "Zillur Rahman",
+   "name_bn": "জিল্লুর রহমান",
+   "category": "Politics / State leadership",
+   "department": "History",
+   "achievement_bn": "বাংলাদেশের পঞ্চদশ রাষ্ট্রপতি ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/HIS"
+  },
+  {
+   "name_en": "Mohammad Abdul Hamid",
+   "name_bn": "মোহাম্মদ আবদুল হামিদ",
+   "category": "Politics / State leadership",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের ষোড়শ রাষ্ট্রপতি ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Ataur Rahman Khan",
+   "name_bn": "আতাউর রহমান খান",
+   "category": "Politics / State leadership",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের প্রধানমন্ত্রী ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Moudud Ahmed",
+   "name_bn": "মওদুদ আহমেদ",
+   "category": "Politics / State leadership",
+   "department": "Political Science",
+   "achievement_bn": "বাংলাদেশের উপ-রাষ্ট্রপতি ও প্রধানমন্ত্রী ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/PSC"
+  },
+  {
+   "name_en": "Kazi Zafar Ahmed",
+   "name_bn": "কাজী জাফর আহমেদ",
+   "category": "Politics / State leadership",
+   "department": "History",
+   "achievement_bn": "বাংলাদেশের প্রধানমন্ত্রী ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/HIS"
+  },
+  {
+   "name_en": "Sheikh Hasina",
+   "name_bn": "শেখ হাসিনা",
+   "category": "Politics / State leadership",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের প্রধানমন্ত্রী ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Fakhruddin Ahmed",
+   "name_bn": "ফখরুদ্দীন আহমদ",
+   "category": "Public service / State leadership",
+   "department": "",
+   "achievement_bn": "তত্ত্বাবধায়ক সরকারের প্রধান উপদেষ্টা ও বাংলাদেশ ব্যাংকের গভর্নর ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Muhammad Habibur Rahman",
+   "name_bn": "মুহাম্মদ হাবিবুর রহমান",
+   "category": "Law / State leadership",
+   "department": "History",
+   "achievement_bn": "প্রধান বিচারপতি ও তত্ত্বাবধায়ক সরকারের প্রধান উপদেষ্টা ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/HIS"
+  },
+  {
+   "name_en": "Latifur Rahman",
+   "name_bn": "লতিফুর রহমান",
+   "category": "Law / State leadership",
+   "department": "",
+   "achievement_bn": "প্রধান বিচারপতি ও তত্ত্বাবধায়ক সরকারের প্রধান উপদেষ্টা ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Abul Maal Abdul Muhith",
+   "name_bn": "আবুল মাল আবদুল মুহিত",
+   "category": "Politics / Economics",
+   "department": "English",
+   "achievement_bn": "বাংলাদেশের অর্থমন্ত্রী ছিলেন।",
+   "source": "https://www.du.ac.bd/index.php/body/NotableAlumni/ENG"
+  },
+  {
+   "name_en": "Matia Chowdhury",
+   "name_bn": "মতিয়া চৌধুরী",
+   "category": "Politics",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের কৃষিমন্ত্রী ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Tofail Ahmed",
+   "name_bn": "তোফায়েল আহমেদ",
+   "category": "Politics",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের বাণিজ্যমন্ত্রী ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Nurul Islam Nahid",
+   "name_bn": "নুরুল ইসলাম নাহিদ",
+   "category": "Politics / Education",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের শিক্ষামন্ত্রী ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Saifur Rahman",
+   "name_bn": "সাইফুর রহমান",
+   "category": "Politics / Economics",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের অর্থমন্ত্রী ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Shah A M S Kibria",
+   "name_bn": "শাহ এ এম এস কিবরিয়া",
+   "category": "Politics / Economics",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের অর্থমন্ত্রী ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Jahanara Imam",
+   "name_bn": "জাহানারা ইমাম",
+   "category": "Activism / Literature",
+   "department": "",
+   "achievement_bn": "শহীদ জননী হিসেবে পরিচিত লেখক ও রাজনৈতিক কর্মী ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Leela Roy",
+   "name_bn": "লীলা রায়",
+   "category": "Politics / Activism",
+   "department": "English",
+   "achievement_bn": "ঢাকা বিশ্ববিদ্যালয়ের প্রথম নারী স্নাতক হিসেবে পরিচিত রাজনীতিক ও সংস্কারক ছিলেন।",
+   "source": "https://www.du.ac.bd/index.php/body/NotableAlumni/ENG"
+  },
+  {
+   "name_en": "Satyendra Nath Bose",
+   "name_bn": "সত্যেন্দ্রনাথ বসু",
+   "category": "Science / Physics",
+   "department": "Physics",
+   "achievement_bn": "বোস-আইনস্টাইন পরিসংখ্যানের ভিত্তি দেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/PHY"
+  },
+  {
+   "name_en": "Qazi Motahar Hossain",
+   "name_bn": "কাজী মোতাহার হোসেন",
+   "category": "Science / Statistics",
+   "department": "Physics",
+   "achievement_bn": "‘হোসেনস চেইন রুল’-এর জন্য পরিচিত বিজ্ঞানী ও পরিসংখ্যানবিদ ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/PHY"
+  },
+  {
+   "name_en": "M Innas Ali",
+   "name_bn": "এম ইন্নাস আলী",
+   "category": "Science / Physics",
+   "department": "Physics",
+   "achievement_bn": "পরমাণু পদার্থবিদ ও বাংলাদেশ পরমাণু শক্তি কমিশনের প্রতিষ্ঠাতা ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/PHY"
+  },
+  {
+   "name_en": "M. A. Wazed Miah",
+   "name_bn": "এম. এ. ওয়াজেদ মিয়া",
+   "category": "Science / Physics",
+   "department": "Physics",
+   "achievement_bn": "বাংলাদেশি পদার্থবিদ ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/PHY"
+  },
+  {
+   "name_en": "Khondkar Siddique-e-Rabbani",
+   "name_bn": "খন্দকার সিদ্দিক-ই-রব্বানী",
+   "category": "Science / Physics",
+   "department": "Physics",
+   "achievement_bn": "ফোকাসড ইম্পিড্যান্স মেজারমেন্ট পদ্ধতির জন্য পরিচিত বায়োমেডিক্যাল পদার্থবিদ।",
+   "source": "https://du.ac.bd/body/NotableAlumni/PHY"
+  },
+  {
+   "name_en": "Muhammed Zafar Iqbal",
+   "name_bn": "মুহম্মদ জাফর ইকবাল",
+   "category": "Science / Literature",
+   "department": "Physics",
+   "achievement_bn": "পদার্থবিদ, শিক্ষাবিদ ও জনপ্রিয় বিজ্ঞানকল্পকাহিনি লেখক।",
+   "source": "https://du.ac.bd/body/NotableAlumni/PHY"
+  },
+  {
+   "name_en": "Principal Abul Kashem",
+   "name_bn": "অধ্যক্ষ আবুল কাশেম",
+   "category": "Education / Language Movement",
+   "department": "Physics",
+   "achievement_bn": "ভাষা আন্দোলনের পথিকৃৎ ও শিক্ষাবিদ ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/PHY"
+  },
+  {
+   "name_en": "Abul Hussam",
+   "name_bn": "আবুল হুসাম",
+   "category": "Science / Chemistry",
+   "department": "Chemistry",
+   "achievement_bn": "আর্সেনিক দূরীকরণের সোনো ফিল্টারের উদ্ভাবক।",
+   "source": "https://du.ac.bd/body/NotableAlumni/chm"
+  },
+  {
+   "name_en": "Humayun Ahmed",
+   "name_bn": "হুমায়ূন আহমেদ",
+   "category": "Literature / Film",
+   "department": "Chemistry",
+   "achievement_bn": "জনপ্রিয় ঔপন্যাসিক, নাট্যকার ও চলচ্চিত্রকার ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/chm"
+  },
+  {
+   "name_en": "Fazlul Halim Chowdhury",
+   "name_bn": "ফজলুল হালিম চৌধুরী",
+   "category": "Science / Chemistry",
+   "department": "Chemistry",
+   "achievement_bn": "রসায়নবিদ ও ঢাকা বিশ্ববিদ্যালয়ের সাবেক উপাচার্য ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/chm"
+  },
+  {
+   "name_en": "Mokarram Hussain Khundkar",
+   "name_bn": "মোকাররম হোসেন খন্দকার",
+   "category": "Science / Chemistry",
+   "department": "Chemistry",
+   "achievement_bn": "বিজ্ঞানী ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/chm"
+  },
+  {
+   "name_en": "Mofizuddin Ahmed",
+   "name_bn": "মফিজউদ্দীন আহমেদ",
+   "category": "Science / Chemistry",
+   "department": "Chemistry",
+   "achievement_bn": "বিজ্ঞানী ও শিক্ষাবিদ ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/chm"
+  },
+  {
+   "name_en": "M. Osman Ghani",
+   "name_bn": "এম. ওসমান গণি",
+   "category": "Science / Chemistry",
+   "department": "Chemistry",
+   "achievement_bn": "বিজ্ঞানী, শিক্ষাবিদ ও ঢাকা বিশ্ববিদ্যালয়ের সাবেক উপাচার্য ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/chm"
+  },
+  {
+   "name_en": "Kamaluddin Ahmad",
+   "name_bn": "কামালউদ্দীন আহমেদ",
+   "category": "Science / Chemistry",
+   "department": "Chemistry",
+   "achievement_bn": "বিজ্ঞানী ও শিক্ষাবিদ ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/chm"
+  },
+  {
+   "name_en": "Fazlur Rahman Khan",
+   "name_bn": "ফজলুর রহমান খান",
+   "category": "Engineering / Architecture",
+   "department": "",
+   "achievement_bn": "আধুনিক আকাশচুম্বী ভবনের কাঠামোগত নকশায় অগ্রণী প্রকৌশলী ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Abdullah-Al-Muti Sharfuddin",
+   "name_bn": "আবদুল্লাহ আল-মুতী শরফুদ্দিন",
+   "category": "Science writing",
+   "department": "",
+   "achievement_bn": "বিজ্ঞানী ও বিজ্ঞান লেখক ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Zeba Islam Seraj",
+   "name_bn": "জেবা ইসলাম সেরাজ",
+   "category": "Science / Biotechnology",
+   "department": "",
+   "achievement_bn": "উপকূলীয় এলাকার জন্য লবণসহিষ্ণু ধানের জাত নিয়ে গবেষণার জন্য পরিচিত।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Sultana N. Nahar",
+   "name_bn": "সুলতানা এন. নাহার",
+   "category": "Science / Physics",
+   "department": "",
+   "achievement_bn": "পদার্থবিদ ও জ্যোতির্বিদ।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Mohammad Ataul Karim",
+   "name_bn": "মোহাম্মদ আতাউল করিম",
+   "category": "Science / Engineering",
+   "department": "",
+   "achievement_bn": "আইইইই ফেলো পদার্থবিদ ও শিক্ষা প্রশাসক।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "M. Shamsher Ali",
+   "name_bn": "এম. শমশের আলী",
+   "category": "Science / Physics",
+   "department": "",
+   "achievement_bn": "পরমাণু বিজ্ঞানী ও শিক্ষাবিদ ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Atiur Rahman",
+   "name_bn": "আতিউর রহমান",
+   "category": "Economics",
+   "department": "",
+   "achievement_bn": "অর্থনীতিবিদ ও বাংলাদেশ ব্যাংকের সাবেক গভর্নর।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Nurul Islam",
+   "name_bn": "নুরুল ইসলাম",
+   "category": "Economics",
+   "department": "",
+   "achievement_bn": "অর্থনীতিবিদ ও পরিকল্পনা কমিশনের সাবেক উপ-চেয়ারম্যান ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Qazi Kholiquzzaman Ahmad",
+   "name_bn": "কাজী খলীকুজ্জামান আহমদ",
+   "category": "Economics",
+   "department": "",
+   "achievement_bn": "উন্নয়ন অর্থনীতিবিদ ও পল্লী কর্ম-সহায়ক ফাউন্ডেশনের সাবেক চেয়ারম্যান।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Hossain Zillur Rahman",
+   "name_bn": "হোসেন জিল্লুর রহমান",
+   "category": "Economics",
+   "department": "",
+   "achievement_bn": "অর্থনীতিবিদ ও তত্ত্বাবধায়ক সরকারের সাবেক উপদেষ্টা।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Iftekharuzzaman",
+   "name_bn": "ইফতেখারুজ্জামান",
+   "category": "Economics / Governance",
+   "department": "",
+   "achievement_bn": "অর্থনীতিবিদ ও ট্রান্সপারেন্সি ইন্টারন্যাশনাল বাংলাদেশের নির্বাহী পরিচালক।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Anisur Rahman",
+   "name_bn": "আনিসুর রহমান",
+   "category": "Economics",
+   "department": "",
+   "achievement_bn": "অংশগ্রহণমূলক উন্নয়ন নিয়ে কাজের জন্য পরিচিত অর্থনীতিবিদ ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Rounaq Jahan",
+   "name_bn": "রওনক জাহান",
+   "category": "Political science",
+   "department": "Political Science",
+   "achievement_bn": "রাষ্ট্রবিজ্ঞানী ও ঢাকা বিশ্ববিদ্যালয়ের সাবেক অধ্যাপক।",
+   "source": "https://du.ac.bd/body/NotableAlumni/PSC"
+  },
+  {
+   "name_en": "Ali Riaz",
+   "name_bn": "আলী রিয়াজ",
+   "category": "Political science / Journalism",
+   "department": "Mass Communication and Journalism",
+   "achievement_bn": "গণতন্ত্র, নির্বাচন ও দক্ষিণ এশিয়ার রাজনীতি নিয়ে কাজ করা রাষ্ট্রবিজ্ঞানী।",
+   "source": "https://du.ac.bd/body/NotableAlumni/MCJ"
+  },
+  {
+   "name_en": "Asif Nazrul",
+   "name_bn": "আসিফ নজরুল",
+   "category": "Law / Academia",
+   "department": "Law",
+   "achievement_bn": "আইনের অধ্যাপক ও রাজনৈতিক ভাষ্যকার।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Serajul Islam Choudhury",
+   "name_bn": "সিরাজুল ইসলাম চৌধুরী",
+   "category": "Literature / Academia",
+   "department": "",
+   "achievement_bn": "সাহিত্য সমালোচক, লেখক ও অধ্যাপক এমেরিটাস।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Anisuzzaman",
+   "name_bn": "আনিসুজ্জামান",
+   "category": "Literature / Academia",
+   "department": "Bangla",
+   "achievement_bn": "অধ্যাপক ও জাতীয় অধ্যাপক ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Muhammad Shahidullah",
+   "name_bn": "মুহম্মদ শহীদুল্লাহ",
+   "category": "Linguistics / Education",
+   "department": "Bangla",
+   "achievement_bn": "ভাষাবিদ, শিক্ষাবিদ ও লেখক ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Ahmed Sharif",
+   "name_bn": "আহমদ শরীফ",
+   "category": "Literature / Academia",
+   "department": "Bangla",
+   "achievement_bn": "শিক্ষাবিদ ও প্রাবন্ধিক ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Humayun Azad",
+   "name_bn": "হুমায়ুন আজাদ",
+   "category": "Literature / Academia",
+   "department": "Bangla",
+   "achievement_bn": "কবি, ঔপন্যাসিক, প্রাবন্ধিক ও অধ্যাপক ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Sardar Fazlul Karim",
+   "name_bn": "সরদার ফজলুল করিম",
+   "category": "Philosophy / Academia",
+   "department": "Political Science",
+   "achievement_bn": "দার্শনিক, শিক্ষাবিদ ও প্রাবন্ধিক ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/PSC"
+  },
+  {
+   "name_en": "Abdur Razzaq",
+   "name_bn": "আব্দুর রাজ্জাক",
+   "category": "Education / Academia",
+   "department": "",
+   "achievement_bn": "শিক্ষাবিদ ও জাতীয় অধ্যাপক ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Govinda Chandra Dev",
+   "name_bn": "গোবিন্দ চন্দ্র দেব",
+   "category": "Philosophy / Academia",
+   "department": "",
+   "achievement_bn": "ঢাকা বিশ্ববিদ্যালয়ের দর্শনের অধ্যাপক ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "R. C. Majumdar",
+   "name_bn": "রমেশচন্দ্র মজুমদার",
+   "category": "History / Academia",
+   "department": "History",
+   "achievement_bn": "ইতিহাসবিদ ও ঢাকা বিশ্ববিদ্যালয়ের উপাচার্য ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/HIS"
+  },
+  {
+   "name_en": "Muntassir Mamoon",
+   "name_bn": "মুনতাসীর মামুন",
+   "category": "History / Academia",
+   "department": "",
+   "achievement_bn": "ইতিহাসবিদ, লেখক ও অধ্যাপক।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Sirajul Islam",
+   "name_bn": "সিরাজুল ইসলাম",
+   "category": "History / Academia",
+   "department": "",
+   "achievement_bn": "ইতিহাসবিদ ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Shamsur Rahman",
+   "name_bn": "শামসুর রাহমান",
+   "category": "Literature / Poetry",
+   "department": "",
+   "achievement_bn": "বাংলা ভাষার প্রধান কবিদের একজন ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Jasimuddin",
+   "name_bn": "জসীমউদ্দীন",
+   "category": "Literature / Poetry",
+   "department": "",
+   "achievement_bn": "পল্লীকবি হিসেবে পরিচিত কবি ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Buddhadeb Bosu",
+   "name_bn": "বুদ্ধদেব বসু",
+   "category": "Literature / Poetry",
+   "department": "",
+   "achievement_bn": "বিংশ শতাব্দীর কবি ও ঔপন্যাসিক ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Helal Hafiz",
+   "name_bn": "হেলাল হাফিজ",
+   "category": "Literature / Poetry",
+   "department": "",
+   "achievement_bn": "কবি ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Rafiq Azad",
+   "name_bn": "রফিক আজাদ",
+   "category": "Literature / Poetry",
+   "department": "",
+   "achievement_bn": "কবি ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Rudra Mohammad Shahidullah",
+   "name_bn": "রুদ্র মুহম্মদ শহিদুল্লাহ",
+   "category": "Literature / Poetry",
+   "department": "",
+   "achievement_bn": "কবি ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Syed Ali Ahsan",
+   "name_bn": "সৈয়দ আলী আহসান",
+   "category": "Literature / Poetry",
+   "department": "",
+   "achievement_bn": "কবি ও লেখক ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Akhteruzzaman Elias",
+   "name_bn": "আখতারুজ্জামান ইলিয়াস",
+   "category": "Literature / Fiction",
+   "department": "",
+   "achievement_bn": "ঔপন্যাসিক ও ছোটগল্পকার ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Zahir Raihan",
+   "name_bn": "জহির রায়হান",
+   "category": "Literature / Film",
+   "department": "",
+   "achievement_bn": "চলচ্চিত্রকার, ঔপন্যাসিক ও ছোটগল্পকার ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Shahidullah Kaiser",
+   "name_bn": "শহীদুল্লা কায়সার",
+   "category": "Literature / Fiction",
+   "department": "",
+   "achievement_bn": "ঔপন্যাসিক ও ঢাকা বিশ্ববিদ্যালয়ের অধ্যাপক ছিলেন; ১৯৭১ সালে শহীদ হন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Ahmed Sofa",
+   "name_bn": "আহমদ ছফা",
+   "category": "Literature",
+   "department": "",
+   "achievement_bn": "কবি, ঔপন্যাসিক, লেখক ও চিন্তাবিদ ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Abdullah Abu Sayeed",
+   "name_bn": "আবদুল্লাহ আবু সায়ীদ",
+   "category": "Literature / Activism",
+   "department": "",
+   "achievement_bn": "লেখক, উপস্থাপক ও বিশ্বসাহিত্য কেন্দ্রের সংগঠক।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Munier Choudhury",
+   "name_bn": "মুনীর চৌধুরী",
+   "category": "Literature / Theatre",
+   "department": "English",
+   "achievement_bn": "শিক্ষাবিদ, নাট্যকার ও সাহিত্য সমালোচক ছিলেন; ১৯৭১ সালে শহীদ হন।",
+   "source": "https://www.du.ac.bd/index.php/body/NotableAlumni/ENG"
+  },
+  {
+   "name_en": "Nurul Momen",
+   "name_bn": "নুরুল মোমেন",
+   "category": "Theatre / Literature",
+   "department": "",
+   "achievement_bn": "নাট্যকার, নির্দেশক ও লেখক ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Selim Al Deen",
+   "name_bn": "সেলিম আল দীন",
+   "category": "Theatre / Literature",
+   "department": "",
+   "achievement_bn": "নাট্যকার ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Mamunur Rashid",
+   "name_bn": "মামুনুর রশীদ",
+   "category": "Theatre",
+   "department": "",
+   "achievement_bn": "নাট্যকার, অভিনেতা ও থিয়েটার ব্যক্তিত্ব।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Zainul Abedin",
+   "name_bn": "জয়নুল আবেদিন",
+   "category": "Visual arts",
+   "department": "",
+   "achievement_bn": "শিল্পাচার্য হিসেবে পরিচিত চিত্রশিল্পী ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Qayyum Chowdhury",
+   "name_bn": "কাইয়ুম চৌধুরী",
+   "category": "Visual arts",
+   "department": "",
+   "achievement_bn": "চিত্রশিল্পী ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Rafiqun Nabi",
+   "name_bn": "রফিকুন নবী",
+   "category": "Visual arts",
+   "department": "",
+   "achievement_bn": "শিল্পী ও কার্টুনিস্ট।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Murtaja Baseer",
+   "name_bn": "মুর্তজা বশীর",
+   "category": "Visual arts",
+   "department": "",
+   "achievement_bn": "চিত্রশিল্পী ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Aly Zaker",
+   "name_bn": "আলী যাকের",
+   "category": "Performing arts",
+   "department": "",
+   "achievement_bn": "অভিনেতা, নির্দেশক ও মুক্তিযোদ্ধা ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Ferdousi Mazumder",
+   "name_bn": "ফেরদৌসী মজুমদার",
+   "category": "Performing arts",
+   "department": "",
+   "achievement_bn": "অভিনেত্রী।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Suborna Mustafa",
+   "name_bn": "সুবর্ণা মুস্তাফা",
+   "category": "Performing arts",
+   "department": "",
+   "achievement_bn": "টেলিভিশন ও চলচ্চিত্র অভিনেত্রী।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Chanchal Chowdhury",
+   "name_bn": "চঞ্চল চৌধুরী",
+   "category": "Performing arts",
+   "department": "",
+   "achievement_bn": "অভিনেতা।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Tareque Masud",
+   "name_bn": "তারেক মাসুদ",
+   "category": "Film",
+   "department": "",
+   "achievement_bn": "স্বাধীন চলচ্চিত্র পরিচালক, প্রযোজক ও গীতিকার ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Tanvir Mokammel",
+   "name_bn": "তানভীর মোকাম্মেল",
+   "category": "Film",
+   "department": "",
+   "achievement_bn": "চলচ্চিত্রকার ও লেখক।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Sabina Yasmin",
+   "name_bn": "সাবিনা ইয়াসমিন",
+   "category": "Music",
+   "department": "",
+   "achievement_bn": "সঙ্গীতশিল্পী।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Rezwana Chowdhury Banya",
+   "name_bn": "রেজওয়ানা চৌধুরী বন্যা",
+   "category": "Music",
+   "department": "",
+   "achievement_bn": "রবীন্দ্রসঙ্গীত শিল্পী।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Sanjida Khatun",
+   "name_bn": "সন্‌জীদা খাতুন",
+   "category": "Music / Academia",
+   "department": "",
+   "achievement_bn": "সঙ্গীতশিল্পী, শিক্ষাবিদ ও ছায়ানটের নেতা ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Waheedul Haq",
+   "name_bn": "ওয়াহিদুল হক",
+   "category": "Music / Journalism",
+   "department": "",
+   "achievement_bn": "সাংবাদিক, লেখক, সঙ্গীতবিদ ও ছায়ানটের প্রতিষ্ঠাতা ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Mahfuz Anam",
+   "name_bn": "মাহফুজ আনাম",
+   "category": "Journalism",
+   "department": "",
+   "achievement_bn": "দ্য ডেইলি স্টারের সম্পাদক।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Matiur Rahman",
+   "name_bn": "মতিউর রহমান",
+   "category": "Journalism",
+   "department": "",
+   "achievement_bn": "দৈনিক প্রথম আলোর সম্পাদক।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Shykh Seraj",
+   "name_bn": "শাইখ সিরাজ",
+   "category": "Journalism / Media",
+   "department": "",
+   "achievement_bn": "চ্যানেল আইয়ের বার্তা পরিচালক ও কৃষি সাংবাদিক।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Altaf Husain",
+   "name_bn": "আলতাফ হোসেন",
+   "category": "Journalism",
+   "department": "",
+   "achievement_bn": "ডন পত্রিকার প্রতিষ্ঠাতা সম্পাদক ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Justice Mustafa Kamal",
+   "name_bn": "বিচারপতি মোস্তফা কামাল",
+   "category": "Law / Judiciary",
+   "department": "Political Science",
+   "achievement_bn": "বাংলাদেশের প্রধান বিচারপতি ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/PSC"
+  },
+  {
+   "name_en": "Syed Refaat Ahmed",
+   "name_bn": "সৈয়দ রেফাত আহমেদ",
+   "category": "Law / Judiciary",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের প্রধান বিচারপতি ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Sultana Kamal",
+   "name_bn": "সুলতানা কামাল",
+   "category": "Law / Human rights",
+   "department": "",
+   "achievement_bn": "আইনজীবী ও মানবাধিকার কর্মী।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Syeda Rizwana Hasan",
+   "name_bn": "সৈয়দা রিজওয়ানা হাসান",
+   "category": "Law / Environment",
+   "department": "",
+   "achievement_bn": "আইনজীবী ও পরিবেশ কর্মী।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Adilur Rahman Khan",
+   "name_bn": "আদিলুর রহমান খান",
+   "category": "Law / Human rights",
+   "department": "",
+   "achievement_bn": "মানবাধিকার আইনজীবী ও অধিকারের সম্পাদক।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Mahbubey Alam",
+   "name_bn": "মাহবুবে আলম",
+   "category": "Law",
+   "department": "Political Science",
+   "achievement_bn": "বাংলাদেশের অ্যাটর্নি জেনারেল ছিলেন।",
+   "source": "https://du.ac.bd/body/NotableAlumni/PSC"
+  },
+  {
+   "name_en": "Samson H. Chowdhury",
+   "name_bn": "স্যামসন এইচ. চৌধুরী",
+   "category": "Business",
+   "department": "",
+   "achievement_bn": "স্কয়ার গ্রুপের প্রতিষ্ঠাতা উদ্যোক্তা ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Syed Manzur Elahi",
+   "name_bn": "সৈয়দ মঞ্জুর এলাহী",
+   "category": "Business",
+   "department": "",
+   "achievement_bn": "অ্যাপেক্স গ্রুপের চেয়ারম্যান ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Mustafa Jabbar",
+   "name_bn": "মোস্তাফা জব্বার",
+   "category": "Business / Technology",
+   "department": "",
+   "achievement_bn": "তথ্যপ্রযুক্তি উদ্যোক্তা ও সাবেক মন্ত্রী।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Muhammad Aziz Khan",
+   "name_bn": "মুহাম্মদ আজিজ খান",
+   "category": "Business",
+   "department": "",
+   "achievement_bn": "সামিট গ্রুপের প্রতিষ্ঠাতা।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Ziaur Rahman",
+   "name_bn": "জিয়াউর রহমান",
+   "category": "Sports / Chess",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের দ্বিতীয় দাবা গ্র্যান্ডমাস্টার।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Athar Ali Khan",
+   "name_bn": "আতহার আলী খান",
+   "category": "Sports / Cricket",
+   "department": "",
+   "achievement_bn": "সাবেক আন্তর্জাতিক ক্রিকেটার ও ধারাভাষ্যকার।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Shahriar Nafees",
+   "name_bn": "শাহরিয়ার নাফীস",
+   "category": "Sports / Cricket",
+   "department": "",
+   "achievement_bn": "সাবেক আন্তর্জাতিক ক্রিকেটার।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Sheikh Kamal",
+   "name_bn": "শেখ কামাল",
+   "category": "Sports / Culture",
+   "department": "",
+   "achievement_bn": "ঢাকা আবাহনীর প্রতিষ্ঠাতা ও সাংস্কৃতিক সংগঠক ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Abul Fateh",
+   "name_bn": "আবুল ফতেহ",
+   "category": "Diplomacy / Public service",
+   "department": "",
+   "achievement_bn": "বাংলাদেশের প্রথম পররাষ্ট্র সচিব ছিলেন।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Salehuddin Ahmed",
+   "name_bn": "সালেহউদ্দিন আহমেদ",
+   "category": "Economics / Public service",
+   "department": "",
+   "achievement_bn": "বাংলাদেশ ব্যাংকের সাবেক গভর্নর।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  },
+  {
+   "name_en": "Ahsan H. Mansur",
+   "name_bn": "আহসান এইচ. মনসুর",
+   "category": "Economics / Public service",
+   "department": "",
+   "achievement_bn": "বাংলাদেশ ব্যাংকের গভর্নর।",
+   "source": "https://en.wikipedia.org/wiki/List_of_University_of_Dhaka_people"
+  }
+ ]
+}

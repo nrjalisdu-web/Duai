@@ -74,3 +74,28 @@ du.ac.bd থেকে সরাসরি লাইভ ফেচ ব্রাউ�
 
 ## UI redesign (31 Dec 2026)
 Clean chat-first home: minimal top bar (DUAI + ⋮), bottom small icon nav (Chat/Map/Notice/Common/Menu), ⋮ sheet with all 14 sections, info/weather/notices moved to discover.html, big rounded chat input with ⋮ for TTS/voice/model/API key/settings. Theme from official DU logo colours: deep navy (#201070 family) + gold.
+
+## FAQ, Alumni & Direct AI (31 Dec 2026)
+
+- **FAQ database** (`data/faq.json`, 155 Q&A): office hours (Registrar building etc.
+  Sun–Thu 9am–5pm from 1 Dec 2026, Fri–Sat off), library, medical centre (24/7),
+  banks (transactions 10am–4pm), how-to, exam/result, admission, hall, transport,
+  lost & found, clubs, food, prayer, photocopy. Answers instantly in chat with source.
+  Service-specific hours are only stated where officially published; otherwise the
+  general DU office schedule is labelled as such. Research notes: `research-hours.md`.
+- **Alumni** (`data/alumni.json`, 120 people): searchable in chat by name and on
+  `news.html` with a search box. Department filled only where verified (37/120).
+- **Direct AI for every student (no own key):** `api/chat.js` is a Vercel serverless
+  proxy. The owner's Gemini key lives ONLY in the Vercel environment variable
+  `GEMINI_API_KEY` — never in code, zip, GitHub or APK. Unknown questions are sent
+  to `/api/chat` automatically; per-IP rate limit + length cap included. If the env
+  key is missing/quota ends, chat falls back to the local database message.
+  Android app: enter the DUAI website URL once in chat ⋮ → Settings, app then uses
+  the same proxy. Optional own-key mode remains.
+
+### মালিকের জন্য সেটআপ (একবারই)
+1. https://aistudio.google.com/apikey থেকে ফ্রি Gemini API key নিন।
+2. Vercel প্রজেক্টে যান: **Settings → Environment Variables** → নাম `GEMINI_API_KEY`, মান key-টা → Save।
+3. **Redeploy** করুন। ব্যস — এখন ওয়েবসাইটে যেকোনো শিক্ষার্থী key ছাড়াই AI উত্তর পাবে।
+4. অ্যাপ ব্যবহারকারীরা চ্যাটের ⋮ মেনু → সেটিংসে ওয়েবসাইটের লিংকটা একবার বসাবেন।
+5. **কখনোই key কোডে, GitHub-এ বা APK-তে বসাবেন না।** ফ্রি টিয়ারের সীমা শেষ হলে AI উত্তর সাময়িক বন্ধ হয়ে ডেটাবেজের উত্তরে ফিরে যাবে; বিলিং চালু না করলে টাকা কাটবে না।

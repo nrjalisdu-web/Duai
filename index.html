@@ -36,8 +36,10 @@
 
 
 <div class="modal" id="keyModal"><div class="modal-box"><h3>⚙️ Gemini API key (ঐচ্ছিক)</h3>
-<p class="muted">ডিফল্ট চ্যাট আমাদের DU ডেটাবেজ থেকে উত্তর দেয়, key ছাড়াই চলে। নিজের Gemini API key যোগ করলে খোলা প্রশ্নের উত্তর Gemini থেকে আসবে। Key শুধু আপনার ব্রাউজারেই (localStorage) থাকে, কোথাও পাঠানো হয় না — সরাসরি Google-এর API-তে যায়।</p>
-<input id="keyInput" type="password" placeholder="AIza…">
+<p class="muted">ডিফল্ট চ্যাট আমাদের DU ডেটাবেজ থেকে সঙ্গে সঙ্গে উত্তর দেয়। ডেটাবেজে না থাকা প্রশ্নের উত্তর সার্ভারের AI (মালিকের Gemini key, Vercel-এ সেট করা) নিজে থেকেই আনার চেষ্টা করে — শিক্ষার্থীর কোনো key লাগে না। চাইলে নিজের Gemini API key-ও যোগ করা যায়। Key শুধু আপনার ব্রাউজারেই (localStorage) থাকে, কোথাও পাঠানো হয় না — সরাসরি Google-এর API-তে যায়।</p>
+<input id="keyInput" type="password" placeholder="AIza… (ঐচ্ছিক, নিজের key)">
+<p class="muted">📱 <b>অ্যাপ ব্যবহারকারীদের জন্য:</b> DUAI ওয়েবসাইটের লিংক (Vercel) এখানে একবার বসালেই অ্যাপ সার্ভারের AI দিয়ে সব প্রশ্নের উত্তর দেবে, নিজের key লাগবে না। ওয়েবসাইটে থাকলে এটা খালি রাখুন।</p>
+<input id="serverInput" type="url" placeholder="https://your-duai.vercel.app">
 <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="keySave">সেভ করুন</button>
 <button class="btn ghost" id="keyClear">মুছে ফেলুন</button><button class="btn ghost" id="keyClose">বন্ধ</button></div>
 <p class="muted">Key পেতে: <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a></p></div></div>

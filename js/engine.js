@@ -32,7 +32,8 @@
     const faculties = D.faculties || [], halls = D.halls || [], teachers = D.teachers || [],
       places = D.places || [], buses = D.buses || [], notices = D.notices || [],
       links = D.links || [], institutes = D.institutes || [], guides = D.guides || [],
-      news = (D.news && D.news.items) || [], archive = D.archive || {}, reviews = D.reviews || {};
+      news = (D.news && D.news.items) || [], archive = D.archive || {}, reviews = D.reviews || {},
+      faq = (D.faq && D.faq.items) || D.faq || [], alumni = (D.alumni && D.alumni.items) || D.alumni || [];
     const departments = [];
     faculties.forEach(f => (f.departments || []).forEach(d => departments.push({ ...d, faculty: f.name_en, faculty_bn: f.name_bn })));
 
@@ -83,13 +84,34 @@
       return `📢 ${n.title}\nতারিখ: ${n.date || "—"} | বিভাগ: ${n.category || "সাধারণ"}${n.summary ? "\n" + n.summary : ""}\nঅফিসিয়াল লিংক: ${n.url}`;
     }
 
+    function alumniText(a){return `🎓 ${a.name_bn||a.name_en} (${a.name_en})\nক্ষেত্র: ${a.category||""}${a.department?`\nবিভাগ: ${a.department}`:""}\n${a.achievement_bn||""}${a.source?`\nসূত্র: ${a.source}`:""}`;}
+    function faqAnswer(q){
+      const hits=best(q,faq,f=>`${f.q_bn} ${f.q_en||""} ${(f.keywords||[]).join(" ")}`,26);
+      if(!hits.length)return null;
+      const f=hits[0].it;
+      return `❓ ${f.q_bn}\n${f.a_bn}${f.source?`\nসূত্র: ${f.source}`:""}`;
+    }
     function answer(raw) {
       const q = String(raw || "").trim();
       if (!q) return "কিছু লিখুন, আমি সাহায্য করছি।";
       if (has(q, ["আসসালামু", "হ্যালো", "hello", "hi", "হাই"]) && q.length < 30)
         return "আসসালামু আলাইকুম! আমি ঢাকা বিশ্ববিদ্যালয়ের AI সহকারী। হল, বিভাগ, শিক্ষক, বাস, নোটিশ, রেজাল্ট বা কোনো ভবনের রুট — যেকোনো কিছু জিজ্ঞেস করুন।";
       if (has(q, ["সাহায্য", "help", "কী করতে পারো", "কি করতে পারো", "কী পারো"]))
-        return "আমি যা পারি:\n• হলের তথ্য — যেমন: জহুরুল হক হল\n• বিভাগ/অনুষদ — যেমন: দর্শন বিভাগ\n• শিক্ষক খোঁজা — শিক্ষকের নাম লিখুন\n• বাসের রুট — যেমন: বৈশাখী বাস কোথায় যায়\n• নোটিশ — যেমন: সর্বশেষ নোটিশ\n• রেজাল্ট/EIS/ভর্তি লিংক\n• ভবনের রুট — যেমন: কার্জন হল কোথায়, রুট দেখাও\n• ডকুমেন্ট স্ক্যান — scanner.html\n• আবহাওয়া ও সময় — যেমন: আজকের আবহাওয়া\n• ঢাবির খবর ও আর্কাইভ — যেমন: সর্বশেষ খবর, ঢাবির ইতিহাস\n• সবার সঙ্গে খোলা চ্যাট — community.html";
+        return "আমি যা পারি:\n• হলের তথ্য — যেমন: জহুরুল হক হল\n• বিভাগ/অনুষদ — যেমন: দর্শন বিভাগ\n• শিক্ষক খোঁজা — শিক্ষকের নাম লিখুন\n• বাসের রুট — যেমন: বৈশাখী বাস কোথায় যায়\n• নোটিশ — যেমন: সর্বশেষ নোটিশ\n• রেজাল্ট/EIS/ভর্তি লিংক\n• ভবনের রুট — যেমন: কার্জন হল কোথায়, রুট দেখাও\n• ডকুমেন্ট স্ক্যান — scanner.html\n• আবহাওয়া ও সময় — যেমন: আজকের আবহাওয়া\n• ঢাবির খবর ও আর্কাইভ — যেমন: সর্বশেষ খবর, ঢাবির ইতিহাস\n• সবার সঙ্গে খোলা চ্যাট — community.html\n• অফিসের সময় — যেমন: রেজিস্ট্রার ভবন কবে খোলা থাকে\n• প্রাক্তন শিক্ষার্থী — যেমন: ড. মুহম্মদ ইউনূস কোন বিভাগের";
+      // alumni search
+      if (has(q, ["প্রাক্তন","alumni","বিখ্যাত ছাত্র","সাবেক ছাত্র","সাবেক শিক্ষার্থী"]) || alumni.some(a=>[a.name_bn||"",a.name_en].some(n=>{const c=norm(n);const qq=norm(q);return c.length>4&&(qq.includes(c)||tokens(c).filter(t=>t.length>2).every(t=>tokens(qq).some(w=>w===t||(w.startsWith(t.slice(0,4))&&t.startsWith(w.slice(0,4))))))}))) {
+        const clean=x=>norm(x).replace(/(^| )(ড|ডক্টর|dr|professor|অধ্যাপক) /g," ").trim();
+        const ah=best(q,alumni,a=>`${a.name_en} ${a.name_bn||""} ${a.category||""} ${a.department||""}`,30);
+        const named=alumni.map(a=>{const names=[clean(a.name_bn||""),clean(a.name_en)];
+          const hit=names.some(n=>n.length>4&&(clean(q).includes(n)||tokens(n).filter(t=>t.length>2).every(t=>tokens(clean(q)).some(w=>w===t||w.startsWith(t.slice(0,4))&&t.startsWith(w.slice(0,4))))));
+          return {it:a,s:hit?99:0};}).filter(h=>h.s>0);
+        if(named.length) return named.slice(0,4).map(h=>alumniText(h.it)).join("\n\n")+"\n\nসব প্রাক্তন শিক্ষার্থী সার্চ: news.html";
+        if(ah.length && has(q,["প্রাক্তন","alumni"])) return "🎓 উল্লেখযোগ্য প্রাক্তন শিক্ষার্থী:\n\n"+ah.slice(0,8).map(h=>alumniText(h.it)).join("\n\n")+"\n\nসবাইকে সার্চ করতে: news.html";
+        if(has(q,["প্রাক্তন","alumni","বিখ্যাত ছাত্র"])) return `🎓 ঢাকা বিশ্ববিদ্যালয়ের উল্লেখযোগ্য প্রাক্তন শিক্ষার্থী ${alumni.length} জনের তথ্য এই অ্যাপে আছে। নাম লিখলেই পাবেন, যেমন: ড. মুহম্মদ ইউনূস কোন বিভাগের ছাত্র ছিলেন?\nতালিকা ও সার্চ: news.html`;
+      }
+      // FAQ — office hours & practical questions, instant answer
+      const faqHit=faqAnswer(q);
+      if(faqHit && has(q,["খোলা","বন্ধ","সময়","কবে","কখন","কোথায়","কীভাবে","কিভাবে","কেমনে","কত","কি","কী","hours","open","when","where","how"])) return faqHit;
       if (has(q, ["কমন চ্যাট", "common chat", "সবার সঙ্গে চ্যাট", "সবার সাথে চ্যাট", "ওপেন চ্যাট", "open chat", "গ্রুপ চ্যাট", "group chat", "সবার চ্যাট", "পাবলিক চ্যাট"]))
         return "💬 কমন চ্যাট খুলুন: community.html\nলগইন লাগবে না — শুধু নাম লিখলেই সবার সঙ্গে খোলা চ্যাটে যোগ দিতে পারবেন। পাবলিক চ্যাট, তাই ব্যক্তিগত তথ্য (ফোন/পাসওয়ার্ড) দেবেন না।";
       if (has(q, ["স্ক্যান", "scan", "scanner", "ডকুমেন্ট স্ক্যান", "pdf বানাও", "পিডিএফ বানাও"]))
@@ -190,7 +212,8 @@
         if (top.k === "place") return placeText(top.it);
         if (top.k === "institute") return `🏫 ${top.it.name_bn || top.it.name_en} (${top.it.name_en})${top.it.url ? "\nঅফিসিয়াল পেজ: " + top.it.url : ""}`;
       }
-      return "দুঃখিত, এই প্রশ্নের উত্তর আমার ডেটাবেজে পেলাম না। হল, বিভাগ, শিক্ষকের নাম, বাসের নাম, নোটিশ বা ভবনের নাম লিখে আবার চেষ্টা করুন।\nঅফিসিয়াল ওয়েবসাইট: https://www.du.ac.bd\nচাইলে ওপরে ⚙️ থেকে নিজের Gemini API key যোগ করে খোলা প্রশ্নের উত্তরও নিতে পারবেন।";
+      const rel=best(q,faq,f=>`${f.q_bn} ${(f.keywords||[]).join(" ")}`,10).slice(0,3);
+      return "দুঃখিত, এই প্রশ্নের সরাসরি উত্তর আমার ডেটাবেজে পেলাম না।"+(rel.length?"\n\nসম্পর্কিত প্রশ্ন:\n"+rel.map(h=>"• "+h.it.q_bn).join("\n"):"")+"\n\nঅফিসিয়াল সাইটে খুঁজুন: https://www.google.com/search?q="+encodeURIComponent("site:du.ac.bd "+q)+"\nঢাবির ওয়েবসাইট: https://www.du.ac.bd\n\n💡 সব প্রশ্নের উত্তর পেতে: সার্ভারে AI চালু থাকলে আমি নিজে থেকেই Gemini দিয়ে উত্তর আনার চেষ্টা করব (key লাগবে না)। না থাকলে চ্যাটের ⋮ মেনু থেকে সেটিংসে নিজের ফ্রি Gemini API key যোগ করুন (aistudio.google.com/apikey)।";
     }
 
     function suggestions(prefix, limit) {
@@ -201,10 +224,12 @@
       places.forEach(p => pool.push({ label: `📍 ${p.name_bn || p.name_en}`, value: (p.name_bn || p.name_en) + " কোথায়, রুট দেখাও" }));
       buses.forEach(b => pool.push({ label: `🚌 ${b.name_bn || b.name} বাস`, value: (b.name_bn || b.name) + " বাসের রুট" }));
       teachers.slice(0, 400).forEach(t => pool.push({ label: `👨‍🏫 ${t.name}`, value: t.name }));
+      faq.forEach(f => pool.push({ label: `❓ ${f.q_bn}`, value: f.q_bn }));
+      alumni.forEach(a => pool.push({ label: `🎓 ${a.name_bn||a.name_en}`, value: (a.name_bn||a.name_en)+" কোন বিভাগের প্রাক্তন শিক্ষার্থী?" }));
       return pool.map(p => ({ ...p, s: score(prefix, p.label) }))
         .filter(p => p.s >= 12).sort((a, b) => b.s - a.s).slice(0, limit || 7);
     }
-    return { answer, suggestions, departments, counts: { faculties: faculties.length, departments: departments.length, halls: halls.length, teachers: teachers.length, places: places.length, buses: buses.length, notices: notices.length, links: links.length, institutes: institutes.length, guides: guides.length } };
+    return { answer, suggestions, departments, counts: { faculties: faculties.length, departments: departments.length, halls: halls.length, teachers: teachers.length, places: places.length, buses: buses.length, notices: notices.length, links: links.length, institutes: institutes.length, guides: guides.length, faq: faq.length, alumni: alumni.length } };
   }
   global.DUEngine = { createEngine, norm, score };
   if (typeof module !== "undefined" && module.exports) module.exports = global.DUEngine;
