@@ -44,7 +44,8 @@ async function send(text){
   }
 }
 $("#sendBtn").onclick=()=>send();
-inp.addEventListener("keydown",e=>{if(e.key==="Enter")send();});
+inp.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();send();}});
+inp.addEventListener("input",()=>{inp.style.height="auto";inp.style.height=Math.min(inp.scrollHeight,140)+"px";});
 inp.addEventListener("input",()=>{
   if(!engine||inp.value.trim().length<2){suggest.style.display="none";return;}
   const s=engine.suggestions(inp.value);
@@ -66,12 +67,12 @@ $("#keyClear").onclick=()=>{localStorage.removeItem("duai-gemini-key");$("#keyIn
 
 (async()=>{
   const D=await loadAll();DATA=D;engine=DUEngine.createEngine(D);const c=engine.counts;
-  $("#stats").innerHTML=[[c.halls,"আবাসিক হল"],[c.departments,"বিভাগ"],[c.teachers,"শিক্ষক (ডেটাবেজে)"],[c.places,"ম্যাপের জায়গা"],[c.buses,"বাস রুট"],[c.notices,"নোটিশ"]]
+  if($("#stats"))$("#stats").innerHTML=[[c.halls,"আবাসিক হল"],[c.departments,"বিভাগ"],[c.teachers,"শিক্ষক (ডেটাবেজে)"],[c.places,"ম্যাপের জায়গা"],[c.buses,"বাস রুট"],[c.notices,"নোটিশ"]]
     .map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");
   const chips=["সর্বশেষ নোটিশ","জহুরুল হক হল","দর্শন বিভাগ","কার্জন হল কোথায়, রুট দেখাও","বৈশাখী বাসের রুট","রেজাল্ট কোথায় দেখব","সব হলের তালিকা","কয়টি বিভাগ আছে"];
   $("#chips").innerHTML=chips.map(x=>`<button class="chip">${x}</button>`).join("");
   $$("#chips .chip").forEach(b=>b.onclick=()=>send(b.textContent));
-  $("#noticeStrip").innerHTML=D.notices.slice(0,8).map(n=>`
+  if($("#noticeStrip"))$("#noticeStrip").innerHTML=D.notices.slice(0,8).map(n=>`
     <article class="card"><span class="tag gold">${esc(n.category||"সাধারণ")}</span>
     <h3>${esc(n.title)}</h3><p>📅 ${esc(n.date||"")}</p><p>${esc(n.summary||"")}</p>
     <p><a href="${esc(n.url)}" target="_blank" rel="noopener">অফিসিয়াল নোটিশ ↗</a></p></article>`).join("")

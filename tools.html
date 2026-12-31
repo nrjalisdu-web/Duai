@@ -2,7 +2,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>টুলস | DU AI — ঢাকা বিশ্ববিদ্যালয় সহকারী</title>
 <meta name="description" content="DU AI টুলস: ডকুমেন্ট স্ক্যানার, ঢাবি এলাকার আবহাওয়া, ঘড়ি ও বাংলা তারিখ, ম্যাপ, নোটিশ, বাস ও অন্যান্য সেবা।">
-<link rel="icon" href="assets/favicon.svg"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0b4f3a"><link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="assets/favicon.svg"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#1b1464"><link rel="stylesheet" href="css/style.css">
 <style>
 .tl-wrap{max-width:980px;margin:0 auto}
 .tl-card{display:block;color:var(--text)}
@@ -11,9 +11,7 @@
 [data-theme=dark] .tl-card .go{color:#7fd6ae}
 .tl-feature{border:2px solid var(--gold)}
 </style></head><body>
-<header class="topbar"><div class="logo">DU</div><div class="brand"><b>DU AI</b><small>ঢাকা বিশ্ববিদ্যালয় সহকারী</small></div>
-<nav class="nav"><a href="index.html">🏠 হোম</a><a href="#" onclick="history.back();return false">⬅️ পেছনে</a><a href="index.html">🤖 AI চ্যাট</a><a href="tools.html" class="active">🧰 টুলস</a><a href="scanner.html">📷 স্ক্যানার</a><a href="notices.html">📢 নোটিশ</a><a href="map.html">🗺️ ম্যাপ</a><a href="halls.html" class="hideS">🏛️ হল</a><a href="departments.html" class="hideS">🎓 বিভাগ</a><a href="teachers.html" class="hideS">👨‍🏫 শিক্ষক</a><a href="buses.html" class="hideS">🚌 বাস</a><a href="guides.html" class="hideS">🧭 গাইড</a><a href="links.html" class="hideS">🔗 সেবা</a>
-<button class="iconbtn" id="themeBtn" title="ডে/নাইট">🌙</button></nav></header>
+<header class="topbar"><button class="mini-btn" onclick="history.back()" title="পেছনে" aria-label="পেছনে">←</button><a class="brandlink" href="index.html"><span class="logo">DU</span><span class="brand"><b>DUAI</b><small>ঢাকা বিশ্ববিদ্যালয় সহকারী</small></span></a><span class="top-actions"><button class="mini-btn" id="themeBtn" title="ডে/নাইট" aria-label="ডে/নাইট">🌙</button><button class="mini-btn dots" data-menu-open title="সব মেনু" aria-label="সব মেনু">⋮</button></span></header>
 <main class="wrap">
 <section class="hero"><h1>🧰 DU AI টুলস</h1>
 <p>প্রতিদিনের কাজের ছোট ছোট টুল এক জায়গায় — নোট স্ক্যান, আবহাওয়া, সময় আর ক্যাম্পাসের দরকারি সেবা।</p></section>
@@ -28,6 +26,10 @@
       <div class="tl-ico">📷</div><h3>ডকুমেন্ট স্ক্যানার</h3>
       <p>নোট, খাতা বা কাগজ স্ক্যান করে কোণা মিলিয়ে পরিষ্কার JPG, PNG ও একসঙ্গে PDF বানান। ছবি ফোনেই থাকে।</p>
       <span class="go">স্ক্যান শুরু করুন ➤</span></a>
+    <a class="card tl-card tl-feature" href="community.html">
+      <div class="tl-ico">💬</div><h3>কমন চ্যাট</h3>
+      <p>লগইন ছাড়াই সবার সঙ্গে খোলা চ্যাট — শুধু নাম লিখে যোগ দিন।</p>
+      <span class="go">চ্যাটে ঢুকুন ➤</span></a>
     <a class="card tl-card" href="index.html">
       <div class="tl-ico">🤖</div><h3>AI চ্যাট</h3>
       <p>হল, বিভাগ, শিক্ষক, বাস বা কোনো ভবনের পথ — বাংলায় জিজ্ঞেস করুন, উত্তর পেয়ে যান।</p>
@@ -68,5 +70,5 @@
 </div>
 </main>
 <footer>DU AI — আবহাওয়ার তথ্য Open-Meteo থেকে, ঢাবি এলাকার জন্য।<br><b>Created by GM Naimur Rahman</b></footer>
-<script src="js/common.js"></script><script src="js/weather.js"></script>
+<nav class="bottomnav"><a href="index.html" class=""><span>🤖</span><small>চ্যাট</small></a><a href="map.html" class=""><span>🗺️</span><small>ম্যাপ</small></a><a href="notices.html" class=""><span>📢</span><small>নোটিশ</small></a><a href="community.html" class=""><span>💬</span><small>কমন</small></a><button data-menu-open><span>⋮</span><small>মেনু</small></button></nav><div class="menu-scrim" data-menu-close></div><section class="menu-sheet" aria-label="সব মেনু"><div class="menu-head"><b>সব সেবা</b><button class="mini-btn" data-menu-close aria-label="বন্ধ">✕</button></div><div class="menu-grid"><a href="index.html" class=""><span>🤖</span>AI চ্যাট</a><a href="community.html" class=""><span>💬</span>কমন চ্যাট</a><a href="notices.html" class=""><span>📢</span>নোটিশ</a><a href="news.html" class=""><span>📰</span>খবর ও আর্কাইভ</a><a href="tools.html" class="active"><span>🧰</span>টুলস</a><a href="scanner.html" class=""><span>📷</span>স্ক্যানার</a><a href="map.html" class=""><span>🗺️</span>ম্যাপ</a><a href="halls.html" class=""><span>🏛️</span>হল</a><a href="departments.html" class=""><span>🎓</span>বিভাগ</a><a href="teachers.html" class=""><span>👨‍🏫</span>শিক্ষক</a><a href="buses.html" class=""><span>🚌</span>বাস</a><a href="guides.html" class=""><span>🧭</span>গাইড</a><a href="links.html" class=""><span>🔗</span>সেবা লিংক</a><a href="discover.html" class=""><span>✨</span>আবিষ্কার</a></div><p class="menu-foot">Created by GM Naimur Rahman</p></section><script src="js/common.js"></script><script src="js/menu.js"></script><script src="js/weather.js"></script>
 <script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script></body></html>

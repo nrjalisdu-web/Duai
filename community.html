@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="bn"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>কমন চ্যাট | DU AI — সবার জন্য উন্মুক্ত চ্যাট</title>
+<meta name="description" content="DUAI কমন চ্যাট: লগইন ছাড়াই সবার সঙ্গে খোলা চ্যাট। শুধু নাম লিখে যোগ দিন।">
+<link rel="icon" href="assets/favicon.svg"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#1b1464"><link rel="stylesheet" href="css/style.css"></head><body>
+<header class="topbar"><button class="mini-btn" onclick="history.back()" title="পেছনে" aria-label="পেছনে">←</button><a class="brandlink" href="index.html"><span class="logo">DU</span><span class="brand"><b>DUAI</b><small>ঢাকা বিশ্ববিদ্যালয় সহকারী</small></span></a><span class="top-actions"><button class="mini-btn" id="themeBtn" title="ডে/নাইট" aria-label="ডে/নাইট">🌙</button><button class="mini-btn dots" data-menu-open title="সব মেনু" aria-label="সব মেনু">⋮</button></span></header>
+<main class="cc-wrap">
+<div class="cc-shell">
+  <div class="cc-head">
+    <div class="cc-room">
+      <b>💬 DUAI Common Chat</b>
+      <small id="ccOnlineList">সবার জন্য উন্মুক্ত</small>
+    </div>
+    <span class="cc-status wait" id="ccStatus">🟡 সংযোগ হচ্ছে…</span>
+    <span class="cc-online" id="ccOnline">👥 অনলাইনে ০ জন</span>
+    <span class="cc-me">আমি: <b id="ccMyName">—</b>
+      <button class="btn ghost cc-small" id="ccChangeName">নাম বদলান</button></span>
+  </div>
+  <div class="cc-warn">⚠️ এটি <b>পাবলিক চ্যাট</b> — এখানে লেখা সবাই পড়তে পারবে। ফোন নম্বর, পাসওয়ার্ড, ঠিকানা বা ব্যক্তিগত তথ্য দেবেন না। ভদ্র ভাষা ব্যবহার করুন; খারাপ মেসেজে 🚫 ব্লক/রিপোর্ট করুন।</div>
+  <div class="cc-msgs" id="ccMsgs"></div>
+  <button class="btn gold cc-newbtn" id="ccNewBtn" style="display:none">⬇️ নতুন মেসেজ</button>
+  <div class="cc-typing" id="ccTyping"></div>
+  <div class="cc-replybar" id="ccReplyBar" style="display:none">
+    <span id="ccReplyText"></span><button id="ccReplyCancel" title="বাতিল">✕</button>
+  </div>
+  <div class="cc-emoji" id="ccEmojiPanel" style="display:none"></div>
+  <div class="cc-composer">
+    <button class="btn ghost" id="ccEmojiBtn" title="ইমোজি">😊</button>
+    <input id="ccInput" maxlength="500" placeholder="সবার জন্য মেসেজ লিখুন…" autocomplete="off">
+    <button class="btn gold" id="ccSendBtn">পাঠান ➤</button>
+  </div>
+  <div class="cc-note">লগইন লাগবে না • কোনো সার্ভার/ডেটাবেজে মেসেজ জমা থাকে না — অনলাইনে থাকা মানুষের কাছেই পৌঁছায়, সাম্প্রতিক কিছু মেসেজ যোগ দেওয়ার সময় দেখা যেতে পারে।</div>
+</div>
+</main>
+<div class="modal" id="ccNameGate"><div class="modal-box">
+<h3>💬 কমন চ্যাটে যোগ দিন</h3>
+<p class="muted">লগইন লাগবে না। শুধু আপনার নামটা লিখুন — এই নামেই সবাই আপনার মেসেজ দেখবে। আসল নাম না দিয়ে ছদ্মনামও দিতে পারেন।</p>
+<input id="ccNameInput" maxlength="30" placeholder="আপনার নাম (যেমন: নাইমুর)">
+<button class="btn gold" id="ccJoinBtn" style="width:100%">চ্যাটে ঢুকুন ➤</button>
+<p class="muted">⚠️ পাবলিক চ্যাট: ব্যক্তিগত তথ্য (ফোন, পাসওয়ার্ড) এখানে দেবেন না।</p>
+</div></div>
+<div class="cc-toast" id="ccToast"></div>
+<footer>DU AI কমন চ্যাট — সবার জন্য উন্মুক্ত, ভদ্রতা বজায় রাখুন।<br><b>Created by GM Naimur Rahman</b></footer>
+<nav class="bottomnav"><a href="index.html" class=""><span>🤖</span><small>চ্যাট</small></a><a href="map.html" class=""><span>🗺️</span><small>ম্যাপ</small></a><a href="notices.html" class=""><span>📢</span><small>নোটিশ</small></a><a href="community.html" class="active"><span>💬</span><small>কমন</small></a><button data-menu-open><span>⋮</span><small>মেনু</small></button></nav><div class="menu-scrim" data-menu-close></div><section class="menu-sheet" aria-label="সব মেনু"><div class="menu-head"><b>সব সেবা</b><button class="mini-btn" data-menu-close aria-label="বন্ধ">✕</button></div><div class="menu-grid"><a href="index.html" class=""><span>🤖</span>AI চ্যাট</a><a href="community.html" class="active"><span>💬</span>কমন চ্যাট</a><a href="notices.html" class=""><span>📢</span>নোটিশ</a><a href="news.html" class=""><span>📰</span>খবর ও আর্কাইভ</a><a href="tools.html" class=""><span>🧰</span>টুলস</a><a href="scanner.html" class=""><span>📷</span>স্ক্যানার</a><a href="map.html" class=""><span>🗺️</span>ম্যাপ</a><a href="halls.html" class=""><span>🏛️</span>হল</a><a href="departments.html" class=""><span>🎓</span>বিভাগ</a><a href="teachers.html" class=""><span>👨‍🏫</span>শিক্ষক</a><a href="buses.html" class=""><span>🚌</span>বাস</a><a href="guides.html" class=""><span>🧭</span>গাইড</a><a href="links.html" class=""><span>🔗</span>সেবা লিংক</a><a href="discover.html" class=""><span>✨</span>আবিষ্কার</a></div><p class="menu-foot">Created by GM Naimur Rahman</p></section><script src="js/common.js"></script><script src="js/menu.js"></script><script src="js/vendor/mqtt.min.js"></script><script src="js/community.js"></script>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script></body></html>

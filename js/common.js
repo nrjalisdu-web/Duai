@@ -19,7 +19,7 @@ function initTheme(){
 }
 function linkify(text){
   return esc(text).replace(/(https?:\/\/[^\s]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>')
-    .replace(/\b(map|halls|departments|department|teachers|buses|notices|links|guides|news|scanner|tools)\.html(\?[^\s]*)?/g,
+    .replace(/\b(map|halls|departments|department|teachers|buses|notices|links|guides|news|scanner|tools|community)\.html(\?[^\s]*)?/g,
       (m)=>`<a href="${m}">${m}</a>`);
 }
 document.addEventListener("DOMContentLoaded",initTheme);

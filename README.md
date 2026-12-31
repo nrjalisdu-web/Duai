@@ -52,3 +52,25 @@ du.ac.bd থেকে সরাসরি লাইভ ফেচ ব্রাউ�
 - **News & archive** (`news.html`, `data/news.json`, `data/archive.json`): 30 verified DU news items (snapshot to 31 Dec 2026 — add new items to `items` in news.json and update `updated`), history timeline, historic places, alumni, repository/archive links.
 - **Department pages** (`department.html?id=PHI`): all 84 departments with original Bangla overview/career/skills guidance (`data/department-reviews.json`, general info, not student testimonials), established year where officially verified (66/84), teachers per department.
 - **Teachers**: 1,769 teachers across all 84 departments from official du.ac.bd faculty pages (institutional email/profile only, no personal mobile numbers).
+
+## New: Common Chat (`community.html`)
+- Open public chat for everyone, no login — enter a display name (saved in
+  localStorage) and you automatically join the single "DUAI Common Chat" room.
+- Transport: MQTT over WSS through public brokers (EMQX, HiveMQ, Mosquitto,
+  Eclipse — all connected at once, messages deduped), same approach as the
+  Saater Daak game. MQTT library bundled at `js/vendor/mqtt.min.js`.
+- Features: online presence count + names, typing indicator, emoji picker,
+  reply (quote), reactions (❤️😂👍😮), timestamps, auto-scroll, Enter to send.
+- Safety basics (client-side only): Bangla+English profanity filter, rate limit
+  (1 message / 1.5s, max 500 chars, duplicate/spam block), per-user
+  block/report (local block list), public-chat warning banner. No personal
+  data is collected; name/uid/block list stay in the browser.
+- Honest limitation: there is no server or database. Messages reach people
+  who are online at the time; recent history (last ~30) is shared
+  peer-to-peer when someone joins and each user's last message is retained
+  by the broker, so a newcomer may see some recent messages — but there is
+  no permanent history and no central moderation. Anyone can read the room,
+  so never share phone numbers, passwords or personal information.
+
+## UI redesign (31 Dec 2026)
+Clean chat-first home: minimal top bar (DUAI + ⋮), bottom small icon nav (Chat/Map/Notice/Common/Menu), ⋮ sheet with all 14 sections, info/weather/notices moved to discover.html, big rounded chat input with ⋮ for TTS/voice/model/API key/settings. Theme from official DU logo colours: deep navy (#201070 family) + gold.
